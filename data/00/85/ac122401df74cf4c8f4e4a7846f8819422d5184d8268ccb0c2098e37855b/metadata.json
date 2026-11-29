@@ -2317,6 +2317,114 @@
       "since": "261.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1229715": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35668/1229715/intellij-honnyaku-0.6.1-linux-x86_64.zip?updateId=1229715&pluginId=35668&family=INTELLIJ",
+      "sha256": "YfdhTosg4hID8n/SqSoydGM/MOWWumkXvzs9mJD5lUA=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.os.linux"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.textmate"
+      ],
+      "file_name": "intellij-honnyaku-0.6.1-linux-x86_64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1229716": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35668/1229716/intellij-honnyaku-0.6.1-linux-arm64.zip?updateId=1229716&pluginId=35668&family=INTELLIJ",
+      "sha256": "dd5QN1vzMKM9f70PRXt49UT9/5dZZh1aazFbTN3Gc0E=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.os.linux",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.arch.arm64"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.textmate"
+      ],
+      "file_name": "intellij-honnyaku-0.6.1-linux-arm64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1229717": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35668/1229717/intellij-honnyaku-0.6.1-mac-x86_64.zip?updateId=1229717&pluginId=35668&family=INTELLIJ",
+      "sha256": "oNT4Fzs5JGgcaoguo03DD/fFazCWgeO8qYXGptObIOc=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.os.mac"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.textmate"
+      ],
+      "file_name": "intellij-honnyaku-0.6.1-mac-x86_64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1229718": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35668/1229718/intellij-honnyaku-0.6.1-mac-arm64.zip?updateId=1229718&pluginId=35668&family=INTELLIJ",
+      "sha256": "uI3iB+SK2WQekYz0W4xh2BUztvtpymcOAGtH7PegpoQ=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.os.mac"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.textmate"
+      ],
+      "file_name": "intellij-honnyaku-0.6.1-mac-arm64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1229719": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35668/1229719/intellij-honnyaku-0.6.1-windows-x86_64.zip?updateId=1229719&pluginId=35668&family=INTELLIJ",
+      "sha256": "F2UrkAldQGLABrgPr7ld0HZe/1vEvmgJOFgCkYFKxvE=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.os.windows",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lsp"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.textmate"
+      ],
+      "file_name": "intellij-honnyaku-0.6.1-windows-x86_64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1229720": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35668/1229720/intellij-honnyaku-0.6.1-windows-arm64.zip?updateId=1229720&pluginId=35668&family=INTELLIJ",
+      "sha256": "BMGFiiYPBb8lAjVJY2Zluhbu2WiPwwTJIcSU7V4i95g=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.os.windows",
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.textmate"
+      ],
+      "file_name": "intellij-honnyaku-0.6.1-windows-arm64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -2466,7 +2574,13 @@
       "0.6.0-mac-arm64": 1229525,
       "0.6.0-mac-x86_64": 1229524,
       "0.6.0-windows-arm64": 1229527,
-      "0.6.0-windows-x86_64": 1229526
+      "0.6.0-windows-x86_64": 1229526,
+      "0.6.1-linux-arm64": 1229716,
+      "0.6.1-linux-x86_64": 1229715,
+      "0.6.1-mac-arm64": 1229718,
+      "0.6.1-mac-x86_64": 1229717,
+      "0.6.1-windows-arm64": 1229720,
+      "0.6.1-windows-x86_64": 1229719
     }
   }
 }

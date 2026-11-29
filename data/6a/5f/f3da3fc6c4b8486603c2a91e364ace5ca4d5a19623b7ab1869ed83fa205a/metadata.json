@@ -376,10 +376,43 @@
       "since": "243.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1229838": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34709/1229838/fsm-editor-0.9.0.zip?updateId=1229838&pluginId=34709&family=INTELLIJ",
+      "sha256": "tkkKNJjYUsxDm/VEmA3VrheaqukZT4RaHPYbyELAEp8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.json",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.xml",
+        "com.intellij.modules.vcs"
+      ],
+      "optional_dependencies": [],
+      "file_name": "fsm-editor-0.9.0.zip",
+      "since": "243.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1229882": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34709/1229882/fsm-editor-0.10.0.zip?updateId=1229882&pluginId=34709&family=INTELLIJ",
+      "sha256": "GmoJLc2sKiF16M8ojFGSKZyitr1uyK+FPM3jJ6Y4OwA=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.xml",
+        "com.intellij.modules.json",
+        "com.intellij.modules.vcs",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "fsm-editor-0.10.0.zip",
+      "since": "243.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
+      "0.10.0": 1229882,
       "0.3.0": 1185559,
       "0.3.1": 1187863,
       "0.4.0": 1188370,
@@ -405,7 +438,8 @@
       "0.8.1": 1226739,
       "0.8.2": 1227377,
       "0.8.3": 1227611,
-      "0.8.4": 1228156
+      "0.8.4": 1228156,
+      "0.9.0": 1229838
     }
   }
 }

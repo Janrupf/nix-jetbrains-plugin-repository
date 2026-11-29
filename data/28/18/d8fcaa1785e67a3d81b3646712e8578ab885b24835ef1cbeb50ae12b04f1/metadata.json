@@ -5434,62 +5434,6 @@
       "until": "263.*",
       "compatibility_overrides": []
     },
-    "1222036": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/8079/1222036/google-cloud-code.zip?updateId=1222036&pluginId=8079&family=INTELLIJ",
-      "sha256": "XMzMHu4vvI13UggSvnOJodvKjvnaWSXkUriDUnE+v5Q=",
-      "channel": "duet-trusted-testers",
-      "dependencies": [
-        "org.intellij.plugins.markdown",
-        "org.jetbrains.plugins.yaml",
-        "com.intellij.modules.vcs",
-        "com.intellij.modules.lang",
-        "Git4Idea",
-        "org.jetbrains.plugins.terminal"
-      ],
-      "optional_dependencies": [
-        "com.intellij.javaee.web",
-        "com.intellij.modules.database",
-        "com.intellij.gradle",
-        "com.intellij.modules.java",
-        "JavaScriptDebugger",
-        "org.jetbrains.android",
-        "org.jetbrains.idea.maven",
-        "org.jetbrains.plugins.go",
-        "com.intellij.modules.python"
-      ],
-      "file_name": "google-cloud-code.zip",
-      "since": "223.0",
-      "until": "232.*",
-      "compatibility_overrides": []
-    },
-    "1222037": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/8079/1222037/google-cloud-code.zip?updateId=1222037&pluginId=8079&family=INTELLIJ",
-      "sha256": "gwVPKGyDm1NU25D0W2Aw3HL7PYVTsgxkkf2TluTgInw=",
-      "channel": "duet-trusted-testers",
-      "dependencies": [
-        "org.jetbrains.plugins.yaml",
-        "com.intellij.modules.vcs",
-        "org.intellij.plugins.markdown",
-        "org.jetbrains.plugins.terminal",
-        "com.intellij.modules.lang",
-        "Git4Idea"
-      ],
-      "optional_dependencies": [
-        "com.intellij.javaee.web",
-        "com.intellij.modules.database",
-        "JavaScriptDebugger",
-        "com.intellij.gradle",
-        "com.intellij.modules.java",
-        "org.jetbrains.idea.maven",
-        "org.jetbrains.android",
-        "org.jetbrains.plugins.go",
-        "com.intellij.modules.python"
-      ],
-      "file_name": "google-cloud-code.zip",
-      "since": "242.0",
-      "until": "263.*",
-      "compatibility_overrides": []
-    },
     "1222752": {
       "download_url": "https://downloads.marketplace.jetbrains.com/files/8079/1222752/google-cloud-code.zip?updateId=1222752&pluginId=8079&family=INTELLIJ",
       "sha256": "ClOR5wMMTrL1BKF6ZRsaJzu1Qqq/W0Ih17ZNAq8ALhA=",
@@ -6161,6 +6105,62 @@
       "since": "242.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1229711": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/8079/1229711/google-cloud-code.zip?updateId=1229711&pluginId=8079&family=INTELLIJ",
+      "sha256": "IWU4rHtFy7HO50jKhq3DY4zpi7VYs3avWzulXsiUwLQ=",
+      "channel": "duet-trusted-testers",
+      "dependencies": [
+        "org.jetbrains.plugins.yaml",
+        "Git4Idea",
+        "com.intellij.modules.vcs",
+        "com.intellij.modules.lang",
+        "org.jetbrains.plugins.terminal",
+        "org.intellij.plugins.markdown"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.python",
+        "com.intellij.javaee.web",
+        "org.jetbrains.android",
+        "com.intellij.modules.java",
+        "JavaScriptDebugger",
+        "org.jetbrains.plugins.go",
+        "com.intellij.gradle",
+        "org.jetbrains.idea.maven",
+        "com.intellij.modules.database"
+      ],
+      "file_name": "google-cloud-code.zip",
+      "since": "223.0",
+      "until": "232.*",
+      "compatibility_overrides": []
+    },
+    "1229712": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/8079/1229712/google-cloud-code.zip?updateId=1229712&pluginId=8079&family=INTELLIJ",
+      "sha256": "MQo29Kx64puIIqcAjoGXPtnssIny81XtzFvFHTJN8+A=",
+      "channel": "duet-trusted-testers",
+      "dependencies": [
+        "com.intellij.modules.vcs",
+        "org.jetbrains.plugins.yaml",
+        "Git4Idea",
+        "com.intellij.modules.lang",
+        "org.jetbrains.plugins.terminal",
+        "org.intellij.plugins.markdown"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.python",
+        "org.jetbrains.android",
+        "com.intellij.javaee.web",
+        "com.intellij.gradle",
+        "com.intellij.modules.java",
+        "JavaScriptDebugger",
+        "org.jetbrains.plugins.go",
+        "com.intellij.modules.database",
+        "org.jetbrains.idea.maven"
+      ],
+      "file_name": "google-cloud-code.zip",
+      "since": "242.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -6299,8 +6299,6 @@
       "20240812-duet-recitation-limited-api-version-223": 585783
     },
     "duet-trusted-testers": {
-      "20261116-duet-trusted-testers-232-api-version-223": 1222036,
-      "20261116-duet-trusted-testers-233-api-version-223": 1222037,
       "20261117-duet-trusted-testers-232-api-version-223": 1222753,
       "20261117-duet-trusted-testers-233-api-version-223": 1222752,
       "20261118-duet-trusted-testers-232-api-version-223": 1223457,
@@ -6322,7 +6320,9 @@
       "20261126-duet-trusted-testers-232-api-version-223": 1229003,
       "20261126-duet-trusted-testers-233-api-version-223": 1229005,
       "20261127-duet-trusted-testers-232-api-version-223": 1229325,
-      "20261127-duet-trusted-testers-233-api-version-223": 1229326
+      "20261127-duet-trusted-testers-233-api-version-223": 1229326,
+      "20261128-duet-trusted-testers-232-api-version-223": 1229711,
+      "20261128-duet-trusted-testers-233-api-version-223": 1229712
     },
     "insiders": {
       "24.1.4-IB.1-api-version-223": 476949,

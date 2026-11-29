@@ -51,9 +51,32 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1229843": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35771/1229843/GitDiffGraph-2026.3.0-eap.202611282313.zip?updateId=1229843&pluginId=35771&family=INTELLIJ",
+      "sha256": "tkD1WfDCsB0vpQn4AEQ4eHKd9iEpUPzSUyg4mRFAMcY=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.vcs.impl.shared",
+        "com.intellij.modules.jcef",
+        "intellij.rider.languages",
+        "Git4Idea",
+        "com.intellij.modules.rider",
+        "com.intellij.modules.vcs"
+      ],
+      "optional_dependencies": [
+        "com.intellij.mcpServer"
+      ],
+      "file_name": "GitDiffGraph-2026.3.0-eap.202611282313.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
+    "nightly": {
+      "2026.3.0-eap.202611282313": 1229843
+    },
     "stable": {
       "0.11.1": 1211289,
       "2026.1.0": 1217280,
