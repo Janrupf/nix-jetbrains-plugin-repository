@@ -48,13 +48,31 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1230104": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36132/1230104/goose-idea-0.4.0.zip?updateId=1230104&pluginId=36132&family=INTELLIJ",
+      "sha256": "EIbEy6Suyaa+ImC02frDxcpuphwKg6E1D8PQlbD/XFM=",
+      "channel": "stable",
+      "dependencies": [
+        "org.jetbrains.plugins.textmate",
+        "intellij.platform.debugger",
+        "intellij.platform.dap",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "goose-idea-0.4.0.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.1.1": 1220583,
       "0.1.3": 1222332,
-      "0.3.2": 1229281
+      "0.3.2": 1229281,
+      "0.4.0": 1230104
     }
   }
 }

@@ -15,11 +15,26 @@
       "since": "243.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1230008": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35760/1230008/prerun-1.0.1.zip?updateId=1230008&pluginId=35760&family=INTELLIJ",
+      "sha256": "KTzAipjcQm+BORZn5jzgHVqNapKf8rCKwMFMNqxQJwU=",
+      "channel": "stable",
+      "dependencies": [
+        "org.jetbrains.plugins.yaml",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "prerun-1.0.1.zip",
+      "since": "243.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.0": 1211211
+      "1.0.0": 1211211,
+      "1.0.1": 1230008
     }
   }
 }
