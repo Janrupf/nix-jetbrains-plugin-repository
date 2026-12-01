@@ -145,10 +145,29 @@
       "since": "231.0",
       "until": "262.*",
       "compatibility_overrides": []
+    },
+    "1230356": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24173/1230356/applive-android-studio-plugin-1.10.0.zip?updateId=1230356&pluginId=24173&family=INTELLIJ",
+      "sha256": "/Rm9S9nxVhkbox/y35KGFSC71Y+8mak6KSwuN/SmgMk=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.java",
+        "com.intellij.modules.platform",
+        "org.jetbrains.android"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.androidstudio",
+        "com.intellij.modules.java"
+      ],
+      "file_name": "applive-android-studio-plugin-1.10.0.zip",
+      "since": "231.0",
+      "until": "262.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
+      "1.10.0": 1230356,
       "1.2-SNAPSHOT": 524160,
       "1.3-SNAPSHOT": 529852,
       "1.4-SNAPSHOT": 538326,

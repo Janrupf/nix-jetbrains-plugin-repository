@@ -14,11 +14,42 @@
       "since": "243.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1230859": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/32345/1230859/singlestore-intellij-plugin-0.2.0-legacy.zip?updateId=1230859&pluginId=32345&family=INTELLIJ",
+      "sha256": "Hd/AlkOISmXQsY/N1CucHSeSRvyDvz3sBEgLbD/Gg4M=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.lang",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "singlestore-intellij-plugin-0.2.0-legacy.zip",
+      "since": "243.0",
+      "until": "253.28294.334",
+      "compatibility_overrides": []
+    },
+    "1230860": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/32345/1230860/singlestore-intellij-plugin-0.2.0.zip?updateId=1230860&pluginId=32345&family=INTELLIJ",
+      "sha256": "yemuDag80q60fCjywRaNMc/mHMIcsAC1m5wkZ0Br10I=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lang"
+      ],
+      "optional_dependencies": [],
+      "file_name": "singlestore-intellij-plugin-0.2.0.zip",
+      "since": "253.29346.138",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "0.1.5": 1170220
+      "0.1.5": 1170220,
+      "0.2.0": 1230860,
+      "0.2.0-legacy": 1230859
     }
   }
 }

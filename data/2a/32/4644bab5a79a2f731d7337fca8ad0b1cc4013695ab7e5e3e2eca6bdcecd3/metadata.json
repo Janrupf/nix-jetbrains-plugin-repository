@@ -502,6 +502,28 @@
       "since": "261.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1230448": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30451/1230448/live-debugger-plugin-0.16.0.zip?updateId=1230448&pluginId=30451&family=INTELLIJ",
+      "sha256": "prsK3Pkypu+XyKddX/N5343fFBP/O4ct0f/bciWfpBc=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.compose",
+        "com.intellij.mcpServer"
+      ],
+      "optional_dependencies": [
+        "intellij.ml.llm.agents.contrib",
+        "com.intellij.ml.llm",
+        "intellij.aiagentextensions.contrib",
+        "org.jetbrains.idea.maven",
+        "com.intellij.java",
+        "JUnit",
+        "org.jetbrains.plugins.gradle"
+      ],
+      "file_name": "live-debugger-plugin-0.16.0.zip",
+      "since": "261.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -518,6 +540,7 @@
       "0.12.1": 1212965,
       "0.12.2": 1213057,
       "0.15.0": 1227135,
+      "0.16.0": 1230448,
       "0.2.0": 1115908,
       "0.2.1": 1115982,
       "0.2.2": 1123772,

@@ -5466,9 +5466,16 @@
         "intellij.platform.coverage"
       ],
       "file_name": "pest-263.8311.111.zip",
-      "since": "263.8311",
-      "until": "263.*",
-      "compatibility_overrides": []
+      "since": "263.8311.111",
+      "until": "263.8311.111.*",
+      "compatibility_overrides": [
+        {
+          "applies_since": "263.8311",
+          "applies_until": "263.*",
+          "compatible_since": "263.8311.111",
+          "compatible_until": "263.8311.111.*"
+        }
+      ]
     }
   },
   "channels": {

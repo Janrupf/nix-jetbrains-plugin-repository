@@ -2,21 +2,6 @@
   "xml_id": "org.zzc.DevToolkit",
   "numeric_id": 36290,
   "updates": {
-    "1224325": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/36290/1224325/DevToolkit-1.0.2.zip?updateId=1224325&pluginId=36290&family=INTELLIJ",
-      "sha256": "RZB4NL90ybAb1ZcQmvwn7V3dLKPCYtHP/rSlUZfnKDc=",
-      "channel": "stable",
-      "dependencies": [
-        "com.intellij.modules.json",
-        "com.intellij.modules.jcef",
-        "com.intellij.modules.platform"
-      ],
-      "optional_dependencies": [],
-      "file_name": "DevToolkit-1.0.2.zip",
-      "since": "262.0",
-      "until": null,
-      "compatibility_overrides": []
-    },
     "1224330": {
       "download_url": "https://downloads.marketplace.jetbrains.com/files/36290/1224330/DevToolkit-1.0.3.zip?updateId=1224330&pluginId=36290&family=INTELLIJ",
       "sha256": "YxTopkWSM146yTIWBWi9Jx9Rq1wNdBeF1J+4qU4xtoo=",
@@ -31,12 +16,43 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1230762": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36290/1230762/DevToolkit-1.0.4.zip?updateId=1230762&pluginId=36290&family=INTELLIJ",
+      "sha256": "1mAgaecCC57cFfFr0+Nfwg8QFavxSK60nfs6GubtYAY=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.json",
+        "com.intellij.modules.platform",
+        "intellij.libraries.skiko"
+      ],
+      "optional_dependencies": [],
+      "file_name": "DevToolkit-1.0.4.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1230797": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36290/1230797/DevToolkit-1.0.5.zip?updateId=1230797&pluginId=36290&family=INTELLIJ",
+      "sha256": "nXDzbjq9gE8k/R3dAKTD2om9ArOuasnl23xjy+lW77A=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.json",
+        "com.intellij.modules.platform",
+        "intellij.libraries.skiko"
+      ],
+      "optional_dependencies": [],
+      "file_name": "DevToolkit-1.0.5.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.2": 1224325,
-      "1.0.3": 1224330
+      "1.0.3": 1224330,
+      "1.0.4": 1230762,
+      "1.0.5": 1230797
     }
   }
 }

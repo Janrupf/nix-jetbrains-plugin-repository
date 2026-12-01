@@ -1792,7 +1792,7 @@
       ],
       "file_name": "writerside-2026.02.8644.zip",
       "since": "253.0",
-      "until": "253.*",
+      "until": null,
       "compatibility_overrides": [
         {
           "applies_since": "253.0",
@@ -1821,7 +1821,7 @@
       ],
       "file_name": "writerside-2026.02.8644.zip",
       "since": "253.0",
-      "until": "253.*",
+      "until": null,
       "compatibility_overrides": [
         {
           "applies_since": "253.0",
@@ -1969,7 +1969,7 @@
       ],
       "file_name": "writerside-2026.07.8925.zip",
       "since": "261.0",
-      "until": null,
+      "until": "262.*",
       "compatibility_overrides": [
         {
           "applies_since": "261.0",
@@ -1999,7 +1999,7 @@
       ],
       "file_name": "writerside-2026.07.8925.zip",
       "since": "261.0",
-      "until": null,
+      "until": "262.*",
       "compatibility_overrides": [
         {
           "applies_since": "261.0",
@@ -2324,6 +2324,34 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1230366": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/20158/1230366/writerside-2026.11.0531.zip?updateId=1230366&pluginId=20158&family=INTELLIJ",
+      "sha256": "v5I6L8RM68OVCEPgDh24TMcueIEre2WmlqpfNhRVXPk=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.json",
+        "intellij.libraries.jcef",
+        "org.intellij.plugins.markdown",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.vcs",
+        "Git4Idea",
+        "com.intellij.modules.lang",
+        "intellij.platform.ui.jcef"
+      ],
+      "optional_dependencies": [
+        "com.jetbrains.writerside",
+        "intellij.xml.structureView",
+        "org.jetbrains.plugins.textmate",
+        "org.jetbrains.toolbox-enterprise-client",
+        "tanvd.grazi",
+        "intellij.xml.structureView.impl"
+      ],
+      "file_name": "writerside-2026.11.0531.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -2416,7 +2444,8 @@
       "2026.07.8925": 1120198,
       "2026.08.0328": 1158177,
       "2026.09.0357": 1179837,
-      "2026.10.0423": 1204062
+      "2026.10.0423": 1204062,
+      "2026.11.0531": 1230366
     },
     "super-early-bird": {
       "2022.09.2731": 238058,

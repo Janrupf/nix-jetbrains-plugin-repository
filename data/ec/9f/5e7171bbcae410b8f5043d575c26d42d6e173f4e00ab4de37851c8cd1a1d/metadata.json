@@ -277,22 +277,6 @@
       "until": null,
       "compatibility_overrides": []
     },
-    "1160097": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/28935/1160097/intellij-plugin-pmd-2.2.0.20260902140709-SNAPSHOT.zip?updateId=1160097&pluginId=28935&family=INTELLIJ",
-      "sha256": "v5MBLZ8J/9kaPzRiFd/kIcRMEv7tsREN6scvtCuYXbk=",
-      "channel": "snapshot",
-      "dependencies": [
-        "com.intellij.modules.platform"
-      ],
-      "optional_dependencies": [
-        "org.jetbrains.idea.maven",
-        "com.intellij.modules.java"
-      ],
-      "file_name": "intellij-plugin-pmd-2.2.0.20260902140709-SNAPSHOT.zip",
-      "since": null,
-      "until": null,
-      "compatibility_overrides": []
-    },
     "1160105": {
       "download_url": "https://downloads.marketplace.jetbrains.com/files/28935/1160105/intellij-plugin-pmd-2.2.0.zip?updateId=1160105&pluginId=28935&family=INTELLIJ",
       "sha256": "SkQ8jgY9q0iGSSjyarBh7IT0fygXzsVVT469u1DzpA4=",
@@ -356,11 +340,43 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1230298": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/28935/1230298/intellij-plugin-pmd-2.3.0.20261130082352-SNAPSHOT.zip?updateId=1230298&pluginId=28935&family=INTELLIJ",
+      "sha256": "Mf5mRIsyjic3yV77zZ++IvRXG1paQACgMs1ubL4Deis=",
+      "channel": "snapshot",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.idea.maven",
+        "com.intellij.modules.java"
+      ],
+      "file_name": "intellij-plugin-pmd-2.3.0.20261130082352-SNAPSHOT.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1230301": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/28935/1230301/intellij-plugin-pmd-2.3.0.zip?updateId=1230301&pluginId=28935&family=INTELLIJ",
+      "sha256": "D1ati/ZCHpfABRTldY+Idr8foC9kFTSQjiYMU6F0/9M=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.java",
+        "org.jetbrains.idea.maven"
+      ],
+      "file_name": "intellij-plugin-pmd-2.3.0.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "snapshot": {
-      "2.2.0.20260902140709-SNAPSHOT": 1160097
+      "2.3.0.20261130082352-SNAPSHOT": 1230298
     },
     "stable": {
       "1.0.0": 889005,
@@ -383,7 +399,8 @@
       "2.2.0": 1160105,
       "2.2.1": 1163664,
       "2.2.2": 1181554,
-      "2.2.3": 1209876
+      "2.2.3": 1209876,
+      "2.3.0": 1230301
     }
   }
 }
