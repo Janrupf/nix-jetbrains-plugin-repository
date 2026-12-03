@@ -11906,6 +11906,50 @@
       "since": "263.7307",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1231113": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/7303/1231113/twig-271.4284.0.zip?updateId=1231113&pluginId=7303&family=INTELLIJ",
+      "sha256": "X2shqTk1a3X35CM7mA0HmJGLwQK/5z1yvYfJW7KORZg=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.lang",
+        "intellij.platform.core.impl",
+        "intellij.platform.util.ui",
+        "intellij.platform.execution",
+        "intellij.spellchecker",
+        "intellij.xml.psi",
+        "intellij.platform.refactoring",
+        "intellij.platform.indexing",
+        "intellij.platform.projectModel",
+        "intellij.platform.codeStyle",
+        "intellij.xml.impl",
+        "intellij.platform.analysis",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "com.intellij.modules.ultimate",
+        "intellij.platform.ide",
+        "intellij.platform.editor.ui",
+        "intellij.xml.parser",
+        "intellij.platform.debugger",
+        "intellij.platform.indexing.impl",
+        "intellij.platform.statistics",
+        "intellij.platform.editor.ex",
+        "intellij.platform.ide.impl",
+        "intellij.platform.ide.core",
+        "intellij.platform.codeStyle.impl",
+        "intellij.platform.lang.impl",
+        "intellij.platform.core",
+        "intellij.platform.structureView"
+      ],
+      "optional_dependencies": [
+        "intellij.php",
+        "intellij.platform.langInjection",
+        "com.jetbrains.twig",
+        "intellij.php.backend"
+      ],
+      "file_name": "twig-271.4284.0.zip",
+      "since": "271.4284",
+      "until": "271.4284",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -11914,7 +11958,8 @@
     },
     "nightly": {
       "232.9921.44": 394869,
-      "243.16718.22": 608206
+      "243.16718.22": 608206,
+      "271.4284.0": 1231113
     },
     "stable": {
       "130.1639": 13992,

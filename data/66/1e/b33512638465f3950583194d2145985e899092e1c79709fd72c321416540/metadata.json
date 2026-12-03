@@ -3222,9 +3222,33 @@
       "since": "263.7307",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1231081": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/13015/1231081/php-markdown-271.4284.0.zip?updateId=1231081&pluginId=13015&family=INTELLIJ",
+      "sha256": "/GGpEpXckmCd71d/4UOk2tX2E0UP4UUAuOWRhy9xYnc=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.execution",
+        "intellij.php.backend",
+        "intellij.markdown",
+        "intellij.platform.analysis",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "com.intellij.modules.ultimate",
+        "intellij.php",
+        "intellij.platform.core",
+        "com.jetbrains.php"
+      ],
+      "optional_dependencies": [],
+      "file_name": "php-markdown-271.4284.0.zip",
+      "since": "271.4284",
+      "until": "271.4284",
+      "compatibility_overrides": []
     }
   },
   "channels": {
+    "nightly": {
+      "271.4284.0": 1231081
+    },
     "stable": {
       "193.2956.42": 68810,
       "193.3519.25": 69018,

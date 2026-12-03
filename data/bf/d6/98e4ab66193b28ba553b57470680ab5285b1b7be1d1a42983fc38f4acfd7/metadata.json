@@ -486,6 +486,20 @@
       "since": "242.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1230919": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/11249/1230919/profiler.zip?updateId=1230919&pluginId=11249&family=INTELLIJ",
+      "sha256": "xuNTlnwTHx2PeB/yuhwCmvh1Brm2TPkCmBSS8iYUTvk=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.androidstudio",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "profiler.zip",
+      "since": "262.0",
+      "until": "272.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -523,7 +537,8 @@
       "1.0.6": 51804,
       "1.0.7": 51972,
       "1.0.8": 67969,
-      "1.0.9": 68120
+      "1.0.9": 68120,
+      "1.1.0": 1230919
     }
   }
 }

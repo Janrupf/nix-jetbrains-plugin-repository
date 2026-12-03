@@ -5476,6 +5476,54 @@
           "compatible_until": "263.8311.111.*"
         }
       ]
+    },
+    "1231085": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/14636/1231085/pest-271.4284.0.zip?updateId=1231085&pluginId=14636&family=INTELLIJ",
+      "sha256": "NsOro8hngKnlEvKZSz9kec9TPn2vdfDKgrjF3KJAmWo=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.lang.impl",
+        "intellij.libraries.fastutil",
+        "intellij.platform.ide.core.impl",
+        "intellij.platform.lang.core",
+        "intellij.platform.remote.core",
+        "intellij.platform.statistics",
+        "intellij.platform.core",
+        "intellij.platform.structureView",
+        "intellij.platform.testRunner",
+        "intellij.platform.smRunner",
+        "intellij.platform.ide.impl",
+        "intellij.platform.ide.core",
+        "intellij.xml.psi.impl",
+        "intellij.platform.analysis.impl",
+        "intellij.platform.core.impl",
+        "intellij.platform.execution.impl",
+        "intellij.platform.indexing",
+        "intellij.platform.projectModel",
+        "intellij.platform.core.ui",
+        "intellij.php",
+        "intellij.php.backend",
+        "intellij.platform.lang",
+        "intellij.platform.util.text.matching",
+        "intellij.platform.execution",
+        "intellij.platform.testIntegration",
+        "intellij.platform.analysis",
+        "intellij.xml.dom.impl",
+        "intellij.platform.consoleView.impl",
+        "com.jetbrains.php",
+        "intellij.platform.editor.ui",
+        "intellij.platform.consoleView",
+        "intellij.platform.util.ui"
+      ],
+      "optional_dependencies": [
+        "intellij.php.coverage",
+        "intellij.platform.coverage",
+        "com.pestphp.pest-intellij"
+      ],
+      "file_name": "pest-271.4284.0.zip",
+      "since": "271.4284",
+      "until": "271.4284",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -5534,7 +5582,8 @@
       "243.16718.22": 608738
     },
     "nightly": {
-      "243.16718.22": 608132
+      "243.16718.22": 608132,
+      "271.4284.0": 1231085
     },
     "stable": {
       "0.3.0": 93817,

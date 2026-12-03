@@ -1188,6 +1188,45 @@
       "since": "233.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1231295": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31297/1231295/pre-push-compiler-plugin-3.3.1.zip?updateId=1231295&pluginId=31297&family=INTELLIJ",
+      "sha256": "SJmsOlhmDZefsJOiCrcBuMcgx2jrXj8oZdZeGov8K60=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.java",
+        "com.intellij.modules.vcs",
+        "Git4Idea",
+        "com.intellij.modules.lang"
+      ],
+      "optional_dependencies": [
+        "com.intellij.platform.vcs",
+        "com.intellij.ml.llm"
+      ],
+      "file_name": "pre-push-compiler-plugin-3.3.1.zip",
+      "since": "233.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1231336": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31297/1231336/pre-push-compiler-plugin-3.4.1.zip?updateId=1231336&pluginId=31297&family=INTELLIJ",
+      "sha256": "XTpJxur0nzAVV0gH2kstsWBvMyHQKJsiYayRAS0zUDM=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.vcs",
+        "Git4Idea",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lang",
+        "com.intellij.java"
+      ],
+      "optional_dependencies": [
+        "com.intellij.ml.llm"
+      ],
+      "file_name": "pre-push-compiler-plugin-3.4.1.zip",
+      "since": "233.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -1259,7 +1298,9 @@
       "3.2.4": 1224259,
       "3.2.5": 1224306,
       "3.2.6": 1224313,
-      "3.3.0": 1225544
+      "3.3.0": 1225544,
+      "3.3.1": 1231295,
+      "3.4.1": 1231336
     }
   }
 }
