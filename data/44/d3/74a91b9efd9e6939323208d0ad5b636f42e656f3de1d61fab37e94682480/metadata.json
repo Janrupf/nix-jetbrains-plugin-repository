@@ -60,14 +60,50 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1231486": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36234/1231486/capstan-1.10.0-signed.zip?updateId=1231486&pluginId=36234&family=INTELLIJ",
+      "sha256": "T/p2E27Zk/oKfA4ad5t9KeWbwXoPFrL2l2sDtxdniDM=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.platform.testRunner"
+      ],
+      "optional_dependencies": [
+        "org.intellij.intelliLang",
+        "com.intellij.java"
+      ],
+      "file_name": "capstan-1.10.0-signed.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1231638": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36234/1231638/capstan-2.0.0-signed.zip?updateId=1231638&pluginId=36234&family=INTELLIJ",
+      "sha256": "/Ktdk6fVCh81vX+RaEfB6BXAr68XM2xO2TROv7PRtD0=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.platform.testRunner"
+      ],
+      "optional_dependencies": [
+        "com.intellij.java",
+        "org.intellij.intelliLang"
+      ],
+      "file_name": "capstan-2.0.0-signed.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
+      "1.10.0": 1231486,
       "1.6.0": 1227783,
       "1.6.1": 1229741,
       "1.7.0": 1231062,
-      "1.9.0": 1231308
+      "1.9.0": 1231308,
+      "2.0.0": 1231638
     }
   }
 }

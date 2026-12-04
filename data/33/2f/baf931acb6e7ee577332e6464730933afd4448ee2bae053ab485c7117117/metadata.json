@@ -5524,6 +5524,101 @@
       "since": "271.4284",
       "until": "271.4284",
       "compatibility_overrides": []
+    },
+    "1231546": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/14636/1231546/pest-271.4375.0.zip?updateId=1231546&pluginId=14636&family=INTELLIJ",
+      "sha256": "PZaKAgDC++PaAvprq1DInZy6YPhGs6uKtRKfm2OIHR4=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.analysis",
+        "intellij.platform.smRunner",
+        "intellij.platform.analysis.impl",
+        "intellij.platform.structureView",
+        "intellij.xml.psi.impl",
+        "intellij.platform.execution.impl",
+        "intellij.php.backend",
+        "intellij.platform.util.ui",
+        "intellij.platform.core.ui",
+        "intellij.php",
+        "intellij.platform.testIntegration",
+        "intellij.xml.dom.impl",
+        "intellij.platform.editor.ui",
+        "intellij.platform.ide.core",
+        "intellij.platform.testRunner",
+        "intellij.platform.consoleView.impl",
+        "intellij.platform.lang.core",
+        "intellij.libraries.fastutil",
+        "intellij.platform.lang.impl",
+        "intellij.platform.consoleView",
+        "com.jetbrains.php",
+        "intellij.platform.core",
+        "intellij.platform.ide.core.impl",
+        "intellij.platform.core.impl",
+        "intellij.platform.lang",
+        "intellij.platform.execution",
+        "intellij.platform.remote.core",
+        "intellij.platform.util.text.matching",
+        "intellij.platform.statistics",
+        "intellij.platform.indexing",
+        "intellij.platform.projectModel",
+        "intellij.platform.ide.impl"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.coverage",
+        "com.pestphp.pest-intellij",
+        "intellij.php.coverage"
+      ],
+      "file_name": "pest-271.4375.0.zip",
+      "since": "271.4375",
+      "until": "271.4375",
+      "compatibility_overrides": []
+    },
+    "1231890": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/14636/1231890/pest-263.8311.190.zip?updateId=1231890&pluginId=14636&family=INTELLIJ",
+      "sha256": "mH0evYyo6FlxTZptqEg6MN16q16hVB12UM6gnC3BLlc=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.lang.core",
+        "intellij.libraries.fastutil",
+        "intellij.platform.lang.impl",
+        "intellij.platform.statistics",
+        "intellij.platform.ide.impl",
+        "intellij.platform.editor.ui",
+        "intellij.platform.ide.core.impl",
+        "intellij.platform.remote.core",
+        "intellij.platform.structureView",
+        "intellij.xml.psi.impl",
+        "intellij.platform.core",
+        "intellij.platform.ide.core",
+        "intellij.platform.testRunner",
+        "intellij.platform.core.impl",
+        "intellij.platform.analysis.impl",
+        "intellij.platform.util.text.matching",
+        "intellij.platform.execution.impl",
+        "intellij.platform.indexing",
+        "intellij.platform.projectModel",
+        "intellij.php.backend",
+        "intellij.platform.lang",
+        "intellij.platform.execution",
+        "intellij.platform.analysis",
+        "intellij.platform.smRunner",
+        "intellij.platform.testIntegration",
+        "intellij.xml.dom.impl",
+        "intellij.platform.consoleView",
+        "com.jetbrains.php",
+        "intellij.platform.consoleView.impl",
+        "intellij.platform.util.ui",
+        "intellij.platform.core.ui"
+      ],
+      "optional_dependencies": [
+        "intellij.php.coverage",
+        "intellij.platform.coverage",
+        "com.pestphp.pest-intellij"
+      ],
+      "file_name": "pest-263.8311.190.zip",
+      "since": "263.8311",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -5583,7 +5678,8 @@
     },
     "nightly": {
       "243.16718.22": 608132,
-      "271.4284.0": 1231085
+      "271.4284.0": 1231085,
+      "271.4375.0": 1231546
     },
     "stable": {
       "0.3.0": 93817,
@@ -5850,6 +5946,7 @@
       "263.7307.352": 1227337,
       "263.7307.44": 1201062,
       "263.8311.111": 1229348,
+      "263.8311.190": 1231890,
       "263.8311.30": 1224707
     }
   }

@@ -1240,6 +1240,41 @@
       "since": "233.0",
       "until": "243.*",
       "compatibility_overrides": []
+    },
+    "1231813": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30630/1231813/flexible-haskell-2026.1.83.zip?updateId=1231813&pluginId=30630&family=INTELLIJ",
+      "sha256": "n0bZR1ZzUA3AxadJK8aw9n9GdTjTmHjidWsU/omru1Y=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.marketplace",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.backend",
+        "org.intellij.intelliLang",
+        "com.intellij.modules.pty4j"
+      ],
+      "file_name": "flexible-haskell-2026.1.83.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1231814": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30630/1231814/flexible-haskell-2026.1.83-243.zip?updateId=1231814&pluginId=30630&family=INTELLIJ",
+      "sha256": "9hd/ZShLhl5IHzzHv3ei6pv2XLZAh8mmMvb22tAgjKE=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.intellij.intelliLang",
+        "intellij.platform.backend",
+        "com.intellij.modules.pty4j"
+      ],
+      "file_name": "flexible-haskell-2026.1.83-243.zip",
+      "since": "233.0",
+      "until": "243.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -1324,6 +1359,8 @@
       "2026.1.81-243": 1230470,
       "2026.1.82": 1230906,
       "2026.1.82-243": 1230908,
+      "2026.1.83": 1231813,
+      "2026.1.83-243": 1231814,
       "2026.1.9": 1006628
     }
   }

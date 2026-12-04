@@ -8266,6 +8266,43 @@
       "since": "271.4284",
       "until": "271.4284",
       "compatibility_overrides": []
+    },
+    "1231515": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/15184/1231515/phpstan-271.4375.0.zip?updateId=1231515&pluginId=15184&family=INTELLIJ",
+      "sha256": "NTeuLJNYYgt7rj7fDCXUqrr+mcDg8jiatfQRChxcXDY=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.analysis",
+        "com.intellij.modules.ultimate",
+        "intellij.platform.ide",
+        "intellij.platform.analysis.impl",
+        "intellij.php.backend",
+        "intellij.platform.core.ui",
+        "intellij.platform.util.ui",
+        "intellij.php",
+        "intellij.platform.concurrency",
+        "intellij.platform.editor.ui",
+        "intellij.platform.ide.core",
+        "intellij.platform.webide.impl",
+        "com.jetbrains.php",
+        "intellij.platform.core",
+        "intellij.platform.execution",
+        "intellij.libraries.gson",
+        "intellij.platform.core.impl",
+        "intellij.platform.remote.core",
+        "intellij.libraries.snakeyaml",
+        "intellij.platform.ide.impl",
+        "intellij.platform.projectModel"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.projectModel.impl",
+        "com.intellij.php.tools.quality.phpstan",
+        "org.jetbrains.plugins.phpstorm-remote-interpreter"
+      ],
+      "file_name": "phpstan-271.4375.0.zip",
+      "since": "271.4375",
+      "until": "271.4375",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -8274,7 +8311,8 @@
     },
     "nightly": {
       "243.16718.22": 608141,
-      "271.4284.0": 1231079
+      "271.4284.0": 1231079,
+      "271.4375.0": 1231515
     },
     "stable": {
       "203.4449.22": 99117,

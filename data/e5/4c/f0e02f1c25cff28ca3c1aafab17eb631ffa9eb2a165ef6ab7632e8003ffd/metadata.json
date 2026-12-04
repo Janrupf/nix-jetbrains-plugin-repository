@@ -31,12 +31,30 @@
       "since": "242.0",
       "until": "262.*",
       "compatibility_overrides": []
+    },
+    "1231624": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36676/1231624/PiJBridge-0.3.0.zip?updateId=1231624&pluginId=36676&family=INTELLIJ",
+      "sha256": "oxccsBAW2cnGPSy8sfs7vl21N49ndFSQRLrKnw+dhAk=",
+      "channel": "testing",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.terminal"
+      ],
+      "file_name": "PiJBridge-0.3.0.zip",
+      "since": "253.0",
+      "until": "262.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.2.4": 1231276,
       "0.2.5": 1231289
+    },
+    "testing": {
+      "0.3.0": 1231624
     }
   }
 }
