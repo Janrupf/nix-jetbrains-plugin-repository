@@ -2,44 +2,6 @@
   "xml_id": "com.github.btakita.agent-doc",
   "numeric_id": 35436,
   "updates": {
-    "1211799": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/35436/1211799/agent-doc-jetbrains-262-0.2.910.zip?updateId=1211799&pluginId=35436&family=INTELLIJ",
-      "sha256": "gJj6U4jD40uoeenznVp9ee7lnkL2HFDeqXfOQebcJAM=",
-      "channel": "stable",
-      "dependencies": [],
-      "optional_dependencies": [
-        "intellij.platform.vcs",
-        "org.jetbrains.plugins.terminal",
-        "intellij.platform.frontend",
-        "intellij.platform.kernel.backend",
-        "agent.doc.shared",
-        "org.intellij.plugins.markdown",
-        "intellij.platform.backend"
-      ],
-      "file_name": "agent-doc-jetbrains-262-0.2.910.zip",
-      "since": "262.0",
-      "until": "262.*",
-      "compatibility_overrides": []
-    },
-    "1211800": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/35436/1211800/agent-doc-jetbrains-263-0.2.911.zip?updateId=1211800&pluginId=35436&family=INTELLIJ",
-      "sha256": "+zQfs3+no7oMJodqacSMg5vGcJxf+jzv9PPrfG+T1e0=",
-      "channel": "stable",
-      "dependencies": [],
-      "optional_dependencies": [
-        "intellij.platform.vcs",
-        "org.jetbrains.plugins.terminal",
-        "intellij.platform.frontend",
-        "intellij.platform.kernel.backend",
-        "agent.doc.shared",
-        "intellij.platform.backend",
-        "org.intellij.plugins.markdown"
-      ],
-      "file_name": "agent-doc-jetbrains-263-0.2.911.zip",
-      "since": "263.0",
-      "until": "263.*",
-      "compatibility_overrides": []
-    },
     "1214302": {
       "download_url": "https://downloads.marketplace.jetbrains.com/files/35436/1214302/agent-doc-jetbrains-0.2.943.zip?updateId=1214302&pluginId=35436&family=INTELLIJ",
       "sha256": "bVI7qCAbOmdt4OwwGhx6MbaFpGZteVK9jxAuMRlDx2s=",
@@ -881,6 +843,41 @@
       "since": "262.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1232204": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35436/1232204/agent-doc-jetbrains-0.2.1125.zip?updateId=1232204&pluginId=35436&family=INTELLIJ",
+      "sha256": "P7aQ5ZrvbQVFfEpC1h3NwsMU7xYovdwNvk7onl+On0U=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.intellij.plugins.markdown",
+        "org.jetbrains.plugins.terminal"
+      ],
+      "file_name": "agent-doc-jetbrains-0.2.1125.zip",
+      "since": "242.0",
+      "until": "261.*",
+      "compatibility_overrides": []
+    },
+    "1232205": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35436/1232205/agent-doc-jetbrains-262-0.2.1126.zip?updateId=1232205&pluginId=35436&family=INTELLIJ",
+      "sha256": "SjA2HIN0mXjslTyaAUUSeDFxqO7Gh3WcuIGQpB7ItkA=",
+      "channel": "stable",
+      "dependencies": [],
+      "optional_dependencies": [
+        "intellij.platform.backend",
+        "intellij.platform.frontend",
+        "org.intellij.plugins.markdown",
+        "intellij.platform.vcs",
+        "intellij.platform.kernel.backend",
+        "org.jetbrains.plugins.terminal",
+        "agent.doc.shared"
+      ],
+      "file_name": "agent-doc-jetbrains-262-0.2.1126.zip",
+      "since": "262.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -912,8 +909,8 @@
       "0.2.1112": 1230606,
       "0.2.1115": 1231482,
       "0.2.1116": 1231483,
-      "0.2.910": 1211799,
-      "0.2.911": 1211800,
+      "0.2.1125": 1232204,
+      "0.2.1126": 1232205,
       "0.2.943": 1214302,
       "0.2.944": 1214303,
       "0.2.945": 1214304,

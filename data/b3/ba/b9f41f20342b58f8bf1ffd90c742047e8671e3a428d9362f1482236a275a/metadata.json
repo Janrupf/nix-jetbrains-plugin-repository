@@ -127,6 +127,24 @@
       "since": "223.0",
       "until": "252.*",
       "compatibility_overrides": []
+    },
+    "1232063": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/23160/1232063/AppwiirAndroidPlugin-1.0.10-beta-signed.zip?updateId=1232063&pluginId=23160&family=INTELLIJ",
+      "sha256": "Ck9pbIbvXPrQcTK9W9xH6XpljfExBO4IG5wwwRnajBg=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "org.intellij.groovy",
+        "com.intellij.modules.java",
+        "org.jetbrains.kotlin",
+        "com.intellij.modules.lang",
+        "org.jetbrains.plugins.gradle"
+      ],
+      "optional_dependencies": [],
+      "file_name": "AppwiirAndroidPlugin-1.0.10-beta-signed.zip",
+      "since": "252.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -138,6 +156,9 @@
       "1.0.7-beta": 740297,
       "1.0.8-beta": 799826,
       "1.0.9-beta": 912529
+    },
+    "stable": {
+      "1.0.10-beta": 1232063
     }
   }
 }
