@@ -349,10 +349,27 @@
       "since": "261.27258.136",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1233024": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/32979/1233024/ZooCode-3.100.0.zip?updateId=1233024&pluginId=32979&family=INTELLIJ",
+      "sha256": "SEIja3J0SK7uWsu5W7F7Gbd6dqCoUofDyxakoM9SKmg=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "org.jetbrains.plugins.terminal"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "ZooCode-3.100.0.zip",
+      "since": "261.27258.136",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
+      "3.100.0": 1233024,
       "3.70.0": 1110698,
       "3.70.1": 1112672,
       "3.72.0": 1116671,

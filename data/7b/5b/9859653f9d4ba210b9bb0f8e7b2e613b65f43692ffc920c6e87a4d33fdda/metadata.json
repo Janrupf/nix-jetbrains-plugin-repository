@@ -2408,6 +2408,26 @@
       "since": "253.0",
       "until": "261.*",
       "compatibility_overrides": []
+    },
+    "1233282": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/8115/1233282/intellij-dlanguage.zip?updateId=1233282&pluginId=8115&family=INTELLIJ",
+      "sha256": "msABGHW3Y1t2PRSMMwAt+W9D1vCQsZ72jgSglzgLYSI=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.lang",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.json"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.cidr.debugger",
+        "com.intellij.copyright",
+        "com.intellij.modules.cidr.lang",
+        "com.intellij.modules.java"
+      ],
+      "file_name": "intellij-dlanguage.zip",
+      "since": "262.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -2588,7 +2608,8 @@
       "1.39.1": 935270,
       "1.39.2": 952451,
       "1.39.3": 956590,
-      "1.39.4": 1010255
+      "1.39.4": 1010255,
+      "1.40": 1233282
     }
   }
 }

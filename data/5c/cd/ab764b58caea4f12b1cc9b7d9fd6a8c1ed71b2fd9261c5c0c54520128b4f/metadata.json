@@ -2,9 +2,9 @@
   "xml_id": "cn.com.twoke.plugins.mybatis-plus-log",
   "numeric_id": 37053,
   "updates": {
-    "1232749": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/37053/1232749/mybatis-plus-sql-log-1.1.22.zip?updateId=1232749&pluginId=37053&family=INTELLIJ",
-      "sha256": "Ce75VOd8laqvtTcgY/oTjkBPNb7+7K1sXXBPaIq9OJk=",
+    "1233053": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37053/1233053/mybatis-plus-sql-log-1.4.6.zip?updateId=1233053&pluginId=37053&family=INTELLIJ",
+      "sha256": "bdQyKZZgD3S5fpV8w2OZ/6AYIqdK0RTthGKB6KDUNS8=",
       "channel": "stable",
       "dependencies": [
         "com.intellij.modules.platform",
@@ -12,15 +12,38 @@
         "com.intellij.modules.java"
       ],
       "optional_dependencies": [],
-      "file_name": "mybatis-plus-sql-log-1.1.22.zip",
+      "file_name": "mybatis-plus-sql-log-1.4.6.zip",
       "since": "251.0",
+      "until": null,
+      "compatibility_overrides": [
+        {
+          "applies_since": "241.0",
+          "applies_until": "999.99999",
+          "compatible_since": "251.0",
+          "compatible_until": "999.99999"
+        }
+      ]
+    },
+    "1233058": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37053/1233058/mybatis-plus-sql-log-1.4.8.zip?updateId=1233058&pluginId=37053&family=INTELLIJ",
+      "sha256": "nkHS+vFxz37YmKVpsnxoGruEtVPwIMT2LXZIvSAzUu4=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.java",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.java"
+      ],
+      "optional_dependencies": [],
+      "file_name": "mybatis-plus-sql-log-1.4.8.zip",
+      "since": "241.0",
       "until": null,
       "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.1.22": 1232749
+      "1.4.6": 1233053,
+      "1.4.8": 1233058
     }
   }
 }

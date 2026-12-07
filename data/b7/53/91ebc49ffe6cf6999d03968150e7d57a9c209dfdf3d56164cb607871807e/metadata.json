@@ -85,6 +85,48 @@
       "since": "253.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1233039": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31018/1233039/kmp-resources-2.0.0.zip?updateId=1233039&pluginId=31018&family=INTELLIJ",
+      "sha256": "PosUFtmCYx8Gss03WQuPPrWeb7Z6Ttd6iDS9zFUGlzU=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "org.jetbrains.kotlin"
+      ],
+      "optional_dependencies": [],
+      "file_name": "kmp-resources-2.0.0.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1233107": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31018/1233107/kmp-resources-2.0.1-rc.1.zip?updateId=1233107&pluginId=31018&family=INTELLIJ",
+      "sha256": "z0zT5Dk51OZ2nEaB/itEa399xrqNoqKU1G08GB7aUxQ=",
+      "channel": "rc",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "org.jetbrains.kotlin"
+      ],
+      "optional_dependencies": [],
+      "file_name": "kmp-resources-2.0.1-rc.1.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1233195": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31018/1233195/kmp-resources-2.0.1.zip?updateId=1233195&pluginId=31018&family=INTELLIJ",
+      "sha256": "8Je9Z6kIlwFYcAU3F3pc1SB3jZYKIHagCxZGtdIe0gI=",
+      "channel": "stable",
+      "dependencies": [
+        "org.jetbrains.kotlin",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "kmp-resources-2.0.1.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -93,12 +135,15 @@
     },
     "rc": {
       "2.0.0-rc.1": 1232693,
-      "2.0.0-rc.2": 1232872
+      "2.0.0-rc.2": 1232872,
+      "2.0.1-rc.1": 1233107
     },
     "stable": {
       "1.0.0": 1003188,
       "1.1.0": 1007659,
-      "1.1.1": 1007943
+      "1.1.1": 1007943,
+      "2.0.0": 1233039,
+      "2.0.1": 1233195
     }
   }
 }
