@@ -63,11 +63,130 @@
           "compatible_until": "263.*"
         }
       ]
+    },
+    "1233412": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36618/1233412/clion-qnx-263.8311.200.zip?updateId=1233412&pluginId=36618&family=INTELLIJ",
+      "sha256": "rRKVsx6BEj5VjZrVNQUBqObymEGaSDS7rPVh1pdZ60k=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.clion.ide.customization",
+        "com.intellij.modules.ultimate"
+      ],
+      "optional_dependencies": [
+        "intellij.cidr.psi.base",
+        "intellij.clion.embedded.core",
+        "intellij.clion.execution",
+        "intellij.profiler.clion",
+        "intellij.cidr.execution",
+        "intellij.cidr.profiling",
+        "intellij.platform.core.ui",
+        "intellij.cidr.debugger.core",
+        "intellij.clion.qnx.core",
+        "intellij.platform.ssh",
+        "intellij.cidr.workspaceModel",
+        "intellij.cidr.core",
+        "intellij.platform.core",
+        "intellij.platform.ssh.ui",
+        "intellij.platform.consoleView.impl",
+        "intellij.platform.ide.core",
+        "intellij.cidr.debugger.backend",
+        "intellij.platform.ide.impl",
+        "intellij.platform.editor.ui",
+        "intellij.cidr.util.execution",
+        "intellij.clion.makefile.core",
+        "intellij.platform.backend",
+        "intellij.cidr.debugger.profiles.backend",
+        "intellij.platform.consoleView",
+        "intellij.cidr.projectModel",
+        "intellij.clion.toolchains",
+        "intellij.platform.util.ui",
+        "intellij.platform.debugger",
+        "intellij.platform.execution",
+        "intellij.libraries.schema.kenerator",
+        "intellij.platform.projectModel",
+        "intellij.cidr.runner",
+        "intellij.platform.ide",
+        "intellij.platform.execution.impl",
+        "intellij.platform.eel.provider",
+        "intellij.platform.remote.core",
+        "intellij.platform.ssh.core",
+        "intellij.platform.statistics",
+        "intellij.libraries.kotlinx.serialization.core",
+        "intellij.clion.externalSystem"
+      ],
+      "file_name": "clion-qnx-263.8311.200.zip",
+      "since": "263.8311",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1233418": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36618/1233418/clion-qnx-263.7307.376.zip?updateId=1233418&pluginId=36618&family=INTELLIJ",
+      "sha256": "cfNPANrH9cJV68qqndE2168QDTuUiJGVtKD89bwXbe0=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.clion.ide.customization",
+        "com.intellij.modules.ultimate"
+      ],
+      "optional_dependencies": [
+        "intellij.clion.embedded.core",
+        "intellij.libraries.kotlinx.serialization.core",
+        "intellij.clion.externalSystem",
+        "intellij.platform.remote.core",
+        "intellij.cidr.psi.base",
+        "intellij.cidr.execution",
+        "intellij.clion.execution",
+        "intellij.profiler.clion",
+        "intellij.cidr.workspaceModel",
+        "intellij.cidr.debugger.core",
+        "intellij.clion.qnx.core",
+        "intellij.cidr.core",
+        "intellij.platform.core",
+        "intellij.platform.ssh.ui",
+        "intellij.platform.ssh",
+        "intellij.cidr.debugger.profiles.backend",
+        "intellij.platform.consoleView",
+        "intellij.platform.consoleView.impl",
+        "intellij.platform.ide.core",
+        "intellij.platform.util.ui",
+        "intellij.cidr.profiling",
+        "intellij.platform.ide.impl",
+        "intellij.cidr.debugger.backend",
+        "intellij.clion.makefile.core",
+        "intellij.cidr.runner",
+        "intellij.platform.core.ui",
+        "intellij.platform.eel.provider",
+        "intellij.clion.toolchains",
+        "intellij.platform.projectModel",
+        "intellij.cidr.projectModel",
+        "intellij.platform.backend",
+        "intellij.platform.debugger",
+        "intellij.platform.ssh.core",
+        "intellij.platform.execution",
+        "intellij.platform.statistics",
+        "intellij.libraries.schema.kenerator",
+        "intellij.platform.editor.ui",
+        "intellij.platform.ide",
+        "intellij.cidr.util.execution",
+        "intellij.platform.execution.impl"
+      ],
+      "file_name": "clion-qnx-263.7307.376.zip",
+      "since": "263.7307.368",
+      "until": "263.*",
+      "compatibility_overrides": [
+        {
+          "applies_since": "263.7307",
+          "applies_until": "263.*",
+          "compatible_since": "263.7307.368",
+          "compatible_until": "263.*"
+        }
+      ]
     }
   },
   "channels": {
     "stable": {
-      "263.7307.368": 1230363
+      "263.7307.368": 1230363,
+      "263.7307.376": 1233418,
+      "263.8311.200": 1233412
     }
   }
 }

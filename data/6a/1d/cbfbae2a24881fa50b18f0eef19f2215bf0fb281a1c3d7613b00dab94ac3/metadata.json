@@ -1,6 +1,58 @@
 {
   "xml_id": "org.vidbg",
   "numeric_id": 36443,
-  "updates": {},
-  "channels": {}
+  "updates": {
+    "1233170": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36443/1233170/ViDBG-1.0.0-alpha.zip?updateId=1233170&pluginId=36443&family=INTELLIJ",
+      "sha256": "mWc2FIIeyJxMliCgtUJ4baKRuACK0ctOHYOPGKfvE3w=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "intellij.python.dap.plugin",
+        "com.intellij.modules.rider",
+        "com.jetbrains.php",
+        "org.jetbrains.plugins.ruby",
+        "com.intellij.java",
+        "JavaScriptDebugger",
+        "org.jetbrains.plugins.go",
+        "PythonCore",
+        "com.intellij.nativeDebug"
+      ],
+      "file_name": "ViDBG-1.0.0-alpha.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1233709": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36443/1233709/ViDBG-1.0.1-alpha.zip?updateId=1233709&pluginId=36443&family=INTELLIJ",
+      "sha256": "ZIdjx2VTKcnCdoEZpqh/53ZARmsNQgQUvObqQElYjXQ=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.nativeDebug",
+        "org.jetbrains.plugins.go",
+        "PythonCore",
+        "com.jetbrains.php",
+        "org.jetbrains.plugins.ruby",
+        "com.intellij.modules.rider",
+        "com.intellij.java",
+        "intellij.python.dap.plugin",
+        "JavaScriptDebugger"
+      ],
+      "file_name": "ViDBG-1.0.1-alpha.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
+    }
+  },
+  "channels": {
+    "stable": {
+      "1.0.0-alpha": 1233170,
+      "1.0.1-alpha": 1233709
+    }
+  }
 }

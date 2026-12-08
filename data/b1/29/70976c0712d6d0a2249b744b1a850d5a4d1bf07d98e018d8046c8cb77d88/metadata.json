@@ -3113,6 +3113,75 @@
       "since": "243.21565.193",
       "until": "243.*",
       "compatibility_overrides": []
+    },
+    "1233969": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34234/1233969/archverity-protected-signed.zip?updateId=1233969&pluginId=34234&family=INTELLIJ",
+      "sha256": "YRKjjBKYjFQCx9tY4d4n+outtA8C80h+5EKRv7ehpOc=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.java",
+        "com.intellij.modules.platform",
+        "intellij.rd.platform",
+        "archflow.domain",
+        "archflow.developer.core"
+      ],
+      "optional_dependencies": [
+        "archflow.protocol.kafka",
+        "com.jetbrains.sh",
+        "archflow.backend",
+        "archflow.config.yaml",
+        "intellij.platform.rpc.backend",
+        "JavaScript",
+        "archflow.java.analyzer",
+        "archflow.frontend",
+        "org.jetbrains.kotlin",
+        "com.intellij.modules.xml",
+        "intellij.platform.kernel.backend",
+        "org.jetbrains.plugins.yaml",
+        "com.intellij.mcpServer",
+        "com.intellij.modules.vcs",
+        "archflow.shared",
+        "intellij.platform.ui.jcef",
+        "archflow.protocol.http",
+        "archflow.kotlin.analyzer",
+        "intellij.platform.backend"
+      ],
+      "file_name": "archverity-protected-signed.zip",
+      "since": "253.33813.55",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1233970": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34234/1233970/archverity-protected-signed.zip?updateId=1233970&pluginId=34234&family=INTELLIJ",
+      "sha256": "yY1XklD3YSgtL4lAJi16PYixeTGCWAv9/j2kWF5xi1g=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.java",
+        "com.intellij.modules.platform",
+        "archflow.domain",
+        "archflow.developer.core"
+      ],
+      "optional_dependencies": [
+        "archflow.shared",
+        "org.jetbrains.plugins.yaml",
+        "archflow.protocol.kafka",
+        "com.intellij.modules.vcs",
+        "com.jetbrains.sh",
+        "archflow.config.yaml",
+        "JavaScript",
+        "archflow.backend",
+        "archflow.java.analyzer",
+        "archflow.frontend",
+        "intellij.platform.kernel.backend",
+        "archflow.kotlin.analyzer",
+        "com.intellij.modules.xml",
+        "archflow.protocol.http",
+        "org.jetbrains.kotlin"
+      ],
+      "file_name": "archverity-protected-signed.zip",
+      "since": "243.21565.193",
+      "until": "243.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -3208,7 +3277,9 @@
       "7.1.1": 1230896,
       "7.1.1-2024.3": 1230899,
       "7.2.0": 1233306,
-      "7.2.0-2024.3": 1233307
+      "7.2.0-2024.3": 1233307,
+      "7.3.0": 1233969,
+      "7.3.0-2024.3": 1233970
     }
   }
 }
