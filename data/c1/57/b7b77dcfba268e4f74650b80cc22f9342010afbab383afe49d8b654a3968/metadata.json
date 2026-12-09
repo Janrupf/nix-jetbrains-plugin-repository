@@ -58,8 +58,15 @@
       "optional_dependencies": [],
       "file_name": "fix-plugin-1.0.2.zip",
       "since": "223.0",
-      "until": null,
-      "compatibility_overrides": []
+      "until": "262.*",
+      "compatibility_overrides": [
+        {
+          "applies_since": "223.0",
+          "applies_until": "999.99999",
+          "compatible_since": "223.0",
+          "compatible_until": "262.*"
+        }
+      ]
     },
     "1233984": {
       "download_url": "https://downloads.marketplace.jetbrains.com/files/23052/1233984/fix-plugin-1.0.3.zip?updateId=1233984&pluginId=23052&family=INTELLIJ",
@@ -73,6 +80,19 @@
       "since": "233.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1234522": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/23052/1234522/fix-plugin-1.0.4.zip?updateId=1234522&pluginId=23052&family=INTELLIJ",
+      "sha256": "M/11ellWYBzVmmL11VCXlALUg6RxiL+z+95MjbR9sv8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "fix-plugin-1.0.4.zip",
+      "since": "233.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -81,7 +101,8 @@
       "1.0.0-beta.2": 429896,
       "1.0.1": 507085,
       "1.0.2": 762627,
-      "1.0.3": 1233984
+      "1.0.3": 1233984,
+      "1.0.4": 1234522
     }
   }
 }

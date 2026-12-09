@@ -40,13 +40,43 @@
       "since": "233.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1234407": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36340/1234407/hubitat-intellij-plugin-26.12.8-1545.zip?updateId=1234407&pluginId=36340&family=INTELLIJ",
+      "sha256": "zQU9KA5pspjp3TnUKHr2YJO3xYAduw8bJX7m1z7YgLE=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "hubitat-intellij-plugin-26.12.8-1545.zip",
+      "since": "233.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1234466": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36340/1234466/hubitat-intellij-plugin-26.12.8-1751.zip?updateId=1234466&pluginId=36340&family=INTELLIJ",
+      "sha256": "+47udq7+XabRzmKZwl6EzPQ19Ob3ufnpSfeIs3BU+UQ=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.intellij.groovy"
+      ],
+      "file_name": "hubitat-intellij-plugin-26.12.8-1751.zip",
+      "since": "233.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "26.11.20-1407": 1225553,
       "26.11.20-1919": 1225556,
-      "26.11.24-1629": 1228086
+      "26.11.24-1629": 1228086,
+      "26.12.8-1545": 1234407,
+      "26.12.8-1751": 1234466
     }
   }
 }

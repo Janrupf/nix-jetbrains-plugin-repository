@@ -188,6 +188,35 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1234715": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34255/1234715/microgulp-jetbrains-2026.2_V4.3.0.zip?updateId=1234715&pluginId=34255&family=INTELLIJ",
+      "sha256": "RGiy/7KXxnQmoE4Q3YkwCK7omw6RvDxpEQdFjSolqTE=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.libraries.jcef",
+        "intellij.platform.ui.jcef",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef"
+      ],
+      "optional_dependencies": [],
+      "file_name": "microgulp-jetbrains-2026.2_V4.3.0.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1234716": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34255/1234716/microgulp-jetbrains_V4.3.0.zip?updateId=1234716&pluginId=34255&family=INTELLIJ",
+      "sha256": "7Fgbv/3Vh+1FFDj/uRGcR9l4+O/3D8nveugLlhKmic4=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "microgulp-jetbrains_V4.3.0.zip",
+      "since": "242.0",
+      "until": "261.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -204,7 +233,9 @@
       "3.0.0": 1223428,
       "3.0.0-idea262": 1223429,
       "4.0.0": 1228980,
-      "4.0.0-idea262": 1228981
+      "4.0.0-idea262": 1228981,
+      "4.3.0": 1234716,
+      "4.3.0-idea262": 1234715
     }
   }
 }

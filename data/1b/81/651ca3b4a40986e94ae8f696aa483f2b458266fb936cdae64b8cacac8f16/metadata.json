@@ -19,11 +19,29 @@
       "since": "261.0",
       "until": "261.*",
       "compatibility_overrides": []
+    },
+    "1234662": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37039/1234662/KNet-Android-Studio-0.2.4.zip?updateId=1234662&pluginId=37039&family=INTELLIJ",
+      "sha256": "Xc874T9Zwq11iqDZM9Uah99Gnj8VE8tkxmuob29dAsg=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.libraries.skiko",
+        "intellij.libraries.compose.foundation.desktop",
+        "com.intellij.modules.platform",
+        "intellij.libraries.compose.runtime.desktop",
+        "intellij.platform.compose"
+      ],
+      "optional_dependencies": [],
+      "file_name": "KNet-Android-Studio-0.2.4.zip",
+      "since": "261.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "0.2.3": 1232620
+      "0.2.3": 1232620,
+      "0.2.4": 1234662
     }
   }
 }

@@ -726,6 +726,42 @@
       "since": "261.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1234468": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/18813/1234468/ddev-intellij-plugin-1.3.0_251.zip?updateId=1234468&pluginId=18813&family=INTELLIJ",
+      "sha256": "WLDv3aBDQBxS8rLepWmw6B1lhKtvab+reV795DzFZ0Q=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.phpstorm-remote-interpreter",
+        "org.jetbrains.plugins.terminal",
+        "org.jetbrains.plugins.node-remote-interpreter",
+        "com.intellij.database"
+      ],
+      "file_name": "ddev-intellij-plugin-1.3.0_251.zip",
+      "since": "251.0",
+      "until": "253.*",
+      "compatibility_overrides": []
+    },
+    "1234469": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/18813/1234469/ddev-intellij-plugin-1.3.0_261.zip?updateId=1234469&pluginId=18813&family=INTELLIJ",
+      "sha256": "3os8JuSuMuI/VuW4/TKw7MAEQqmhvMYFSbA/6MMyksA=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.terminal",
+        "org.jetbrains.plugins.phpstorm-remote-interpreter",
+        "org.jetbrains.plugins.node-remote-interpreter",
+        "com.intellij.database"
+      ],
+      "file_name": "ddev-intellij-plugin-1.3.0_261.zip",
+      "since": "261.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -771,7 +807,9 @@
       "1.2.6": 718023,
       "1.2.7": 834912,
       "1.2.8": 974730,
-      "1.2.9": 1109314
+      "1.2.9": 1109314,
+      "1.3.0+251": 1234468,
+      "1.3.0+261": 1234469
     }
   }
 }

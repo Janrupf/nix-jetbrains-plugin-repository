@@ -33,12 +33,29 @@
       "since": "261.0",
       "until": "261.*",
       "compatibility_overrides": []
+    },
+    "1234593": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/22463/1234593/MavenHelperPro-1.1.1.zip?updateId=1234593&pluginId=22463&family=INTELLIJ",
+      "sha256": "afqzqjd96+Kk7VFOXAFIGLs+EjNqqqzziOgFrfrpk5s=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.java",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.idea",
+        "org.jetbrains.idea.maven"
+      ],
+      "optional_dependencies": [],
+      "file_name": "MavenHelperPro-1.1.1.zip",
+      "since": "202.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.0.0": 375619,
-      "1.1.0": 1093728
+      "1.1.0": 1093728,
+      "1.1.1": 1234593
     }
   }
 }
