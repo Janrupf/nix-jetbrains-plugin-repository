@@ -21,11 +21,50 @@
       "since": "233.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1234966": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37043/1234966/Smart_Input_Pro-2.4.6-goland.zip?updateId=1234966&pluginId=37043&family=INTELLIJ",
+      "sha256": "KHmWegAFlsisPFWcQaTQzkYTrOP1xuyuO2KTnqOJqBk=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.goland",
+        "com.intellij.modules.platform",
+        "org.jetbrains.plugins.go"
+      ],
+      "optional_dependencies": [
+        "IdeaVIM",
+        "AceJump"
+      ],
+      "file_name": "Smart_Input_Pro-2.4.6-goland.zip",
+      "since": "233.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1234969": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37043/1234969/Smart_Input_Pro-2.4.6-pycharm.zip?updateId=1234969&pluginId=37043&family=INTELLIJ",
+      "sha256": "95zLg+te2i5Y1YJIprUiyA0TvBe8EWQt1CXWOPeoTXk=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.pycharm"
+      ],
+      "optional_dependencies": [
+        "IdeaVIM",
+        "AceJump",
+        "PythonCore",
+        "Pythonid"
+      ],
+      "file_name": "Smart_Input_Pro-2.4.6-pycharm.zip",
+      "since": "233.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "2.4.6": 1232691
+      "2.4.6": 1232691,
+      "2.4.6-goland": 1234966,
+      "2.4.6-pycharm": 1234969
     }
   }
 }

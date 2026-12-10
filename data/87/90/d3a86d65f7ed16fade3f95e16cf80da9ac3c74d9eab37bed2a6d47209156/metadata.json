@@ -49,13 +49,31 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1234855": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37112/1234855/chipprobe-debugger-0.3.0.zip?updateId=1234855&pluginId=37112&family=INTELLIJ",
+      "sha256": "B/M+WbZyeWPfy+RPeWrHg3HBMHI3ruAhAUME6WE5CGE=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.xdebugger"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.terminal",
+        "com.jetbrains.rust"
+      ],
+      "file_name": "chipprobe-debugger-0.3.0.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.1.0": 1233111,
       "0.2.0": 1233424,
-      "0.2.2": 1233976
+      "0.2.2": 1233976,
+      "0.3.0": 1234855
     }
   }
 }

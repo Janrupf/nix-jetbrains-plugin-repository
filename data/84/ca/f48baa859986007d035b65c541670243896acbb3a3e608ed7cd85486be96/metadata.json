@@ -14,10 +14,24 @@
       "since": "253.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1234904": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35640/1234904/TUF_DSA_PLUGIN-1.0.0.zip?updateId=1234904&pluginId=35640&family=INTELLIJ",
+      "sha256": "7SCQyMrusEJTojlqIz5alrQinaslKxMaRT+PWdxMLd8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "TUF_DSA_PLUGIN-1.0.0.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
+      "1.0.0": 1234904,
       "1.0.0-SNAPSHOT": 1206258
     }
   }

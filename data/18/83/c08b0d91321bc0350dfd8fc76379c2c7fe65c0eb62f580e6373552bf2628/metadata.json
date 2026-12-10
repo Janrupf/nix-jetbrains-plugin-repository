@@ -4546,6 +4546,96 @@
       "since": "263.8311",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1235196": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31874/1235196/platform-ijent-additionalBinaries-263.9005.22-windows-arm64.zip?updateId=1235196&pluginId=31874&family=INTELLIJ",
+      "sha256": "DAO3TbbUBh1vC122yvQrqhP95r5+LRfHuZ+jWQuH7+U=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.os.windows",
+        "intellij.platform.ijent.impl"
+      ],
+      "optional_dependencies": [],
+      "file_name": "platform-ijent-additionalBinaries-263.9005.22-windows-arm64.zip",
+      "since": "263.9005",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1235211": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31874/1235211/platform-ijent-additionalBinaries-263.9005.22-windows-x86_64.zip?updateId=1235211&pluginId=31874&family=INTELLIJ",
+      "sha256": "f1oj3HgGX+GLhmdTdNf21KU+sW0IO+W+1Itq1vNTsDI=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.os.windows",
+        "intellij.platform.ijent.impl"
+      ],
+      "optional_dependencies": [],
+      "file_name": "platform-ijent-additionalBinaries-263.9005.22-windows-x86_64.zip",
+      "since": "263.9005",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1235241": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31874/1235241/platform-ijent-additionalBinaries-263.9005.22-linux-x86_64.zip?updateId=1235241&pluginId=31874&family=INTELLIJ",
+      "sha256": "9OpO5KxRrFnrUY9iiGtqHx0dRud7Fw5hreleo/LOl18=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.os.linux",
+        "intellij.platform.ijent.impl"
+      ],
+      "optional_dependencies": [],
+      "file_name": "platform-ijent-additionalBinaries-263.9005.22-linux-x86_64.zip",
+      "since": "263.9005",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1235247": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31874/1235247/platform-ijent-additionalBinaries-263.9005.22-linux-arm64.zip?updateId=1235247&pluginId=31874&family=INTELLIJ",
+      "sha256": "YmLXi2Cej8slFnMkFGEJzl2bRcW1z/llIHoAkKG01e0=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.os.linux",
+        "com.intellij.modules.arch.arm64",
+        "intellij.platform.ijent.impl"
+      ],
+      "optional_dependencies": [],
+      "file_name": "platform-ijent-additionalBinaries-263.9005.22-linux-arm64.zip",
+      "since": "263.9005",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1235271": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31874/1235271/platform-ijent-additionalBinaries-263.9005.22-mac-arm64.zip?updateId=1235271&pluginId=31874&family=INTELLIJ",
+      "sha256": "ciHJdojEhqxXvzXx/0gbxFWqcKMk+koIX3yIRGAoZGg=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.ijent.impl",
+        "com.intellij.modules.os.mac",
+        "com.intellij.modules.arch.arm64"
+      ],
+      "optional_dependencies": [],
+      "file_name": "platform-ijent-additionalBinaries-263.9005.22-mac-arm64.zip",
+      "since": "263.9005",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1235274": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31874/1235274/platform-ijent-additionalBinaries-263.9005.22-mac-x86_64.zip?updateId=1235274&pluginId=31874&family=INTELLIJ",
+      "sha256": "YfLwCTz/p35cdejyjziFbC0jrixz71KZlr7s9lmKnsE=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.os.mac",
+        "intellij.platform.ijent.impl"
+      ],
+      "optional_dependencies": [],
+      "file_name": "platform-ijent-additionalBinaries-263.9005.22-mac-x86_64.zip",
+      "since": "263.9005",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -4852,7 +4942,13 @@
       "263.8311.30-mac-arm64": 1224647,
       "263.8311.30-mac-x86_64": 1224727,
       "263.8311.30-windows-arm64": 1224705,
-      "263.8311.30-windows-x86_64": 1224694
+      "263.8311.30-windows-x86_64": 1224694,
+      "263.9005.22-linux-arm64": 1235247,
+      "263.9005.22-linux-x86_64": 1235241,
+      "263.9005.22-mac-arm64": 1235271,
+      "263.9005.22-mac-x86_64": 1235274,
+      "263.9005.22-windows-arm64": 1235196,
+      "263.9005.22-windows-x86_64": 1235211
     }
   }
 }

@@ -178,6 +178,42 @@
       "since": "253.31033.145",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1235078": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24829/1235078/yms-ide-2.5.28.zip?updateId=1235078&pluginId=24829&family=INTELLIJ",
+      "sha256": "PeA/GzqpZQ0ZHRYA9Zfp/R3yb0pml5O8ImFiovH+Efg=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.java",
+        "com.intellij.modules.platform",
+        "org.jetbrains.idea.maven"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef",
+        "Docker"
+      ],
+      "file_name": "yms-ide-2.5.28.zip",
+      "since": "253.31033.145",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1235120": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24829/1235120/yms-ide-2.5.29.zip?updateId=1235120&pluginId=24829&family=INTELLIJ",
+      "sha256": "XFUbZlnYaAbArkS91QvUHYthwA0BeKHXmSr1JgnZv6E=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.java",
+        "org.jetbrains.idea.maven"
+      ],
+      "optional_dependencies": [
+        "Docker",
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "yms-ide-2.5.29.zip",
+      "since": "253.31033.145",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -191,7 +227,9 @@
       "2.5.23": 1227757,
       "2.5.24": 1227895,
       "2.5.25": 1228230,
-      "2.5.27": 1228713
+      "2.5.27": 1228713,
+      "2.5.28": 1235078,
+      "2.5.29": 1235120
     }
   }
 }

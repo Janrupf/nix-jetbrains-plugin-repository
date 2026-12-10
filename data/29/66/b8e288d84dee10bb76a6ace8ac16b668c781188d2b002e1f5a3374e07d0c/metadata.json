@@ -1,6 +1,44 @@
 {
   "xml_id": "dev.coolbreeze.vuelite",
   "numeric_id": 37160,
-  "updates": {},
-  "channels": {}
+  "updates": {
+    "1234255": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37160/1234255/vue-lite-1.0.0.26120801.zip?updateId=1234255&pluginId=37160&family=INTELLIJ",
+      "sha256": "6wGuIhhndtxncY5U7avfzydk3FMKNArZ216SJmYoz/M=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "JavaScript",
+        "com.intellij.modules.xml",
+        "com.intellij.modules.lsp"
+      ],
+      "optional_dependencies": [],
+      "file_name": "vue-lite-1.0.0.26120801.zip",
+      "since": "261.26222.65",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1235076": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37160/1235076/vue-lite-1.1.0.zip?updateId=1235076&pluginId=37160&family=INTELLIJ",
+      "sha256": "8YNWBXozeP6TQfV5KclPPTotCeohyvY6jrHfPS54wnY=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.xml",
+        "com.intellij.modules.lsp",
+        "JavaScript",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "vue-lite-1.1.0.zip",
+      "since": "261.26222.65",
+      "until": null,
+      "compatibility_overrides": []
+    }
+  },
+  "channels": {
+    "stable": {
+      "1.0.0.26120801": 1234255,
+      "1.1.0": 1235076
+    }
+  }
 }

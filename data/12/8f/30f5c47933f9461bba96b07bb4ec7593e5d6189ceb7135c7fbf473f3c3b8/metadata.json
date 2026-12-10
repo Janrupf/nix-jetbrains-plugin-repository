@@ -32,12 +32,29 @@
       "since": "251.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1235185": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37166/1235185/terminal-flow-intellij-1.0.0.zip?updateId=1235185&pluginId=37166&family=INTELLIJ",
+      "sha256": "d2dqynoHtxhtPJNy0cSknBnEjBzO4xVY8HEndpo4qw4=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "org.jetbrains.plugins.terminal"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "terminal-flow-intellij-1.0.0.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.1.0": 1234283,
-      "0.1.1": 1234665
+      "0.1.1": 1234665,
+      "1.0.0": 1235185
     }
   }
 }

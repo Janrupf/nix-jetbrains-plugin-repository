@@ -33,12 +33,68 @@
       "since": "263.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1234766": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37198/1234766/change-tree-stats-0.2.1.zip?updateId=1234766&pluginId=37198&family=INTELLIJ",
+      "sha256": "0C8kDKVfzK+4GL5ilQ7BAH0JNHnYcOQfcoC/JFxqdYE=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "intellij.platform.collaborationTools",
+        "com.intellij.platform.vcs",
+        "intellij.platform.collaborationTools.shared",
+        "Git4Idea"
+      ],
+      "optional_dependencies": [],
+      "file_name": "change-tree-stats-0.2.1.zip",
+      "since": "263.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1234837": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37198/1234837/change-tree-stats-0.2.2.zip?updateId=1234837&pluginId=37198&family=INTELLIJ",
+      "sha256": "tvcDIvF/bQUE05WVhpPJce7Tq7sG2LzwEIYda+1pwGk=",
+      "channel": "stable",
+      "dependencies": [
+        "Git4Idea",
+        "com.intellij.platform.vcs",
+        "intellij.platform.collaborationTools.shared",
+        "com.intellij.modules.platform",
+        "intellij.platform.collaborationTools"
+      ],
+      "optional_dependencies": [],
+      "file_name": "change-tree-stats-0.2.2.zip",
+      "since": "263.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1234846": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37198/1234846/change-tree-stats-0.2.3.zip?updateId=1234846&pluginId=37198&family=INTELLIJ",
+      "sha256": "PMs/N3T6zoLn+sA7k9/uFLCFhBlkjNediqP2VOOrVpA=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.platform.vcs",
+        "Git4Idea"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.collaborationTools.shared",
+        "org.jetbrains.plugins.gitlab",
+        "intellij.platform.collaborationTools"
+      ],
+      "file_name": "change-tree-stats-0.2.3.zip",
+      "since": "263.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.1.0": 1234754,
-      "0.2.0": 1234755
+      "0.2.0": 1234755,
+      "0.2.1": 1234766,
+      "0.2.2": 1234837,
+      "0.2.3": 1234846
     }
   }
 }
