@@ -43,13 +43,28 @@
       "since": "222.0",
       "until": "242.*",
       "compatibility_overrides": []
+    },
+    "1235663": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/33271/1235663/maven-deploy-plugin-1.2.1.zip?updateId=1235663&pluginId=33271&family=INTELLIJ",
+      "sha256": "MNn7syKNOvKNGcwWCKO/kspiRv/813B2H8Th9n+NxJg=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "org.jetbrains.idea.maven"
+      ],
+      "optional_dependencies": [],
+      "file_name": "maven-deploy-plugin-1.2.1.zip",
+      "since": "222.0",
+      "until": "242.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.0.0": 1125406,
       "1.1.0": 1197835,
-      "1.2.0": 1229125
+      "1.2.0": 1229125,
+      "1.2.1": 1235663
     }
   }
 }

@@ -2,19 +2,6 @@
   "xml_id": "com.gegeking.markovel",
   "numeric_id": 36564,
   "updates": {
-    "1229881": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/36564/1229881/markovel-idea-1.0.0.zip?updateId=1229881&pluginId=36564&family=INTELLIJ",
-      "sha256": "I20S/Kti7WuBgLuj6Ajqo7VhrlL+dHzflKG7wI2IwYo=",
-      "channel": "stable",
-      "dependencies": [
-        "com.intellij.modules.platform"
-      ],
-      "optional_dependencies": [],
-      "file_name": "markovel-idea-1.0.0.zip",
-      "since": "242.0",
-      "until": null,
-      "compatibility_overrides": []
-    },
     "1229966": {
       "download_url": "https://downloads.marketplace.jetbrains.com/files/36564/1229966/markovel-idea-1.0.1.zip?updateId=1229966&pluginId=36564&family=INTELLIJ",
       "sha256": "9EOHJ8za/cEEVLu849WcaNaYkBSqO3bPvDsfZudn3Nc=",
@@ -74,15 +61,30 @@
       "since": "242.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1235771": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36564/1235771/markovel-idea-1.0.5.zip?updateId=1235771&pluginId=36564&family=INTELLIJ",
+      "sha256": "PwA9cT+xF35H86udlYfcCq6ryPxnbwTtZhxTiQRnt+Q=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "markovel-idea-1.0.5.zip",
+      "since": "242.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.0": 1229881,
       "1.0.1": 1229966,
       "1.0.2": 1229972,
       "1.0.3": 1231307,
-      "1.0.4": 1232372
+      "1.0.4": 1232372,
+      "1.0.5": 1235771
     }
   }
 }

@@ -240,9 +240,64 @@
       "since": "263.7307.214",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1235608": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/33335/1235608/rustrover-solana-271.5042.0.zip?updateId=1235608&pluginId=33335&family=INTELLIJ",
+      "sha256": "JVvgl0DbfnFMFw51JsHSS7+MfDgiSO9RoBmy414u+VU=",
+      "channel": "nightly",
+      "dependencies": [
+        "com.intellij.modules.solana-plugin-capable",
+        "com.jetbrains.rust"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.lang.impl",
+        "intellij.platform.lang.core",
+        "intellij.libraries.jackson.dataformat.toml",
+        "intellij.platform.welcomeScreen.impl",
+        "intellij.rustrover.solana",
+        "intellij.toml.json",
+        "intellij.platform.util.progress",
+        "intellij.json.backend",
+        "intellij.platform.editor.ui",
+        "intellij.platform.ide",
+        "NodeJS",
+        "intellij.javascript.backend",
+        "intellij.platform.ide.progress",
+        "intellij.platform.externalSystem",
+        "intellij.platform.core",
+        "intellij.rustrover.baseline.common",
+        "intellij.rustrover.core",
+        "intellij.libraries.jackson",
+        "intellij.platform.ide.core",
+        "intellij.platform.ide.impl",
+        "intellij.toml.core",
+        "intellij.platform.core.impl",
+        "intellij.platform.testRunner",
+        "intellij.platform.execution.impl",
+        "intellij.platform.projectModel",
+        "intellij.platform.ide.concurrency",
+        "intellij.platform.util.coroutines",
+        "intellij.platform.eel.provider",
+        "intellij.platform.execution",
+        "intellij.platform.smRunner",
+        "intellij.platform.externalSystem.impl",
+        "intellij.platform.analysis",
+        "intellij.platform.consoleView",
+        "intellij.platform.core.ui",
+        "intellij.platform.util.ui",
+        "intellij.rustrover.common",
+        "intellij.libraries.jackson.databind"
+      ],
+      "file_name": "rustrover-solana-271.5042.0.zip",
+      "since": "271.5042",
+      "until": "271.5042",
+      "compatibility_overrides": []
     }
   },
   "channels": {
+    "nightly": {
+      "271.5042.0": 1235608
+    },
     "stable": {
       "262.9437.152": 1127794,
       "262.9437.292": 1151526,

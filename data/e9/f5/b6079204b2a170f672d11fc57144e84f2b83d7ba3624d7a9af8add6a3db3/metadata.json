@@ -52,13 +52,31 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1235440": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36819/1235440/vscode-embed-1.0.0-beta.5-signed.zip?updateId=1235440&pluginId=36819&family=INTELLIJ",
+      "sha256": "5BrtgDj5pIJDGAJUJ65b93CjVj5+ErOph6xXlTUhwak=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.ui.jcef",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef",
+        "intellij.libraries.jcef",
+        "com.intellij.mcpServer"
+      ],
+      "optional_dependencies": [],
+      "file_name": "vscode-embed-1.0.0-beta.5-signed.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.0.0-beta.1": 1232238,
       "1.0.0-beta.2": 1234044,
-      "1.0.0-beta.4": 1235103
+      "1.0.0-beta.4": 1235103,
+      "1.0.0-beta.5": 1235440
     }
   }
 }

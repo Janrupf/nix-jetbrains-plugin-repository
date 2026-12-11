@@ -36,12 +36,52 @@
       "since": "261.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1235418": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37039/1235418/KNet-Android-Studio-0.2.5.zip?updateId=1235418&pluginId=37039&family=INTELLIJ",
+      "sha256": "eNgni9LIspnMg47kfUXAo3wG96f0qvuLu1mhSVLXj78=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.libraries.compose.runtime.desktop",
+        "intellij.platform.compose",
+        "intellij.libraries.compose.foundation.desktop",
+        "com.intellij.modules.platform",
+        "intellij.libraries.skiko"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jna"
+      ],
+      "file_name": "KNet-Android-Studio-0.2.5.zip",
+      "since": "261.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1235450": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37039/1235450/KNet-Android-Studio-0.2.6.zip?updateId=1235450&pluginId=37039&family=INTELLIJ",
+      "sha256": "BDb9R7VH4doISTrpGLtIlR/Ce7F7gf17Azkh3hvxBWI=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.libraries.compose.runtime.desktop",
+        "intellij.platform.compose",
+        "intellij.libraries.compose.foundation.desktop",
+        "com.intellij.modules.platform",
+        "intellij.libraries.skiko"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jna"
+      ],
+      "file_name": "KNet-Android-Studio-0.2.6.zip",
+      "since": "261.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.2.3": 1232620,
-      "0.2.4": 1234662
+      "0.2.4": 1234662,
+      "0.2.5": 1235418,
+      "0.2.6": 1235450
     }
   }
 }

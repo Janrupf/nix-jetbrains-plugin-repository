@@ -1,6 +1,28 @@
 {
   "xml_id": "ai.opencode.chat",
   "numeric_id": 35725,
-  "updates": {},
-  "channels": {}
+  "updates": {
+    "1235074": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35725/1235074/opencode-plugin-1.4.3.zip?updateId=1235074&pluginId=35725&family=INTELLIJ",
+      "sha256": "+yLO8K5s37nDnYf0Y08Xw/ggkEDXKF8VmLTMSUB1H24=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform",
+        "com.intellij.mcpServer"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.terminal"
+      ],
+      "file_name": "opencode-plugin-1.4.3.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
+    }
+  },
+  "channels": {
+    "stable": {
+      "1.4.3": 1235074
+    }
+  }
 }

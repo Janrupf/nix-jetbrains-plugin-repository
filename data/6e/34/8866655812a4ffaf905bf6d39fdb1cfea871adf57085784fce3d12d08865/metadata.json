@@ -2,28 +2,60 @@
   "xml_id": "dev.kolektyv.ide",
   "numeric_id": 37211,
   "updates": {
-    "1234865": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/37211/1234865/kolektyv-0.5.0-signed.zip?updateId=1234865&pluginId=37211&family=INTELLIJ",
-      "sha256": "4kWZqm5+PQguXWGJw1H3y85mDBLO8+zYuDh0KJYxjDA=",
+    "1235332": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37211/1235332/collective-phpstorm-0.5.18-signed.zip?updateId=1235332&pluginId=37211&family=INTELLIJ",
+      "sha256": "0NswcEZFXOtxcQesLzmi/kBF0VRR0wN+KBl8mNh/dRI=",
       "channel": "stable",
       "dependencies": [
         "com.intellij.modules.platform"
       ],
       "optional_dependencies": [],
-      "file_name": "kolektyv-0.5.0-signed.zip",
+      "file_name": "collective-phpstorm-0.5.18-signed.zip",
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
     },
-    "1235182": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/37211/1235182/collective-phpstorm-0.5.14-signed.zip?updateId=1235182&pluginId=37211&family=INTELLIJ",
-      "sha256": "EmMkxjyG3to+hVbnt6Km10bpkO6CsWaT6h3Gc/V/IpE=",
+    "1235480": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37211/1235480/collective-phpstorm-0.5.25-signed.zip?updateId=1235480&pluginId=37211&family=INTELLIJ",
+      "sha256": "AMzVOmSSrch5iOF1Qx4p7QbBwmxsxj42bgCMqOGEOfQ=",
       "channel": "stable",
       "dependencies": [
         "com.intellij.modules.platform"
       ],
-      "optional_dependencies": [],
-      "file_name": "collective-phpstorm-0.5.14-signed.zip",
+      "optional_dependencies": [
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "collective-phpstorm-0.5.25-signed.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1235700": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37211/1235700/collective-phpstorm-0.5.28-signed.zip?updateId=1235700&pluginId=37211&family=INTELLIJ",
+      "sha256": "k5Jq9Bk44ASh+5Tk1iCwqZQv3T9+eteP6s2RJL/2su4=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "collective-phpstorm-0.5.28-signed.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1235728": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37211/1235728/collective-phpstorm-0.5.39-signed.zip?updateId=1235728&pluginId=37211&family=INTELLIJ",
+      "sha256": "1b9X0/Rhwj1HJyMs5UtSWv+2Km5Dcjn0ci3/gSF7/D8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "collective-phpstorm-0.5.39-signed.zip",
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
@@ -31,8 +63,10 @@
   },
   "channels": {
     "stable": {
-      "0.5.0": 1234865,
-      "0.5.14": 1235182
+      "0.5.18": 1235332,
+      "0.5.25": 1235480,
+      "0.5.28": 1235700,
+      "0.5.39": 1235728
     }
   }
 }
