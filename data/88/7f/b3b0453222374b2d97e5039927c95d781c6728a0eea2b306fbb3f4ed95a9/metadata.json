@@ -501,7 +501,7 @@
       "optional_dependencies": [],
       "file_name": "codecov-2025.2.16.zip",
       "since": "252.0",
-      "until": "252.*",
+      "until": null,
       "compatibility_overrides": [
         {
           "applies_since": "252.0",
@@ -525,7 +525,7 @@
       "optional_dependencies": [],
       "file_name": "codecov-2025.2.16.zip",
       "since": "252.0",
-      "until": "252.*",
+      "until": null,
       "compatibility_overrides": [
         {
           "applies_since": "252.0",
@@ -1146,6 +1146,27 @@
       "since": "263.6259",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1236054": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/23390/1236054/codecov-2026.3.9.zip?updateId=1236054&pluginId=23390&family=INTELLIJ",
+      "sha256": "Oz/m5J4hVOAKIBs38Vx7yQP6zvKm3uKOtz/oAouX5Gw=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.collaborationTools.auth",
+        "org.jetbrains.plugins.yaml",
+        "com.intellij.modules.coverage",
+        "com.intellij.modules.lang",
+        "Git4Idea",
+        "com.intellij.modules.platform",
+        "intellij.platform.ui.jcef",
+        "com.intellij.platform.vcs",
+        "com.intellij.modules.json"
+      ],
+      "optional_dependencies": [],
+      "file_name": "codecov-2026.3.9.zip",
+      "since": "263.6259",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -1216,7 +1237,8 @@
       "2026.3.5": 1202012,
       "2026.3.6": 1227110,
       "2026.3.7": 1229375,
-      "2026.3.8": 1231356
+      "2026.3.8": 1231356,
+      "2026.3.9": 1236054
     }
   }
 }

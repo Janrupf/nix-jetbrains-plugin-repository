@@ -2,34 +2,6 @@
   "xml_id": "io.github.black1552.multilanguage",
   "numeric_id": 37152,
   "updates": {
-    "1233973": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/37152/1233973/multi-language-0.1.0.zip?updateId=1233973&pluginId=37152&family=INTELLIJ",
-      "sha256": "Mx+Vc0qDTSpre1VqY2KBADDgjNpCcVmpAUqi/C9lhXY=",
-      "channel": "stable",
-      "dependencies": [
-        "com.redhat.devtools.lsp4ij",
-        "com.intellij.modules.platform"
-      ],
-      "optional_dependencies": [],
-      "file_name": "multi-language-0.1.0.zip",
-      "since": "251.0",
-      "until": null,
-      "compatibility_overrides": []
-    },
-    "1233975": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/37152/1233975/multi-language-0.1.1.zip?updateId=1233975&pluginId=37152&family=INTELLIJ",
-      "sha256": "dxgXsBUv5wrY+ZDQ512/mg4h2rFH4aZAduMmOXyH0bs=",
-      "channel": "stable",
-      "dependencies": [
-        "com.intellij.modules.platform",
-        "com.redhat.devtools.lsp4ij"
-      ],
-      "optional_dependencies": [],
-      "file_name": "multi-language-0.1.1.zip",
-      "since": "251.0",
-      "until": null,
-      "compatibility_overrides": []
-    },
     "1234976": {
       "download_url": "https://downloads.marketplace.jetbrains.com/files/37152/1234976/multi-language-0.2.10.zip?updateId=1234976&pluginId=37152&family=INTELLIJ",
       "sha256": "eG+whcsdHV9gtp5O9oNydJCLCJdiTEy8CxH7xXlRra8=",
@@ -61,14 +33,29 @@
       "since": "251.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1235911": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37152/1235911/multi-language-0.2.22.zip?updateId=1235911&pluginId=37152&family=INTELLIJ",
+      "sha256": "uT7nqCxYbeumNSkF4LzA5i+9e14UWO+IdBM0uRTqr5E=",
+      "channel": "stable",
+      "dependencies": [
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "izhangzhihao.rainbow.brackets.lite"
+      ],
+      "file_name": "multi-language-0.2.22.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "0.1.0": 1233973,
-      "0.1.1": 1233975,
       "0.2.10": 1234976,
-      "0.2.17": 1235102
+      "0.2.17": 1235102,
+      "0.2.22": 1235911
     }
   }
 }

@@ -950,6 +950,63 @@
       "since": "221.0",
       "until": "232.*",
       "compatibility_overrides": []
+    },
+    "1235905": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/25280/1235905/Smart_Input_Pro-2.4.6.zip?updateId=1235905&pluginId=25280&family=INTELLIJ",
+      "sha256": "OBWjSyjsLy8944uQQRz/dtuhdCFi16bB7Gs0tMFsDWk=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "AceJump",
+        "com.intellij.modules.java",
+        "org.jetbrains.kotlin",
+        "com.intellij.xml",
+        "JavaScript",
+        "IdeaVIM"
+      ],
+      "file_name": "Smart_Input_Pro-2.4.6.zip",
+      "since": "233.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1235907": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/25280/1235907/Smart_Input_Pro-2.4.6-goland.zip?updateId=1235907&pluginId=25280&family=INTELLIJ",
+      "sha256": "4RrbsmeOLzrkgFrktFw3e9XKYUBS4L2x8WCAxp0A2n8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.goland",
+        "org.jetbrains.plugins.go"
+      ],
+      "optional_dependencies": [
+        "IdeaVIM",
+        "AceJump"
+      ],
+      "file_name": "Smart_Input_Pro-2.4.6-goland.zip",
+      "since": "233.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1235908": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/25280/1235908/Smart_Input_Pro-2.4.6-pycharm.zip?updateId=1235908&pluginId=25280&family=INTELLIJ",
+      "sha256": "9XSwc5nxIkO+pxEyekwZIm/a3izsJskgo+QnK8jrdUM=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.pycharm",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "IdeaVIM",
+        "AceJump",
+        "Pythonid",
+        "PythonCore"
+      ],
+      "file_name": "Smart_Input_Pro-2.4.6-pycharm.zip",
+      "since": "233.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -1011,7 +1068,10 @@
       "2.4.5-goland": 1189912,
       "2.4.5-goland+221u232": 1189913,
       "2.4.5-pycharm": 1189914,
-      "2.4.5-pycharm+221u232": 1189915
+      "2.4.5-pycharm+221u232": 1189915,
+      "2.4.6": 1235905,
+      "2.4.6-goland": 1235907,
+      "2.4.6-pycharm": 1235908
     }
   }
 }

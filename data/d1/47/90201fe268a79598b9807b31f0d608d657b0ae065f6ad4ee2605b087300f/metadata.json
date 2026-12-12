@@ -124,13 +124,55 @@
       "since": "271.5042",
       "until": "271.5042",
       "compatibility_overrides": []
+    },
+    "1235945": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37225/1235945/nativeProfiling-271.5124.0-linux-x86_64.zip?updateId=1235945&pluginId=37225&family=INTELLIJ",
+      "sha256": "NFPdXK6ORPBwgB8RWuTcvKCNouHxTF3QAPqQY794HQQ=",
+      "channel": "nightly",
+      "dependencies": [
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.nativeDebug",
+        "com.intellij.modules.os.linux",
+        "com.intellij.modules.ultimate"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.ide.progress",
+        "intellij.platform.ide",
+        "intellij.platform.util.ex",
+        "intellij.platform.concurrency",
+        "intellij.platform.debugger.impl",
+        "intellij.platform.lang.impl",
+        "intellij.platform.core",
+        "intellij.platform.consoleView",
+        "intellij.platform.lang",
+        "intellij.platform.consoleView.impl",
+        "intellij.platform.ide.core",
+        "intellij.platform.core.ui",
+        "intellij.platform.core.impl",
+        "intellij.platform.ide.impl",
+        "intellij.platform.util.ui",
+        "intellij.platform.statistics",
+        "intellij.profiler.common",
+        "intellij.platform.backend",
+        "intellij.platform.projectModel",
+        "intellij.platform.editor.ui",
+        "intellij.platform.execution",
+        "intellij.cidr.util.execution",
+        "intellij.platform.execution.impl",
+        "intellij.platform.analysis"
+      ],
+      "file_name": "nativeProfiling-271.5124.0-linux-x86_64.zip",
+      "since": "271.5124",
+      "until": "271.5124",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "nightly": {
       "271.4930.0-linux-x86_64": 1235042,
       "271.4989.0-linux-x86_64": 1235362,
-      "271.5042.0-linux-x86_64": 1235610
+      "271.5042.0-linux-x86_64": 1235610,
+      "271.5124.0-linux-x86_64": 1235945
     }
   }
 }
