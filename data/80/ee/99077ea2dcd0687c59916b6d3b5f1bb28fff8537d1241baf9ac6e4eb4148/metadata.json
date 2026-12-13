@@ -375,6 +375,40 @@
       "since": "262.0",
       "until": "262.*",
       "compatibility_overrides": []
+    },
+    "1236153": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34609/1236153/nexora-intellij-extension-2.1.6-253-signed.zip?updateId=1236153&pluginId=34609&family=INTELLIJ",
+      "sha256": "p9BgCxGOK6+v5HsjyPFdc/8QHurrc2KXdnH8H8EeKos=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform",
+        "org.jetbrains.plugins.terminal"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json"
+      ],
+      "file_name": "nexora-intellij-extension-2.1.6-253-signed.zip",
+      "since": "253.0",
+      "until": "261.*",
+      "compatibility_overrides": []
+    },
+    "1236154": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34609/1236154/nexora-intellij-extension-2.1.6-262-signed.zip?updateId=1236154&pluginId=34609&family=INTELLIJ",
+      "sha256": "rpYoiJcaaullNHYQvF8qyY/OzC5cFy4Ge59nIrCtNuI=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef",
+        "org.jetbrains.plugins.terminal"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json"
+      ],
+      "file_name": "nexora-intellij-extension-2.1.6-262-signed.zip",
+      "since": "262.0",
+      "until": "262.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -400,7 +434,9 @@
       "2.1.2-253": 1229775,
       "2.1.2-262": 1229778,
       "2.1.4-253": 1232790,
-      "2.1.4-262": 1232793
+      "2.1.4-262": 1232793,
+      "2.1.6-253": 1236153,
+      "2.1.6-262": 1236154
     }
   }
 }

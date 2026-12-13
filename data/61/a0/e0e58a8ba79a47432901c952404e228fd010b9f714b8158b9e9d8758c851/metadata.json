@@ -27,11 +27,38 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1236178": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37121/1236178/wrangler-0.2.0.zip?updateId=1236178&pluginId=37121&family=INTELLIJ",
+      "sha256": "yOdRUc3hJwhiMJenUfBKJ2cR56qo14hy5i5BA0jIF0c=",
+      "channel": "stable",
+      "dependencies": [
+        "Git4Idea",
+        "com.intellij.modules.platform",
+        "intellij.platform.vcs.impl",
+        "intellij.platform.jewel.markdown.ideLafBridgeStyling",
+        "intellij.platform.vcs.log",
+        "intellij.platform.vcs.log.impl",
+        "com.intellij.modules.compose",
+        "intellij.platform.jewel.markdown.extensions.gfmStrikethrough",
+        "org.jetbrains.plugins.terminal",
+        "intellij.platform.jewel.markdown.extensions.autolink",
+        "intellij.platform.jewel.markdown.extensions.gfmTables",
+        "intellij.platform.jewel.markdown.core"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json"
+      ],
+      "file_name": "wrangler-0.2.0.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "0.1.0": 1233250
+      "0.1.0": 1233250,
+      "0.2.0": 1236178
     }
   }
 }

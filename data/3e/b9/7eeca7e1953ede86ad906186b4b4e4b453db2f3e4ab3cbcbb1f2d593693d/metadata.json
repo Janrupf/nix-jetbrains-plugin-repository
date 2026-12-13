@@ -3753,6 +3753,47 @@
       "since": "251.18673.35",
       "until": "251.*",
       "compatibility_overrides": []
+    },
+    "1236373": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/22370/1236373/gmaven-242.15.zip?updateId=1236373&pluginId=22370&family=INTELLIJ",
+      "sha256": "II/6Ng86POtnZR9938OWt1SsK3AXYiAoHp4C0aRybGc=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.java",
+        "com.intellij.properties"
+      ],
+      "optional_dependencies": [
+        "org.intellij.groovy",
+        "org.jetbrains.kotlin"
+      ],
+      "file_name": "gmaven-242.15.zip",
+      "since": "233.11799.241",
+      "until": "242.*",
+      "compatibility_overrides": [
+        {
+          "applies_since": "233.11799.241",
+          "applies_until": "243.*",
+          "compatible_since": "233.11799.241",
+          "compatible_until": "242.*"
+        }
+      ]
+    },
+    "1236374": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/22370/1236374/gmaven-242.15.1.zip?updateId=1236374&pluginId=22370&family=INTELLIJ",
+      "sha256": "csmt7X+dZKFQ2AHxwlnYMmcqnwkhswUzy3xG4dDfeto=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.java",
+        "com.intellij.properties"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.kotlin",
+        "org.intellij.groovy"
+      ],
+      "file_name": "gmaven-242.15.1.zip",
+      "since": "242.0",
+      "until": "243.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -3923,6 +3964,8 @@
       "242.13.1": 921810,
       "242.14": 936121,
       "242.14.1": 936122,
+      "242.15": 1236373,
+      "242.15.1": 1236374,
       "242.5": 638175,
       "242.5.1": 667189,
       "242.7": 680801,

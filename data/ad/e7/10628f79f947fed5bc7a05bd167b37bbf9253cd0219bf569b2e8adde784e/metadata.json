@@ -48,13 +48,31 @@
       "since": "243.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1236212": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37050/1236212/turtle-lsp-jetbrains-0.26.0.zip?updateId=1236212&pluginId=37050&family=INTELLIJ",
+      "sha256": "4GLlwGXdBfta27fPAQX5hBK3iBaOsR7vBrFJcioM2PU=",
+      "channel": "stable",
+      "dependencies": [
+        "org.jetbrains.plugins.textmate",
+        "com.intellij.modules.platform",
+        "com.redhat.devtools.lsp4ij"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "turtle-lsp-jetbrains-0.26.0.zip",
+      "since": "243.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.23.1": 1232730,
       "0.24.0": 1232759,
-      "0.25.0": 1234961
+      "0.25.0": 1234961,
+      "0.26.0": 1236212
     }
   }
 }
