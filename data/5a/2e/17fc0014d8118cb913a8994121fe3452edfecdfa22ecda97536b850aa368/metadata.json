@@ -823,6 +823,46 @@
       "since": "261.0",
       "until": "271.*",
       "compatibility_overrides": []
+    },
+    "1236389": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/26216/1236389/robotcode4ij-2.9.0-dev.354.zip?updateId=1236389&pluginId=26216&family=INTELLIJ",
+      "sha256": "sXe1j3C7eI+9ND1cKAzwMTRTebQRt9evDZIwJk1JALA=",
+      "channel": "dev",
+      "dependencies": [
+        "com.intellij.modules.python",
+        "org.jetbrains.plugins.textmate",
+        "PythonCommon",
+        "com.intellij.modules.platform",
+        "com.redhat.devtools.lsp4ij"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json",
+        "org.intellij.plugins.markdown"
+      ],
+      "file_name": "robotcode4ij-2.9.0-dev.354.zip",
+      "since": "261.0",
+      "until": "271.*",
+      "compatibility_overrides": []
+    },
+    "1236466": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/26216/1236466/robotcode4ij-2.9.0.zip?updateId=1236466&pluginId=26216&family=INTELLIJ",
+      "sha256": "2xIeV+omw/ii76QUESMpO5oZVYVXOMq/e6HYKZmoF0A=",
+      "channel": "stable",
+      "dependencies": [
+        "PythonCommon",
+        "com.intellij.modules.platform",
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.python",
+        "org.jetbrains.plugins.textmate"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json",
+        "org.intellij.plugins.markdown"
+      ],
+      "file_name": "robotcode4ij-2.9.0.zip",
+      "since": "261.0",
+      "until": "271.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -847,6 +887,7 @@
       "2.9.0-dev.305": 1234775,
       "2.9.0-dev.339": 1235404,
       "2.9.0-dev.345": 1235815,
+      "2.9.0-dev.354": 1236389,
       "2.9.0-dev.51": 1205908,
       "2.9.0-dev.68": 1208742,
       "2.9.0-dev.74": 1209272,
@@ -873,7 +914,8 @@
       "2.5.0": 1004452,
       "2.5.1": 1006058,
       "2.7.0": 1108447,
-      "2.8.0": 1202890
+      "2.8.0": 1202890,
+      "2.9.0": 1236466
     }
   }
 }

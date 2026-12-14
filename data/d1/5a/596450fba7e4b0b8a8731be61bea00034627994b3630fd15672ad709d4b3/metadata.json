@@ -22,14 +22,71 @@
         "JavaScript"
       ],
       "file_name": "jetbrains-mcp-pro-1.1.0.jar",
-      "since": "231.0",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": [
+        {
+          "applies_since": "231.0",
+          "applies_until": "999.99999",
+          "compatible_since": "253.0",
+          "compatible_until": "999.99999"
+        }
+      ]
+    },
+    "1236428": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37244/1236428/jetbrains-mcp-pro-1.1.1.jar?updateId=1236428&pluginId=37244&family=INTELLIJ",
+      "sha256": "+dSKq+Pjle8P+xIg5S1hMNt3zB31S9khId6HF1SK4z8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.python",
+        "com.jetbrains.rust",
+        "org.jetbrains.plugins.go",
+        "com.intellij.modules.java",
+        "org.intellij.plugins.markdown",
+        "org.jetbrains.idea.maven",
+        "org.jetbrains.kotlin",
+        "com.jetbrains.php",
+        "JavaScript",
+        "org.intellij.scala"
+      ],
+      "file_name": "jetbrains-mcp-pro-1.1.1.jar",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1236432": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37244/1236432/jetbrains-mcp-pro-1.1.2.jar?updateId=1236432&pluginId=37244&family=INTELLIJ",
+      "sha256": "QmqPtxoZLuMnC8+++umbZh+wy5Z2Q+hKQgyJproGtzg=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.java",
+        "org.intellij.plugins.markdown",
+        "org.intellij.scala",
+        "org.jetbrains.kotlin",
+        "com.intellij.modules.python",
+        "JavaScript",
+        "org.jetbrains.plugins.go",
+        "org.jetbrains.idea.maven",
+        "com.jetbrains.php",
+        "com.jetbrains.rust"
+      ],
+      "file_name": "jetbrains-mcp-pro-1.1.2.jar",
+      "since": "253.0",
       "until": null,
       "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.1.0": 1235870
+      "1.1.0": 1235870,
+      "1.1.1": 1236428,
+      "1.1.2": 1236432
     }
   }
 }

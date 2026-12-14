@@ -155,6 +155,46 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1236454": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35771/1236454/GitDiffGraph-2026.3.6.zip?updateId=1236454&pluginId=35771&family=INTELLIJ",
+      "sha256": "CBDkGOl3lleHE5T2WLX4X1p61S3KsX8ETGi38E5YjAM=",
+      "channel": "stable",
+      "dependencies": [
+        "Git4Idea",
+        "com.intellij.modules.platform",
+        "intellij.platform.vcs.impl.shared",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.vcs"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.github",
+        "com.intellij.mcpServer"
+      ],
+      "file_name": "GitDiffGraph-2026.3.6.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1236462": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35771/1236462/GitDiffGraph-2026.3.7.zip?updateId=1236462&pluginId=35771&family=INTELLIJ",
+      "sha256": "xCABt+qch5BuqGb1wQ2Qk2Xx+7oBcxfL5edWe6vWrqg=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.vcs.impl.shared",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.vcs",
+        "com.intellij.modules.rider",
+        "Git4Idea"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.github",
+        "com.intellij.mcpServer"
+      ],
+      "file_name": "GitDiffGraph-2026.3.7.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -168,7 +208,9 @@
       "2026.3.2": 1230512,
       "2026.3.3": 1231010,
       "2026.3.4": 1231035,
-      "2026.3.5": 1231977
+      "2026.3.5": 1231977,
+      "2026.3.6": 1236454,
+      "2026.3.7": 1236462
     }
   }
 }

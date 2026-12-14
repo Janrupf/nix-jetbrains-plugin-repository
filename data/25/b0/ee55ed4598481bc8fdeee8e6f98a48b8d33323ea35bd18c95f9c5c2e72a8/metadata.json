@@ -43,12 +43,34 @@
       "since": "261.26222",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1236651": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36231/1236651/plugin.lean-0.1.2.zip?updateId=1236651&pluginId=36231&family=INTELLIJ",
+      "sha256": "iaLc9kIkaC8fA4nMhSElhZrzDET2hDYPG1N8Vk74IYw=",
+      "channel": "stable",
+      "dependencies": [
+        "plugin.lean.tooling",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.lsp",
+        "intellij.platform.backend",
+        "intellij.platform.kernel.backend",
+        "plugin.lean.shared",
+        "com.intellij.modules.jcef",
+        "intellij.platform.frontend"
+      ],
+      "file_name": "plugin.lean-0.1.2.zip",
+      "since": "261.26222",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.1.0": 1223158,
-      "0.1.1": 1225000
+      "0.1.1": 1225000,
+      "0.1.2": 1236651
     }
   }
 }
