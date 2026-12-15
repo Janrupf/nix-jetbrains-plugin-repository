@@ -104,6 +104,33 @@
       "since": "262.0",
       "until": "262.*",
       "compatibility_overrides": []
+    },
+    "1237192": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34787/1237192/gitea-pr-review-1.2.1-signed.zip?updateId=1237192&pluginId=34787&family=INTELLIJ",
+      "sha256": "Bax8o6PtEE8tjlw+Cf2CLp6o6EZiPB/cBqVZnucyaJY=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.libraries.jackson.databind",
+        "intellij.platform.collaborationTools.shared",
+        "intellij.platform.vcs.impl.shared",
+        "com.intellij.platform.vcs",
+        "com.intellij.modules.platform",
+        "intellij.platform.vcs.dvcs.impl",
+        "intellij.platform.collaborationTools",
+        "Git4Idea",
+        "intellij.libraries.jackson.module.kotlin",
+        "intellij.platform.vcs.dvcs",
+        "intellij.platform.vcs.impl",
+        "intellij.platform.vcs.dvcs.impl.shared",
+        "intellij.platform.vcs.shared",
+        "intellij.libraries.jackson.datatype.jsr310",
+        "intellij.platform.vcs.core"
+      ],
+      "optional_dependencies": [],
+      "file_name": "gitea-pr-review-1.2.1-signed.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -112,7 +139,8 @@
       "1.1.0": 1188902,
       "1.1.1": 1192988,
       "1.1.2": 1216714,
-      "1.2.0": 1216710
+      "1.2.0": 1216710,
+      "1.2.1": 1237192
     }
   }
 }

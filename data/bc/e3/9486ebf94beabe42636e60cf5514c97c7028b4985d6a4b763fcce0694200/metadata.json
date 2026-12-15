@@ -91,6 +91,36 @@
       "since": "203.0",
       "until": "222.*",
       "compatibility_overrides": []
+    },
+    "1237107": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30102/1237107/gitdiffbatch-1.1.3-SNAPSHOT.zip?updateId=1237107&pluginId=30102&family=INTELLIJ",
+      "sha256": "GgoxxxeFc72Ky78yTE6zqXjZkgxPh4jPRv0BeWXPleQ=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.vcs",
+        "Git4Idea",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "gitdiffbatch-1.1.3-SNAPSHOT.zip",
+      "since": "223.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1237129": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30102/1237129/gitdiffbatch-1.0.3-SNAPSHOT.zip?updateId=1237129&pluginId=30102&family=INTELLIJ",
+      "sha256": "xTWn1qB07l+Mw6qXfF4+jttUjLH5El6kn6VtIR5smi4=",
+      "channel": "stable",
+      "dependencies": [
+        "Git4Idea",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.vcs"
+      ],
+      "optional_dependencies": [],
+      "file_name": "gitdiffbatch-1.0.3-SNAPSHOT.zip",
+      "since": "203.0",
+      "until": "222.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -98,9 +128,11 @@
       "1.0-SNAPSHOT": 952909,
       "1.0.1-SNAPSHOT": 987494,
       "1.0.2-SNAPSHOT": 1043163,
+      "1.0.3-SNAPSHOT": 1237129,
       "1.1-SNAPSHOT": 952906,
       "1.1.1-SNAPSHOT": 987831,
-      "1.1.2-SNAPSHOT": 1037610
+      "1.1.2-SNAPSHOT": 1037610,
+      "1.1.3-SNAPSHOT": 1237107
     }
   }
 }

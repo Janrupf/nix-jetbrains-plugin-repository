@@ -39,12 +39,32 @@
       "since": "263.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1236801": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37198/1236801/change-tree-stats-0.2.5.zip?updateId=1236801&pluginId=37198&family=INTELLIJ",
+      "sha256": "Frv8P2v2+R3o++eTtEaqjexZ25jwla8Dj0XUdUGZqi8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.platform.vcs",
+        "Git4Idea"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.gitlab",
+        "intellij.platform.collaborationTools",
+        "intellij.platform.collaborationTools.shared"
+      ],
+      "file_name": "change-tree-stats-0.2.5.zip",
+      "since": "263.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.2.3": 1234846,
-      "0.2.4": 1236698
+      "0.2.4": 1236698,
+      "0.2.5": 1236801
     }
   }
 }

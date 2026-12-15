@@ -16,11 +16,27 @@
       "since": "253.0",
       "until": "253.*",
       "compatibility_overrides": []
+    },
+    "1236822": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36003/1236822/envdiff-doctor-2026.1.1.zip?updateId=1236822&pluginId=36003&family=INTELLIJ",
+      "sha256": "wCJLxAVekXl7f9vUS5zfbSuol7yQLRsPdRfku0ypi20=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.python",
+        "PythonCommon",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "envdiff-doctor-2026.1.1.zip",
+      "since": "253.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "2026.1.0": 1217882
+      "2026.1.0": 1217882,
+      "2026.1.1": 1236822
     }
   }
 }

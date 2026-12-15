@@ -43,12 +43,56 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1236819": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36860/1236819/dockside-0.4.1-signed.zip?updateId=1236819&pluginId=36860&family=INTELLIJ",
+      "sha256": "rt/Kuy+Y0Hsr2fvmktsn4aJPP0pXFIkuP+C6yN9nUU8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.xml",
+        "intellij.libraries.grpc.netty.shaded",
+        "intellij.libraries.grpc",
+        "com.intellij.modules.platform",
+        "JavaScript",
+        "com.intellij.modules.json"
+      ],
+      "optional_dependencies": [
+        "com.intellij.mcpServer",
+        "JavaScriptDebugger"
+      ],
+      "file_name": "dockside-0.4.1-signed.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1236878": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36860/1236878/dockside-0.4.2-signed.zip?updateId=1236878&pluginId=36860&family=INTELLIJ",
+      "sha256": "VSnLkopurDh2Soi6iQLAFWil/I+5i6AKUNyp2u7/Ow8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "JavaScript",
+        "com.intellij.modules.json",
+        "com.intellij.xml",
+        "intellij.libraries.grpc.netty.shaded",
+        "intellij.libraries.grpc"
+      ],
+      "optional_dependencies": [
+        "com.intellij.mcpServer",
+        "JavaScriptDebugger"
+      ],
+      "file_name": "dockside-0.4.2-signed.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.3.0": 1232401,
-      "0.4.0": 1235820
+      "0.4.0": 1235820,
+      "0.4.1": 1236819,
+      "0.4.2": 1236878
     }
   }
 }

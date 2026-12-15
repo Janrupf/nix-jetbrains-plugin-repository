@@ -43,13 +43,28 @@
       "since": "262.11879.100",
       "until": "262.*",
       "compatibility_overrides": []
+    },
+    "1236774": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37194/1236774/cronjob-trigger-1.0.3.zip?updateId=1236774&pluginId=37194&family=INTELLIJ",
+      "sha256": "w5dtUvadEYStTdv9ELA9YhCDEyZNaZtqVsYt48Jzr8I=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.kubernetes"
+      ],
+      "optional_dependencies": [],
+      "file_name": "cronjob-trigger-1.0.3.zip",
+      "since": "262.11879.100",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.0.0": 1234742,
       "1.0.1": 1234745,
-      "1.0.2": 1235315
+      "1.0.2": 1235315,
+      "1.0.3": 1236774
     }
   }
 }

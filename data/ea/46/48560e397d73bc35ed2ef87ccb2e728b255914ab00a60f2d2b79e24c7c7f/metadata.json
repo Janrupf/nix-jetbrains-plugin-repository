@@ -3946,7 +3946,7 @@
       ],
       "file_name": "zencoder-1.12.0.zip",
       "since": "241.14494.127",
-      "until": "243.*",
+      "until": null,
       "compatibility_overrides": [
         {
           "applies_since": "241.14494.127",
@@ -3975,7 +3975,7 @@
       ],
       "file_name": "zencoder-1.12.0.zip",
       "since": "241.14494.127",
-      "until": "243.*",
+      "until": null,
       "compatibility_overrides": [
         {
           "applies_since": "241.14494.127",
@@ -23229,6 +23229,56 @@
       "since": "242.20224.91",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1236754": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24782/1236754/zencoder-3.42.0.zip?updateId=1236754&pluginId=24782&family=INTELLIJ",
+      "sha256": "jd087ufXTb0rX1MIjZ5C3saVwYCPO9OV4/hiD7QEQwo=",
+      "channel": "stable",
+      "dependencies": [
+        "Git4Idea",
+        "com.intellij.modules.platform",
+        "com.jetbrains.sh",
+        "com.intellij.modules.lang",
+        "org.jetbrains.plugins.textmate"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.python",
+        "JavaScript",
+        "com.jetbrains.php",
+        "org.jetbrains.plugins.go",
+        "com.intellij.modules.java",
+        "org.jetbrains.kotlin"
+      ],
+      "file_name": "zencoder-3.42.0.zip",
+      "since": "242.20224.91",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1236877": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24782/1236877/zencoder-3.43.0-nightly.1.zip?updateId=1236877&pluginId=24782&family=INTELLIJ",
+      "sha256": "fuhi8s1YwarX6h7N2i1ibWx4a8tiNZJxAPW+AyJFh3I=",
+      "channel": "nightly",
+      "dependencies": [
+        "com.jetbrains.sh",
+        "com.intellij.modules.platform",
+        "Git4Idea",
+        "com.intellij.modules.lang",
+        "org.jetbrains.plugins.textmate"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.go",
+        "JavaScript",
+        "com.intellij.modules.python",
+        "com.intellij.modules.java",
+        "org.jetbrains.kotlin",
+        "com.jetbrains.php",
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "zencoder-3.43.0-nightly.1.zip",
+      "since": "242.20224.91",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -24076,6 +24126,7 @@
       "3.42.0-nightly.4": 1235514,
       "3.42.0-nightly.5": 1235891,
       "3.42.0-nightly.6": 1236706,
+      "3.43.0-nightly.1": 1236877,
       "3.5.0": 913978,
       "3.5.0-RC.1": 913749,
       "3.5.0-RC.2": 913772,
@@ -24245,6 +24296,7 @@
       "3.4.0": 911620,
       "3.40.0": 1216728,
       "3.41.0": 1219682,
+      "3.42.0": 1236754,
       "3.5.0": 913979,
       "3.6.0": 915516,
       "3.7.0": 920493,

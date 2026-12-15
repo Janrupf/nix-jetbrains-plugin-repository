@@ -108,6 +108,31 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1236827": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/28091/1236827/carbon.plugin-0.7.zip?updateId=1236827&pluginId=28091&family=INTELLIJ",
+      "sha256": "SwAm7OIVcsfhKBrjsRKlNMqwBFarNCIY2VSue18vIwk=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.core",
+        "intellij.platform.lang.impl",
+        "intellij.platform.codeStyle",
+        "intellij.platform.lang"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.frontend.split",
+        "intellij.platform.backend",
+        "carbon.plugin.shared",
+        "intellij.rd.ide.model.generated",
+        "intellij.platform.lsp",
+        "intellij.platform.kernel.backend",
+        "intellij.rd.client",
+        "intellij.platform.frontend"
+      ],
+      "file_name": "carbon.plugin-0.7.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -118,7 +143,8 @@
       "0.3": 837289,
       "0.4": 1140750,
       "0.5": 1230009,
-      "0.6": 1236403
+      "0.6": 1236403,
+      "0.7": 1236827
     }
   }
 }
