@@ -1275,6 +1275,42 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1237585": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/27488/1237585/open-telemetry-plugin-2.3.9-signed.zip?updateId=1237585&pluginId=27488&family=INTELLIJ",
+      "sha256": "S3LPl6r5/9OdhyPkGldxITDZAQtUBDrImyo4LiORHq4=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "intellij.libraries.grpc",
+        "intellij.libraries.protobuf.kotlin",
+        "intellij.libraries.grpc.netty.shaded",
+        "com.intellij.modules.json",
+        "intellij.libraries.protobuf"
+      ],
+      "optional_dependencies": [
+        "intellij.aspire.core",
+        "intellij.opentelemetry.core",
+        "com.intellij.mcpServer",
+        "intellij.python.community.execService",
+        "JavaScript",
+        "me.rafaelldi.aspire",
+        "intellij.rider.rdclient.dotnet",
+        "org.jetbrains.plugins.terminal",
+        "com.intellij.diagram",
+        "com.intellij.modules.rider",
+        "intellij.python.community.impl",
+        "PythonCore",
+        "org.jetbrains.plugins.go",
+        "intellij.javascript.backend",
+        "intellij.java.execution.impl",
+        "com.intellij.java",
+        "intellij.go.impl"
+      ],
+      "file_name": "open-telemetry-plugin-2.3.9-signed.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -1324,7 +1360,8 @@
       "2.3.5": 1200867,
       "2.3.6": 1205011,
       "2.3.7": 1217650,
-      "2.3.8": 1228402
+      "2.3.8": 1228402,
+      "2.3.9": 1237585
     }
   }
 }

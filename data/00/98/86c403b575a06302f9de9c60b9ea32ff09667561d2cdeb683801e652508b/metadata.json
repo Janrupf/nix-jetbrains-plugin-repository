@@ -256,6 +256,27 @@
       "since": "253.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1237544": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31414/1237544/intellij-plugin-4.1.3.zip?updateId=1237544&pluginId=31414&family=INTELLIJ",
+      "sha256": "vzS+vYAZixP06XBnCvts0s1/akY9gm3xIXPVnYYh4z0=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.gradle",
+        "org.jetbrains.kotlin",
+        "org.toml.lang",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.json",
+        "com.intellij.modules.vcs"
+      ],
+      "optional_dependencies": [
+        "com.jetbrains.rust",
+        "com.intellij.cmake"
+      ],
+      "file_name": "intellij-plugin-4.1.3.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -273,7 +294,8 @@
       "4.0.8": 1221315,
       "4.0.9": 1234684,
       "4.1.0": 1235775,
-      "4.1.1": 1236090
+      "4.1.1": 1236090,
+      "4.1.3": 1237544
     }
   }
 }

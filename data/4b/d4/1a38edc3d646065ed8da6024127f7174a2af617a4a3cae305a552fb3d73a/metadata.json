@@ -17,11 +17,31 @@
       "since": "263.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1237400": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37342/1237400/UniTool-1.0.1.zip?updateId=1237400&pluginId=37342&family=INTELLIJ",
+      "sha256": "ts/orx6KwPsj9qDbgtUInlIBfj8+kX9oLouHY8vPCA4=",
+      "channel": "stable",
+      "dependencies": [
+        "JavaScript",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.xml",
+        "org.jetbrains.plugins.vue",
+        "com.intellij.modules.json"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.ultimate"
+      ],
+      "file_name": "UniTool-1.0.1.zip",
+      "since": "263.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.0": 1236653
+      "1.0.0": 1236653,
+      "1.0.1": 1237400
     }
   }
 }

@@ -14347,6 +14347,55 @@
       "since": "263.9005",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1237697": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/6632/1237697/rplugin.zip?updateId=1237697&pluginId=6632&family=INTELLIJ",
+      "sha256": "ksArg8SnARHWLVl8V04ec1bLnQAQjX/5c6Yw72cK9+o=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.codeStyle",
+        "intellij.platform.debugger.impl.shared",
+        "intellij.platform.core.ui",
+        "intellij.markdown",
+        "intellij.platform.editor.ui",
+        "intellij.platform.core",
+        "intellij.platform.core.impl",
+        "intellij.platform.util.ui",
+        "intellij.platform.ide.impl",
+        "intellij.platform.ide.core",
+        "intellij.platform.debugger",
+        "intellij.platform.usageView",
+        "com.intellij.platform.images",
+        "intellij.platform.ide.core.impl",
+        "intellij.platform.indexing",
+        "intellij.platform.projectModel",
+        "intellij.platform.analysis",
+        "intellij.platform.lang",
+        "intellij.libraries.javax.annotation",
+        "intellij.platform.ui.jcef",
+        "intellij.platform.execution",
+        "intellij.libraries.grpc.netty.shaded",
+        "intellij.platform.indexing.impl",
+        "intellij.platform.ide.progress",
+        "intellij.platform.langInjection",
+        "intellij.platform.concurrency",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.libraries.protobuf",
+        "intellij.platform.debugger.impl",
+        "intellij.libraries.guava",
+        "intellij.platform.lang.impl",
+        "intellij.libraries.jcef",
+        "intellij.libraries.grpc"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.remote-run",
+        "com.intellij.modules.python",
+        "com.intellij.dataspell.jupyter.lsp"
+      ],
+      "file_name": "rplugin.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -15084,7 +15133,8 @@
       "263.7031.19": 1194769,
       "263.7307.101": 1207152,
       "263.7307.35": 1200982,
-      "263.9005.22": 1235209
+      "263.9005.22": 1235209,
+      "271.2239.1643": 1237697
     }
   }
 }

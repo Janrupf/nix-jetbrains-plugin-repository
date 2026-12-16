@@ -80,13 +80,38 @@
       "since": "253.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1237540": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37244/1237540/jetbrains-mcp-pro-1.1.3.jar?updateId=1237540&pluginId=37244&family=INTELLIJ",
+      "sha256": "qxcn9u5xfcRS03C3X/7jPWtd/GquWBBGFftK9CvBldE=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.go",
+        "com.jetbrains.php",
+        "JavaScript",
+        "org.intellij.scala",
+        "com.intellij.modules.python",
+        "com.jetbrains.rust",
+        "com.intellij.modules.java",
+        "org.jetbrains.kotlin",
+        "org.intellij.plugins.markdown",
+        "org.jetbrains.idea.maven"
+      ],
+      "file_name": "jetbrains-mcp-pro-1.1.3.jar",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.1.0": 1235870,
       "1.1.1": 1236428,
-      "1.1.2": 1236432
+      "1.1.2": 1236432,
+      "1.1.3": 1237540
     }
   }
 }
