@@ -214,9 +214,29 @@
       "since": "253.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1238055": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30674/1238055/OpenCode-Relay-4.0.0-beta.1.zip?updateId=1238055&pluginId=30674&family=INTELLIJ",
+      "sha256": "MPNinuP0IOqGmpDlUWvxa4zZxx9h8V0X9XMkNMiwUN8=",
+      "channel": "beta",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "org.jetbrains.plugins.terminal",
+        "com.intellij.modules.vcs"
+      ],
+      "optional_dependencies": [
+        "com.intellij.mcpServer"
+      ],
+      "file_name": "OpenCode-Relay-4.0.0-beta.1.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
+    "beta": {
+      "4.0.0-beta.1": 1238055
+    },
     "stable": {
       "0.2.0": 992203,
       "0.3.0": 995949,

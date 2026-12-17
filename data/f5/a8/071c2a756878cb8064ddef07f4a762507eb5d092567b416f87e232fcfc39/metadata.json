@@ -4957,6 +4957,86 @@
       "since": "253.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1237705": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/13234/1237705/intellij-quarkus-2.8.0-20261216-121759.zip?updateId=1237705&pluginId=13234&family=INTELLIJ",
+      "sha256": "KYxALhcgEFm5XYfSHrzZ9jtrAF/a/+MNGq/tZsJAwwk=",
+      "channel": "nightly",
+      "dependencies": [
+        "com.intellij.modules.java",
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.properties",
+        "com.intellij.modules.lang"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.gradle",
+        "org.jetbrains.idea.maven",
+        "com.intellij.modules.json"
+      ],
+      "file_name": "intellij-quarkus-2.8.0-20261216-121759.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1237710": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/13234/1237710/intellij-quarkus-2.8.0-20261216-123728.zip?updateId=1237710&pluginId=13234&family=INTELLIJ",
+      "sha256": "L1BvwlvufsR1h7yFrPKZF68cNCleE3kEd3qMRviqKbM=",
+      "channel": "nightly",
+      "dependencies": [
+        "com.intellij.properties",
+        "com.intellij.modules.java",
+        "com.intellij.modules.lang",
+        "com.redhat.devtools.lsp4ij"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.idea.maven",
+        "org.jetbrains.plugins.gradle",
+        "com.intellij.modules.json"
+      ],
+      "file_name": "intellij-quarkus-2.8.0-20261216-123728.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1237731": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/13234/1237731/intellij-quarkus-2.8.0.zip?updateId=1237731&pluginId=13234&family=INTELLIJ",
+      "sha256": "zUmYPa2KMhW5d75efPQQpJRZBoi8Oi1yUUC7FqxgsnM=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.lang",
+        "com.intellij.properties",
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.java"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json",
+        "org.jetbrains.plugins.gradle",
+        "org.jetbrains.idea.maven"
+      ],
+      "file_name": "intellij-quarkus-2.8.0.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1238051": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/13234/1238051/intellij-quarkus-2.8.1-20261217-010326.zip?updateId=1238051&pluginId=13234&family=INTELLIJ",
+      "sha256": "J7v87OjqSXfZHUCvkjKPBr0txIM7lgzWrxOqBfNXM/c=",
+      "channel": "nightly",
+      "dependencies": [
+        "com.intellij.properties",
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.lang",
+        "com.intellij.modules.java"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json",
+        "org.jetbrains.plugins.gradle",
+        "org.jetbrains.idea.maven"
+      ],
+      "file_name": "intellij-quarkus-2.8.1-20261217-010326.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -5129,7 +5209,10 @@
       "2.7.1-20261216-010301": 1237379,
       "2.7.1-20261216-064350": 1237543,
       "2.8.0-20261216-103017": 1237612,
-      "2.8.0-20261216-112418": 1237637
+      "2.8.0-20261216-112418": 1237637,
+      "2.8.0-20261216-121759": 1237705,
+      "2.8.0-20261216-123728": 1237710,
+      "2.8.1-20261217-010326": 1238051
     },
     "stable": {
       "0.0.1.12": 72704,
@@ -5188,7 +5271,8 @@
       "2.5.0": 1041537,
       "2.6.0": 1157567,
       "2.6.1": 1159655,
-      "2.7.0": 1233540
+      "2.7.0": 1233540,
+      "2.8.0": 1237731
     }
   }
 }

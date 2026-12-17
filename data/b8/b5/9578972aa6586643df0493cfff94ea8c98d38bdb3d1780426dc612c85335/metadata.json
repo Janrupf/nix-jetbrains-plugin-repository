@@ -440,6 +440,43 @@
       "since": "233.0",
       "until": "243.*",
       "compatibility_overrides": []
+    },
+    "1237781": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/29404/1237781/aem-integration-2026.4.5.zip?updateId=1237781&pluginId=29404&family=INTELLIJ",
+      "sha256": "nHYycPy3l2Nu21KonLLepllnPmqnR+yvJqBIX2yxwdQ=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.marketplace",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.java",
+        "JavaScript",
+        "org.jetbrains.plugins.yaml",
+        "com.intellij.modules.xml"
+      ],
+      "file_name": "aem-integration-2026.4.5.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1237783": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/29404/1237783/aem-integration-2026.4.5-243.zip?updateId=1237783&pluginId=29404&family=INTELLIJ",
+      "sha256": "meiiZEIZvI39OL0Bh222Zu2jVj3B6cuszk/RRCtVww4=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.xml",
+        "com.intellij.java",
+        "JavaScript",
+        "org.jetbrains.plugins.yaml"
+      ],
+      "file_name": "aem-integration-2026.4.5-243.zip",
+      "since": "233.0",
+      "until": "243.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -468,7 +505,9 @@
       "2026.4.3": 1193185,
       "2026.4.3-243": 1193184,
       "2026.4.4": 1209892,
-      "2026.4.4-243": 1209899
+      "2026.4.4-243": 1209899,
+      "2026.4.5": 1237781,
+      "2026.4.5-243": 1237783
     }
   }
 }
