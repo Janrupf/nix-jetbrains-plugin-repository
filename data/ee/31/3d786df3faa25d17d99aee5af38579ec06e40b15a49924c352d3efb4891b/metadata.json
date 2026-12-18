@@ -15,11 +15,26 @@
       "since": "253.0",
       "until": "253.*",
       "compatibility_overrides": []
+    },
+    "1238729": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36255/1238729/sql-dialect-bridge-2026.1.1.zip?updateId=1238729&pluginId=36255&family=INTELLIJ",
+      "sha256": "DZgt79kVfWKR2fmUgdEmMPXY3VKohP9pG5XbIkbzs84=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.database"
+      ],
+      "optional_dependencies": [],
+      "file_name": "sql-dialect-bridge-2026.1.1.zip",
+      "since": "253.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "2026.1.0": 1223550
+      "2026.1.0": 1223550,
+      "2026.1.1": 1238729
     }
   }
 }

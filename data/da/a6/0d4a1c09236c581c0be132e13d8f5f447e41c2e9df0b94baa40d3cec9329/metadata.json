@@ -58,13 +58,33 @@
       "since": "251.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1238334": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37292/1238334/fresh-deps-1.0.3.zip?updateId=1238334&pluginId=37292&family=INTELLIJ",
+      "sha256": "JP/ZA85auJEvlUD8qL0LGShTQruuUfE2jm7QAa/o/w0=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.json"
+      ],
+      "optional_dependencies": [
+        "org.toml.lang",
+        "org.jetbrains.kotlin",
+        "org.intellij.groovy",
+        "com.intellij.modules.xml"
+      ],
+      "file_name": "fresh-deps-1.0.3.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.0.0": 1236095,
       "1.0.1": 1237166,
-      "1.0.2": 1237188
+      "1.0.2": 1237188,
+      "1.0.3": 1238334
     }
   }
 }

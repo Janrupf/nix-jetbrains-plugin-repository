@@ -34,11 +34,47 @@
       "since": "263.9005",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1238570": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37240/1238570/ide-policies-plugin-263.9005.84.zip?updateId=1238570&pluginId=37240&family=INTELLIJ",
+      "sha256": "rI2QVE/3ipfdriI8HCj96qRbYrA9IqjGMUtpY5tkBSU=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.projectModel",
+        "intellij.platform.ide.concurrency",
+        "intellij.platform.util.ui",
+        "intellij.platform.settings",
+        "intellij.platform.core.impl",
+        "com.intellij.modules.ultimate",
+        "intellij.platform.settings.local",
+        "intellij.platform.core.ui",
+        "intellij.libraries.kotlinx.coroutines.core",
+        "intellij.platform.ide.core",
+        "intellij.platform.ide.impl",
+        "intellij.platform.ide.updateChecker",
+        "intellij.platform.analysis",
+        "intellij.platform.core",
+        "intellij.libraries.kotlinx.serialization.core",
+        "intellij.platform.ide",
+        "intellij.libraries.kotlinx.serialization.json",
+        "intellij.platform.editor.ui"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.util.ex",
+        "com.intellij.modules.os.mac",
+        "com.intellij.modules.os.windows",
+        "intellij.ide.policies"
+      ],
+      "file_name": "ide-policies-plugin-263.9005.84.zip",
+      "since": "263.9005",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "263.9005.22": 1235242
+      "263.9005.22": 1235242,
+      "263.9005.84": 1238570
     }
   }
 }

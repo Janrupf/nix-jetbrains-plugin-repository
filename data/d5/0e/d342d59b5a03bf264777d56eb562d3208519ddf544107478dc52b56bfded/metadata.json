@@ -14396,6 +14396,43 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1238376": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/6632/1238376/r-plugin-252.28539.187.zip?updateId=1238376&pluginId=6632&family=INTELLIJ",
+      "sha256": "S6Gr+FZVD/LmcdXRorb0EaXPM0lzHGa73QoPaMoNxVY=",
+      "channel": "stable",
+      "dependencies": [
+        "org.intellij.plugins.markdown",
+        "org.intellij.intelliLang"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.remote-run",
+        "com.intellij.dataspell.jupyter.lsp",
+        "com.intellij.modules.python"
+      ],
+      "file_name": "r-plugin-252.28539.187.zip",
+      "since": "252.28539",
+      "until": "252.*",
+      "compatibility_overrides": []
+    },
+    "1238611": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/6632/1238611/r-plugin-253.33813.137.zip?updateId=1238611&pluginId=6632&family=INTELLIJ",
+      "sha256": "bzXAwT1wZb5sglNKuMxdkfK9wC3lq6pjKJNXNC6IgC0=",
+      "channel": "stable",
+      "dependencies": [
+        "org.intellij.plugins.markdown",
+        "intellij.libraries.grpc.netty.shaded",
+        "intellij.platform.langInjection"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.remote-run",
+        "com.intellij.modules.python",
+        "com.intellij.dataspell.jupyter.lsp"
+      ],
+      "file_name": "r-plugin-253.33813.137.zip",
+      "since": "253.33813",
+      "until": "253.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -15030,6 +15067,7 @@
       "252.28539.144": 1206640,
       "252.28539.154": 1206778,
       "252.28539.170": 1227287,
+      "252.28539.187": 1238376,
       "252.28539.21": 910939,
       "252.28539.22": 911621,
       "252.28539.27": 914935,
@@ -15097,6 +15135,7 @@
       "253.33514.20": 1041531,
       "253.33813.105": 1207227,
       "253.33813.120": 1227473,
+      "253.33813.137": 1238611,
       "253.33813.14": 1054822,
       "253.33813.28": 1065398,
       "253.33813.55": 1119069,

@@ -2,22 +2,22 @@
   "xml_id": "ai.coderabbit.jetbrains",
   "numeric_id": 35190,
   "updates": {
-    "1196039": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/35190/1196039/JetBrains_Marketplace_plugin.zip?updateId=1196039&pluginId=35190&family=INTELLIJ",
-      "sha256": "wsxvkNLWeWYMkxokAMpykNvMHzj57/m7b2g4kamx9aw=",
+    "1238208": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35190/1238208/coderabbit-jetbrains-1.0.0-beta.3-signed.zip?updateId=1238208&pluginId=35190&family=INTELLIJ",
+      "sha256": "M+QfLdZzrqriP96aNMOmQbkRLvX9Es+YO8qCGvMVrLM=",
       "channel": "beta",
       "dependencies": [
-        "Git4Idea",
-        "org.jetbrains.plugins.terminal"
+        "org.jetbrains.plugins.terminal",
+        "Git4Idea"
       ],
       "optional_dependencies": [
-        "intellij.platform.backend",
-        "ai.coderabbit.jetbrains.shared",
-        "intellij.platform.vcs",
+        "intellij.platform.kernel.backend",
         "intellij.platform.frontend",
-        "intellij.platform.kernel.backend"
+        "intellij.platform.vcs",
+        "intellij.platform.backend",
+        "ai.coderabbit.jetbrains.shared"
       ],
-      "file_name": "JetBrains_Marketplace_plugin.zip",
+      "file_name": "coderabbit-jetbrains-1.0.0-beta.3-signed.zip",
       "since": "253.0",
       "until": null,
       "compatibility_overrides": []
@@ -25,7 +25,7 @@
   },
   "channels": {
     "beta": {
-      "1.0.0-beta.1": 1196039
+      "1.0.0-beta.3": 1238208
     }
   }
 }

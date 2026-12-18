@@ -13881,6 +13881,50 @@
       "since": "263.9005",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1238302": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/10485/1238302/clouds-kubernetes-262.13339.21.zip?updateId=1238302&pluginId=10485&family=INTELLIJ",
+      "sha256": "NttW170FAC4A7yQltAvlNsDsRPUlthCmaELhRnuhHwQ=",
+      "channel": "stable",
+      "dependencies": [
+        "org.jetbrains.plugins.yaml",
+        "Docker",
+        "intellij.json",
+        "intellij.platform.execution.serviceView",
+        "intellij.yaml",
+        "intellij.libraries.ktor.client.cio",
+        "com.intellij.modules.ultimate"
+      ],
+      "optional_dependencies": [
+        "intellij.clouds.docker.agent",
+        "intellij.platform.kernel.backend",
+        "intellij.platform.backend",
+        "intellij.clouds.docker.frontend",
+        "intellij.database.core.impl",
+        "intellij.database.util",
+        "intellij.clouds.kubernetes",
+        "intellij.json.backend",
+        "com.intellij.cron",
+        "intellij.platform.commercial.verifier",
+        "org.jetbrains.plugins.go-template",
+        "intellij.yaml.backend",
+        "intellij.platform.frontend",
+        "com.intellij.database",
+        "intellij.database.impl",
+        "intellij.clouds.docker.compose",
+        "intellij.clouds.kubernetes.libraries",
+        "intellij.platform.vcs.impl",
+        "intellij.yaml.helm",
+        "intellij.platform.vcs",
+        "intellij.spellchecker",
+        "intellij.clouds.docker",
+        "intellij.clouds.kubernetes.backend",
+        "intellij.platform.editor.frontend"
+      ],
+      "file_name": "clouds-kubernetes-262.13339.21.zip",
+      "since": "262.13339",
+      "until": "262.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -14443,6 +14487,7 @@
       "262.10315.24": 1145362,
       "262.10968.75": 1173118,
       "262.11879.74": 1200839,
+      "262.13339.21": 1238302,
       "262.4852.39": 1041575,
       "262.5752.1": 1046395,
       "262.6228.24": 1053316,
