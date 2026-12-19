@@ -18,11 +18,71 @@
       "since": "261.26222",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1239225": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37351/1239225/litlupe-1.1.0-mac-arm64-signed.zip?updateId=1239225&pluginId=37351&family=INTELLIJ",
+      "sha256": "qixwD1xezs2VPmrhB/0fQGILAb4nMB8YpD07fPJr49U=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lang",
+        "JavaScript",
+        "com.intellij.css",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.os.mac"
+      ],
+      "optional_dependencies": [],
+      "file_name": "litlupe-1.1.0-mac-arm64-signed.zip",
+      "since": "261.26222",
+      "until": "271.*",
+      "compatibility_overrides": []
+    },
+    "1239226": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37351/1239226/litlupe-1.1.0-linux-arm64-signed.zip?updateId=1239226&pluginId=37351&family=INTELLIJ",
+      "sha256": "CQTP60XzuJ8g/BkYYAN6844UGr4/rN3hvGcftbU2dHY=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.css",
+        "com.intellij.modules.lang",
+        "com.intellij.modules.os.linux",
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.lsp",
+        "JavaScript"
+      ],
+      "optional_dependencies": [],
+      "file_name": "litlupe-1.1.0-linux-arm64-signed.zip",
+      "since": "261.26222",
+      "until": "271.*",
+      "compatibility_overrides": []
+    },
+    "1239227": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37351/1239227/litlupe-1.1.0-linux-x86_64-signed.zip?updateId=1239227&pluginId=37351&family=INTELLIJ",
+      "sha256": "f7aZDq/t7k29EaSJAg9daxgH5jQ2lol5kHPRuTHQF70=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lang",
+        "com.intellij.css",
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.os.linux",
+        "JavaScript",
+        "com.intellij.modules.lsp"
+      ],
+      "optional_dependencies": [],
+      "file_name": "litlupe-1.1.0-linux-x86_64-signed.zip",
+      "since": "261.26222",
+      "until": "271.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.1": 1237155
+      "1.0.1": 1237155,
+      "1.1.0-linux-arm64": 1239226,
+      "1.1.0-linux-x86_64": 1239227,
+      "1.1.0-mac-arm64": 1239225
     }
   }
 }

@@ -97,6 +97,25 @@
       "since": "261.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1239077": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34945/1239077/dependency-radar-0.4.0.zip?updateId=1239077&pluginId=34945&family=INTELLIJ",
+      "sha256": "UGLR7/jHc70yh3V6VX60vjTK512HBhNOXWLwAv2iNZk=",
+      "channel": "stable",
+      "dependencies": [
+        "Git4Idea",
+        "JavaScript",
+        "com.intellij.modules.platform",
+        "intellij.platform.vcs.dvcs",
+        "intellij.platform.vcs.core"
+      ],
+      "optional_dependencies": [
+        "com.intellij.platform.vcs"
+      ],
+      "file_name": "dependency-radar-0.4.0.zip",
+      "since": "263.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -108,7 +127,8 @@
       "0.2.0": 1214889,
       "0.3.0": 1217725,
       "0.3.1": 1218672,
-      "0.3.3": 1224257
+      "0.3.3": 1224257,
+      "0.4.0": 1239077
     }
   }
 }

@@ -20,11 +20,31 @@
       "since": "253.30387.1",
       "until": "253.30387.*",
       "compatibility_overrides": []
+    },
+    "1239050": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37412/1239050/jetbrains-codex-acp-plugin.zip?updateId=1239050&pluginId=37412&family=INTELLIJ",
+      "sha256": "m/FRHtuB67cEhRXby2bas4lIQERs/se5VdrYiJTiPwo=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.jewel.markdown.core",
+        "com.intellij.modules.platform",
+        "intellij.platform.jewel.markdown.extensions.gfmTables",
+        "intellij.libraries.java.websocket",
+        "intellij.platform.jewel.markdown.extensions.gfmStrikethrough"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.terminal"
+      ],
+      "file_name": "jetbrains-codex-acp-plugin.zip",
+      "since": "253.30387.1",
+      "until": "253.30387.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "0.0.1": 1237736
+      "0.0.1": 1237736,
+      "0.0.2": 1239050
     }
   }
 }

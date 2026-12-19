@@ -37,12 +37,31 @@
       "since": "263.8311.190",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1238996": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37299/1238996/prostacked-0.3.0.zip?updateId=1238996&pluginId=37299&family=INTELLIJ",
+      "sha256": "RSN3wr1LpnDIKCa7MMjwd5iv4mV0fv+NVQDzZm2MlAE=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.vcs",
+        "Git4Idea",
+        "org.jetbrains.plugins.terminal",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.platform.vcs"
+      ],
+      "file_name": "prostacked-0.3.0.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.1.0": 1236165,
-      "0.2.0": 1237601
+      "0.2.0": 1237601,
+      "0.3.0": 1238996
     }
   }
 }

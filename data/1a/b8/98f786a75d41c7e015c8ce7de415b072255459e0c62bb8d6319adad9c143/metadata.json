@@ -2,20 +2,6 @@
   "xml_id": "com.arkermit.uetoolkit",
   "numeric_id": 37376,
   "updates": {
-    "1237133": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/37376/1237133/UEToolkit-3.4.1.zip?updateId=1237133&pluginId=37376&family=INTELLIJ",
-      "sha256": "VMHsB9Gng3loUMaKLhEVPQGIQGdC8sN8vTROxv0vlFw=",
-      "channel": "stable",
-      "dependencies": [
-        "com.intellij.modules.platform",
-        "com.intellij.modules.rider"
-      ],
-      "optional_dependencies": [],
-      "file_name": "UEToolkit-3.4.1.zip",
-      "since": "263.0",
-      "until": "263.*",
-      "compatibility_overrides": []
-    },
     "1237554": {
       "download_url": "https://downloads.marketplace.jetbrains.com/files/37376/1237554/UEToolkit-3.5.0.zip?updateId=1237554&pluginId=37376&family=INTELLIJ",
       "sha256": "U0n7L+NECnWpFKhqmiOu3/1ysPcDCLaVulzcZkMp1A0=",
@@ -29,12 +15,26 @@
       "since": "243.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1239005": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37376/1239005/UEToolkit-3.5.1.zip?updateId=1239005&pluginId=37376&family=INTELLIJ",
+      "sha256": "qFfYl0UUG/OiHnQI71JhIFfKhz4lNuvuw6tznBqOo8c=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.rider"
+      ],
+      "optional_dependencies": [],
+      "file_name": "UEToolkit-3.5.1.zip",
+      "since": "243.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "3.4.1": 1237133,
-      "3.5.0": 1237554
+      "3.5.0": 1237554,
+      "3.5.1": 1239005
     }
   }
 }

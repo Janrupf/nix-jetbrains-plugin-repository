@@ -163,6 +163,33 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1239215": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35606/1239215/gitea-pr-and-actions-for-intellij-1.1.1.zip?updateId=1239215&pluginId=35606&family=INTELLIJ",
+      "sha256": "N8N3mZhT4oiXfL9kdRh5ZA9OhVSLhVdaS1qJRR7IdtA=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.libraries.kotlin.reflect",
+        "intellij.platform.vcs.dvcs",
+        "intellij.platform.vcs.log",
+        "com.intellij.modules.platform",
+        "Git4Idea",
+        "intellij.platform.vcs.log.impl",
+        "intellij.platform.vcs",
+        "intellij.platform.vcs.dvcs.impl",
+        "intellij.platform.vcs.impl"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.yaml",
+        "com.intellij.mcpServer",
+        "com.intellij.platform.vcs",
+        "com.intellij.platform.tasks",
+        "com.intellij.tasks"
+      ],
+      "file_name": "gitea-pr-and-actions-for-intellij-1.1.1.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -173,7 +200,8 @@
       "1.0.3": 1214216,
       "1.0.4": 1217132,
       "1.0.5": 1225586,
-      "1.1.0": 1231355
+      "1.1.0": 1231355,
+      "1.1.1": 1239215
     }
   }
 }
