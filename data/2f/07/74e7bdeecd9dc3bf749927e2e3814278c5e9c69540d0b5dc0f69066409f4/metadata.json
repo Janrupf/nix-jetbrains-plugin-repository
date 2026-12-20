@@ -15,11 +15,60 @@
       "since": "253.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1239368": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37497/1239368/security-review-intellij-0.2.1.zip?updateId=1239368&pluginId=37497&family=INTELLIJ",
+      "sha256": "eGwD65EpSV7e3dVJU387jeUGnWm028xqCdC/0FCBDa8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.redhat.devtools.lsp4ij"
+      ],
+      "optional_dependencies": [],
+      "file_name": "security-review-intellij-0.2.1.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1239372": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37497/1239372/security-review-intellij-0.3.0.zip?updateId=1239372&pluginId=37497&family=INTELLIJ",
+      "sha256": "pz5a1V6nr9lLCOzm6DyFHaCbcW7RHkjZYPDP5llmwsU=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.redhat.devtools.lsp4ij"
+      ],
+      "optional_dependencies": [
+        "Git4Idea"
+      ],
+      "file_name": "security-review-intellij-0.3.0.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1239381": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37497/1239381/security-review-intellij-0.4.0.zip?updateId=1239381&pluginId=37497&family=INTELLIJ",
+      "sha256": "vi5j7tkp5LO0rWjCvLrLyZ/lXmkHCxxh5qrHbAQuQZo=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.redhat.devtools.lsp4ij"
+      ],
+      "optional_dependencies": [
+        "Git4Idea"
+      ],
+      "file_name": "security-review-intellij-0.4.0.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "0.1.0": 1239210
+      "0.1.0": 1239210,
+      "0.2.1": 1239368,
+      "0.3.0": 1239372,
+      "0.4.0": 1239381
     }
   }
 }
