@@ -7064,6 +7064,82 @@
       "since": "263.7307",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1239691": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/6884/1239691/handlebars-271.5809.0.zip?updateId=1239691&pluginId=6884&family=INTELLIJ",
+      "sha256": "G1p45gjVyP4rWOErHbuXcAvSO5cOn7vy914YkwDjZp0=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.xml.psi",
+        "intellij.platform.projectModel",
+        "intellij.platform.core.impl",
+        "intellij.platform.util.ui",
+        "intellij.platform.lang",
+        "intellij.platform.codeStyle",
+        "intellij.platform.core.ui",
+        "intellij.platform.analysis",
+        "com.intellij.modules.lang",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.platform.ide.core.impl",
+        "intellij.platform.editor.ui",
+        "intellij.xml.parser",
+        "intellij.platform.ide.core",
+        "intellij.platform.ide.impl",
+        "intellij.platform.core",
+        "intellij.platform.structureView",
+        "intellij.xml.common",
+        "intellij.platform.codeStyle.impl",
+        "intellij.platform.editor.ex",
+        "intellij.platform.lang.impl",
+        "intellij.xml.psi.impl"
+      ],
+      "optional_dependencies": [
+        "intellij.javascript.backend",
+        "intellij.platform.ide",
+        "com.dmarcotte.handlebars"
+      ],
+      "file_name": "handlebars-271.5809.0.zip",
+      "since": "271.5809",
+      "until": "271.5809",
+      "compatibility_overrides": []
+    },
+    "1239909": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/6884/1239909/handlebars-271.5831.0.zip?updateId=1239909&pluginId=6884&family=INTELLIJ",
+      "sha256": "i1N9DxnVeYgTK/hO+1ERnIaZwjPzHytM0iTYIbj0ndM=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.ide.core.impl",
+        "intellij.xml.parser",
+        "intellij.xml.psi.impl",
+        "intellij.xml.common",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.platform.editor.ex",
+        "intellij.platform.core",
+        "intellij.platform.structureView",
+        "intellij.platform.lang.impl",
+        "intellij.platform.codeStyle.impl",
+        "intellij.platform.core.ui",
+        "intellij.platform.util.ui",
+        "intellij.platform.core.impl",
+        "intellij.platform.lang",
+        "intellij.platform.projectModel",
+        "intellij.platform.codeStyle",
+        "intellij.platform.ide.core",
+        "intellij.platform.editor.ui",
+        "intellij.platform.ide.impl",
+        "com.intellij.modules.lang",
+        "intellij.platform.analysis",
+        "intellij.xml.psi"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.ide",
+        "intellij.javascript.backend",
+        "com.dmarcotte.handlebars"
+      ],
+      "file_name": "handlebars-271.5831.0.zip",
+      "since": "271.5831",
+      "until": "271.5831",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -7072,7 +7148,9 @@
     },
     "nightly": {
       "232.9921.44": 394814,
-      "243.16718.22": 608117
+      "243.16718.22": 608117,
+      "271.5809.0": 1239691,
+      "271.5831.0": 1239909
     },
     "stable": {
       "0.1 (backport)": 10879,

@@ -5206,6 +5206,96 @@
       "since": "263.8311",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1239690": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/10456/1239690/prettierJS-271.5809.0.zip?updateId=1239690&pluginId=10456&family=INTELLIJ",
+      "sha256": "4aeQSa+s3FcrjZ8o/uxMNdBRuswjeaqg3RgHrzOUOQY=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.statistics",
+        "intellij.json.backend",
+        "intellij.xml.parser",
+        "intellij.platform.ide.core",
+        "intellij.libraries.snakeyaml",
+        "intellij.platform.ide.impl",
+        "intellij.platform.codeStyle.impl",
+        "intellij.xml.common",
+        "intellij.javascript.common",
+        "intellij.platform.core",
+        "intellij.platform.diff.impl",
+        "intellij.platform.util.diff",
+        "intellij.platform.editor.ex",
+        "intellij.platform.lang.impl",
+        "intellij.platform.execution.impl",
+        "intellij.platform.projectModel",
+        "intellij.platform.util.ui",
+        "intellij.platform.lang",
+        "intellij.javascript.psi.impl",
+        "intellij.platform.execution",
+        "intellij.platform.codeStyle",
+        "intellij.javascript.backend",
+        "intellij.platform.core.ui",
+        "intellij.platform.analysis",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.platform.diff",
+        "intellij.javascript.parser",
+        "intellij.platform.editor.ui",
+        "intellij.libraries.gson",
+        "intellij.platform.ide.observable"
+      ],
+      "optional_dependencies": [
+        "intellij.prettierJS",
+        "intellij.javascript.eslint"
+      ],
+      "file_name": "prettierJS-271.5809.0.zip",
+      "since": "271.5809",
+      "until": "271.5809",
+      "compatibility_overrides": []
+    },
+    "1239948": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/10456/1239948/prettierJS-271.5831.0.zip?updateId=1239948&pluginId=10456&family=INTELLIJ",
+      "sha256": "toBYFlaXca0KMEqdYEotv5NElPWIZMTw2wM2urVyaK8=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.ide.observable",
+        "intellij.platform.statistics",
+        "intellij.json.backend",
+        "intellij.platform.ide.impl",
+        "intellij.platform.ide.core",
+        "intellij.xml.parser",
+        "intellij.javascript.common",
+        "intellij.xml.common",
+        "intellij.javascript.backend",
+        "intellij.libraries.snakeyaml",
+        "intellij.platform.util.diff",
+        "intellij.platform.codeStyle.impl",
+        "intellij.platform.diff.impl",
+        "intellij.platform.core",
+        "intellij.platform.editor.ex",
+        "intellij.platform.lang.impl",
+        "intellij.platform.projectModel",
+        "intellij.platform.execution",
+        "intellij.platform.util.ui",
+        "intellij.javascript.psi.impl",
+        "intellij.platform.lang",
+        "intellij.platform.core.ui",
+        "intellij.platform.codeStyle",
+        "intellij.platform.analysis",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.platform.diff",
+        "intellij.javascript.parser",
+        "intellij.libraries.gson",
+        "intellij.platform.editor.ui",
+        "intellij.platform.execution.impl"
+      ],
+      "optional_dependencies": [
+        "intellij.prettierJS",
+        "intellij.javascript.eslint"
+      ],
+      "file_name": "prettierJS-271.5831.0.zip",
+      "since": "271.5831",
+      "until": "271.5831",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -5214,7 +5304,9 @@
     },
     "nightly": {
       "232.9921.44": 394842,
-      "243.16718.22": 608092
+      "243.16718.22": 608092,
+      "271.5809.0": 1239690,
+      "271.5831.0": 1239948
     },
     "stable": {
       "181.3741.14": 43488,

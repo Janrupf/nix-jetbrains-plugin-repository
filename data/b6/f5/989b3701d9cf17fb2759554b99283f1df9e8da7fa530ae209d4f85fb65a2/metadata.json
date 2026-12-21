@@ -4951,6 +4951,84 @@
       "since": "263.7307",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1239628": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/7312/1239628/webComponents-271.5809.0.zip?updateId=1239628&pluginId=7312&family=INTELLIJ",
+      "sha256": "Ek47o6P29FJhQhSamhB+vvC+jMJaUYUWLYh4r9iuDVM=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.xml.parser",
+        "com.intellij.modules.xml",
+        "intellij.platform.ide.core",
+        "intellij.platform.ide.impl",
+        "JavaScript",
+        "intellij.javascript.backend",
+        "intellij.platform.core.impl",
+        "intellij.platform.core",
+        "intellij.platform.lang.impl",
+        "intellij.xml.psi",
+        "intellij.platform.indexing",
+        "intellij.platform.projectModel",
+        "intellij.platform.util.ui",
+        "intellij.javascript.psi.impl",
+        "intellij.platform.lang",
+        "intellij.xml.impl",
+        "intellij.platform.analysis",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.platform.ide"
+      ],
+      "optional_dependencies": [
+        "intellij.webcomponents.css.shared",
+        "intellij.libraries.jetbrains.annotations",
+        "com.intellij.css",
+        "com.intellij.plugins.webcomponents",
+        "intellij.platform.analysis.impl",
+        "intellij.css.common",
+        "intellij.css.common.psi"
+      ],
+      "file_name": "webComponents-271.5809.0.zip",
+      "since": "271.5809",
+      "until": "271.5809",
+      "compatibility_overrides": []
+    },
+    "1239928": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/7312/1239928/webComponents-271.5831.0.zip?updateId=1239928&pluginId=7312&family=INTELLIJ",
+      "sha256": "IXGicqmNmXcD6PJh7FkwHjdTShFbS42dHUqIZycyzzs=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.platform.ide",
+        "intellij.platform.analysis",
+        "intellij.xml.psi",
+        "intellij.platform.util.ui",
+        "JavaScript",
+        "intellij.xml.parser",
+        "intellij.platform.core",
+        "intellij.platform.ide.impl",
+        "intellij.platform.lang.impl",
+        "intellij.javascript.psi.impl",
+        "intellij.platform.core.impl",
+        "intellij.platform.lang",
+        "intellij.platform.indexing",
+        "intellij.platform.projectModel",
+        "intellij.xml.impl",
+        "com.intellij.modules.xml",
+        "intellij.javascript.backend",
+        "intellij.platform.ide.core"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.analysis.impl",
+        "intellij.css.common.psi",
+        "intellij.webcomponents.css.shared",
+        "com.intellij.plugins.webcomponents",
+        "intellij.css.common",
+        "intellij.libraries.jetbrains.annotations",
+        "com.intellij.css"
+      ],
+      "file_name": "webComponents-271.5831.0.zip",
+      "since": "271.5831",
+      "until": "271.5831",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -4959,7 +5037,9 @@
     },
     "nightly": {
       "232.9921.44": 394876,
-      "243.16718.22": 608180
+      "243.16718.22": 608180,
+      "271.5809.0": 1239628,
+      "271.5831.0": 1239928
     },
     "stable": {
       "131.105": 14116,

@@ -197,9 +197,59 @@
       "since": "263.8311",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1239683": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35419/1239683/chromeConnect-271.5809.0.zip?updateId=1239683&pluginId=35419&family=INTELLIJ",
+      "sha256": "ft9BwCV6Ld6bs8opqWeGMv3BLkcjGBlZi430qJiFrh8=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.mcpserver.toolsets",
+        "com.intellij.mcpServer",
+        "com.intellij.modules.jetbrains",
+        "intellij.libraries.kotlinx.serialization.json",
+        "intellij.libraries.kotlinx.coroutines.core",
+        "intellij.platform.ide.core",
+        "intellij.platform.core",
+        "intellij.platform.projectModel",
+        "intellij.platform.backend",
+        "intellij.mcpserver",
+        "intellij.libraries.kotlinx.serialization.core"
+      ],
+      "optional_dependencies": [],
+      "file_name": "chromeConnect-271.5809.0.zip",
+      "since": "271.5809",
+      "until": "271.5809",
+      "compatibility_overrides": []
+    },
+    "1239881": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35419/1239881/chromeConnect-271.5831.0.zip?updateId=1239881&pluginId=35419&family=INTELLIJ",
+      "sha256": "TBl9Krwn2BLPpyn05S8gAz8zKc5ZuqUQMTad/QZ0nwk=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.mcpserver",
+        "intellij.platform.core",
+        "intellij.platform.projectModel",
+        "intellij.libraries.kotlinx.serialization.core",
+        "intellij.libraries.kotlinx.serialization.json",
+        "intellij.mcpserver.toolsets",
+        "intellij.platform.backend",
+        "com.intellij.mcpServer",
+        "com.intellij.modules.jetbrains",
+        "intellij.libraries.kotlinx.coroutines.core",
+        "intellij.platform.ide.core"
+      ],
+      "optional_dependencies": [],
+      "file_name": "chromeConnect-271.5831.0.zip",
+      "since": "271.5831",
+      "until": "271.5831",
+      "compatibility_overrides": []
     }
   },
   "channels": {
+    "nightly": {
+      "271.5809.0": 1239683,
+      "271.5831.0": 1239881
+    },
     "stable": {
       "263.7307.113": 1206958,
       "263.7307.117": 1207600,

@@ -726,6 +726,78 @@
       "since": "253.28294",
       "until": "253.*",
       "compatibility_overrides": []
+    },
+    "1239697": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/264/1239697/javascript-intentions-271.5809.0.zip?updateId=1239697&pluginId=264&family=INTELLIJ",
+      "sha256": "luheUk5NkuXJcTJutgnkVku1BPcYnMxmR8qoruFGrhM=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.debugger.impl",
+        "intellij.platform.codeStyle.impl",
+        "intellij.platform.analysis",
+        "intellij.xml.psi",
+        "intellij.platform.lang",
+        "intellij.javascript.psi.impl",
+        "intellij.platform.codeStyle",
+        "JavaScript",
+        "intellij.platform.core.ui",
+        "intellij.xml.parser",
+        "intellij.platform.refactoring",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.platform.concurrency",
+        "intellij.platform.editor.ui",
+        "intellij.javascript.parser",
+        "intellij.platform.lang.impl",
+        "com.intellij.modules.xml",
+        "intellij.xml.psi.impl",
+        "intellij.javascript.backend",
+        "intellij.platform.core",
+        "intellij.javascript.codeinsight",
+        "intellij.javascript.common",
+        "intellij.platform.util.ex",
+        "intellij.platform.core.impl"
+      ],
+      "optional_dependencies": [],
+      "file_name": "javascript-intentions-271.5809.0.zip",
+      "since": "271.5809",
+      "until": "271.5809",
+      "compatibility_overrides": []
+    },
+    "1239856": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/264/1239856/javascript-intentions-271.5831.0.zip?updateId=1239856&pluginId=264&family=INTELLIJ",
+      "sha256": "mvDzm9PgtWKeZDbWWPEUjKoiBeH2EUuvxbMgZdIUAWk=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.debugger.impl",
+        "intellij.xml.psi",
+        "intellij.platform.codeStyle.impl",
+        "intellij.javascript.psi.impl",
+        "intellij.platform.lang",
+        "intellij.platform.codeStyle",
+        "intellij.platform.refactoring",
+        "JavaScript",
+        "intellij.xml.parser",
+        "intellij.platform.core.ui",
+        "intellij.platform.analysis",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.platform.concurrency",
+        "intellij.platform.editor.ui",
+        "intellij.javascript.parser",
+        "intellij.platform.lang.impl",
+        "com.intellij.modules.xml",
+        "intellij.xml.psi.impl",
+        "intellij.javascript.backend",
+        "intellij.platform.core",
+        "intellij.javascript.common",
+        "intellij.platform.core.impl",
+        "intellij.platform.util.ex",
+        "intellij.javascript.codeinsight"
+      ],
+      "optional_dependencies": [],
+      "file_name": "javascript-intentions-271.5831.0.zip",
+      "since": "271.5831",
+      "until": "271.5831",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -733,7 +805,9 @@
       "243.16718.22": 608680
     },
     "nightly": {
-      "243.16718.22": 608084
+      "243.16718.22": 608084,
+      "271.5809.0": 1239697,
+      "271.5831.0": 1239856
     },
     "stable": {
       "0.9.0": 1217,

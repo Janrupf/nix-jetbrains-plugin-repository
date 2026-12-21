@@ -1505,6 +1505,70 @@
       "since": "263.7307",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1239693": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/22044/1239693/jsonpath-271.5809.0.zip?updateId=1239693&pluginId=22044&family=INTELLIJ",
+      "sha256": "KNKMiE/VVV4fcHWwqCpexQuGOifa1WSfOky+CNET2Is=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.lang.impl",
+        "intellij.libraries.fastutil",
+        "intellij.libraries.guava",
+        "intellij.json.backend",
+        "intellij.platform.core.ui",
+        "intellij.platform.ide.impl",
+        "intellij.platform.lang",
+        "intellij.libraries.jsonpath",
+        "intellij.platform.ide.core",
+        "intellij.platform.analysis",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.spellchecker",
+        "intellij.platform.core.impl",
+        "intellij.platform.util.ui",
+        "intellij.platform.core",
+        "intellij.platform.ide",
+        "intellij.platform.editor.ui"
+      ],
+      "optional_dependencies": [
+        "com.intellij.jsonpath",
+        "intellij.platform.scratch"
+      ],
+      "file_name": "jsonpath-271.5809.0.zip",
+      "since": "271.5809",
+      "until": "271.5809",
+      "compatibility_overrides": []
+    },
+    "1239938": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/22044/1239938/jsonpath-271.5831.0.zip?updateId=1239938&pluginId=22044&family=INTELLIJ",
+      "sha256": "DYvelPh9kWy8m2v39D+P9FAVa6oJu2YEFxP4i9qeH5o=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.ide",
+        "intellij.spellchecker",
+        "intellij.platform.core.ui",
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.platform.core",
+        "intellij.platform.util.ui",
+        "intellij.platform.core.impl",
+        "intellij.libraries.jsonpath",
+        "intellij.libraries.guava",
+        "intellij.platform.ide.impl",
+        "intellij.libraries.fastutil",
+        "intellij.platform.editor.ui",
+        "intellij.platform.ide.core",
+        "intellij.platform.lang.impl",
+        "intellij.platform.analysis",
+        "intellij.json.backend",
+        "intellij.platform.lang"
+      ],
+      "optional_dependencies": [
+        "com.intellij.jsonpath",
+        "intellij.platform.scratch"
+      ],
+      "file_name": "jsonpath-271.5831.0.zip",
+      "since": "271.5831",
+      "until": "271.5831",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -1513,7 +1577,9 @@
     },
     "nightly": {
       "232.9921.44": 394822,
-      "243.16718.22": 608090
+      "243.16718.22": 608090,
+      "271.5809.0": 1239693,
+      "271.5831.0": 1239938
     },
     "stable": {
       "232.7754": 346915,

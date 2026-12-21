@@ -13,6 +13,29 @@
       ],
       "optional_dependencies": [],
       "file_name": "methodmesh-intellij-5.1.1.zip",
+      "since": "253.0",
+      "until": null,
+      "compatibility_overrides": [
+        {
+          "applies_since": "242.0",
+          "applies_until": "999.99999",
+          "compatible_since": "253.0",
+          "compatible_until": "999.99999"
+        }
+      ]
+    },
+    "1239589": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37482/1239589/methodmesh-intellij-5.1.2.zip?updateId=1239589&pluginId=37482&family=INTELLIJ",
+      "sha256": "E0bkkE1FoZGCOqz5vc0XV8CXs8SYqcA62Iy2f8Ju3Y8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.java",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "methodmesh-intellij-5.1.2.zip",
       "since": "242.0",
       "until": null,
       "compatibility_overrides": []
@@ -20,7 +43,8 @@
   },
   "channels": {
     "stable": {
-      "5.1.1": 1239072
+      "5.1.1": 1239072,
+      "5.1.2": 1239589
     }
   }
 }
