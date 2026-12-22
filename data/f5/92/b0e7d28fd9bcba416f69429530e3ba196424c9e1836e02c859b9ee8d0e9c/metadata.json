@@ -634,6 +634,32 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1240345": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/27061/1240345/oxc-intellij-plugin-0.1.1-signed.zip?updateId=1240345&pluginId=27061&family=INTELLIJ",
+      "sha256": "mMZpgR1A6qhwl7wR1vpabYBY3oaUYEXqGwm1YzFXgLs=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.platform.rpc",
+        "intellij.platform.ide.rpc",
+        "intellij.platform.project"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.backend",
+        "intellij.platform.frontend",
+        "Oxc.Shared",
+        "intellij.json.backend",
+        "intellij.platform.rpc.backend",
+        "com.intellij.modules.lsp",
+        "JavaScript",
+        "intellij.platform.kernel.backend",
+        "com.intellij.modules.json",
+        "intellij.javascript.backend"
+      ],
+      "file_name": "oxc-intellij-plugin-0.1.1-signed.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -679,7 +705,8 @@
       "0.0.6": 734516,
       "0.0.7": 739508,
       "0.0.8": 744828,
-      "0.1.0": 1224153
+      "0.1.0": 1224153,
+      "0.1.1": 1240345
     }
   }
 }

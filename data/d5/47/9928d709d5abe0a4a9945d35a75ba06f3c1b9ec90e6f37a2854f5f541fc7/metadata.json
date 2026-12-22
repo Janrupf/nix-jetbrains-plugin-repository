@@ -2,17 +2,19 @@
   "xml_id": "dev.manifestlens",
   "numeric_id": 37533,
   "updates": {
-    "1239543": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/37533/1239543/manifest-lens-0.5.0-signed.zip?updateId=1239543&pluginId=37533&family=INTELLIJ",
-      "sha256": "7gMOG0x3NjNkhwLmGwzhDin70UxtmSzy/vDQtSrt9Ic=",
+    "1240108": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37533/1240108/manifest-lens-0.11.0.zip?updateId=1240108&pluginId=37533&family=INTELLIJ",
+      "sha256": "aQlQ4Q11RfyMAx5vzzlPZ0u5A2rYHcJ9xvDkxoYPhMk=",
       "channel": "stable",
       "dependencies": [
-        "com.intellij.modules.json",
+        "com.intellij.modules.platform",
         "org.jetbrains.plugins.yaml",
-        "com.intellij.modules.platform"
+        "com.intellij.modules.json"
       ],
-      "optional_dependencies": [],
-      "file_name": "manifest-lens-0.5.0-signed.zip",
+      "optional_dependencies": [
+        "Git4Idea"
+      ],
+      "file_name": "manifest-lens-0.11.0.zip",
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
@@ -20,7 +22,7 @@
   },
   "channels": {
     "stable": {
-      "0.5.0": 1239543
+      "0.11.0": 1240108
     }
   }
 }

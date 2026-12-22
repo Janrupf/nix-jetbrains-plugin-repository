@@ -48,13 +48,43 @@
       "since": "252.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1240068": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/28680/1240068/jinja2-custom-delimiters-2026.2.2.zip?updateId=1240068&pluginId=28680&family=INTELLIJ",
+      "sha256": "CqNXJCQi+vjMbKTbHkr3buAm52hA2hzlsFsZwlHLyOM=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.python",
+        "PythonCommon"
+      ],
+      "optional_dependencies": [],
+      "file_name": "jinja2-custom-delimiters-2026.2.2.zip",
+      "since": "252.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1240082": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/28680/1240082/jinja2-custom-delimiters-2026.2.3.zip?updateId=1240082&pluginId=28680&family=INTELLIJ",
+      "sha256": "PU8csK8f2nd3uTsQuEQ4eiUlWkohmrzjfjWjlYFVFkE=",
+      "channel": "stable",
+      "dependencies": [
+        "PythonCommon",
+        "com.intellij.modules.python"
+      ],
+      "optional_dependencies": [],
+      "file_name": "jinja2-custom-delimiters-2026.2.3.zip",
+      "since": "252.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.3.0": 875921,
       "0.3.1": 896265,
-      "1.0.0": 906343
+      "1.0.0": 906343,
+      "2026.2.2": 1240068,
+      "2026.2.3": 1240082
     }
   }
 }

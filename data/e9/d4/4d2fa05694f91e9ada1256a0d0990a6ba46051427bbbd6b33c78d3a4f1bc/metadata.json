@@ -34,12 +34,30 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1240079": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37236/1240079/intellij-plugin-wtr-1.2.0.zip?updateId=1240079&pluginId=37236&family=INTELLIJ",
+      "sha256": "VXMKYj+L1znnh+ULIzmQrefCYewJmRrJtOE+e7nnNOQ=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.testRunner.plugin",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "JavaScript",
+        "JavaScriptDebugger"
+      ],
+      "file_name": "intellij-plugin-wtr-1.2.0.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.0.0": 1235165,
-      "1.1.0": 1235698
+      "1.1.0": 1235698,
+      "1.2.0": 1240079
     }
   }
 }

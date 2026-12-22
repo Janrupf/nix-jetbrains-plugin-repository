@@ -2221,6 +2221,66 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1240003": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31202/1240003/intellij-plugin-0.5.1-SNAPSHOT.zip?updateId=1240003&pluginId=31202&family=INTELLIJ",
+      "sha256": "3q5TIL4CCzPbP2YnPN0VzpT05wSOqS1t2xZMLwdcEfE=",
+      "channel": "alpha",
+      "dependencies": [
+        "intellij.testRunner.plugin",
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.platform",
+        "org.jetbrains.plugins.textmate"
+      ],
+      "optional_dependencies": [
+        "org.editorconfig.editorconfigjetbrains",
+        "com.intellij.problemsView",
+        "com.intellij.gradle"
+      ],
+      "file_name": "intellij-plugin-0.5.1-SNAPSHOT.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1240106": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31202/1240106/intellij-plugin-0.5.1-SNAPSHOT.zip?updateId=1240106&pluginId=31202&family=INTELLIJ",
+      "sha256": "d4AeaEySfsjW6kk7WElI74gpnEKJAxwB0ThxjW0Z4h4=",
+      "channel": "alpha",
+      "dependencies": [
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.platform",
+        "org.jetbrains.plugins.textmate",
+        "intellij.testRunner.plugin"
+      ],
+      "optional_dependencies": [
+        "org.editorconfig.editorconfigjetbrains",
+        "com.intellij.problemsView",
+        "com.intellij.gradle"
+      ],
+      "file_name": "intellij-plugin-0.5.1-SNAPSHOT.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1240146": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/31202/1240146/intellij-plugin-0.5.1.zip?updateId=1240146&pluginId=31202&family=INTELLIJ",
+      "sha256": "0+YRDLp8/XgOPJ9rzekhsO68EiCCDrX0uhetiN3P+UM=",
+      "channel": "stable",
+      "dependencies": [
+        "org.jetbrains.plugins.textmate",
+        "intellij.testRunner.plugin",
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.editorconfig.editorconfigjetbrains",
+        "com.intellij.problemsView",
+        "com.intellij.gradle"
+      ],
+      "file_name": "intellij-plugin-0.5.1.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -2346,10 +2406,13 @@
       "0.5.1-SNAPSHOT.20261217182804": 1238741,
       "0.5.1-SNAPSHOT.20261217191124": 1238751,
       "0.5.1-SNAPSHOT.20261218091558": 1239047,
-      "0.5.1-SNAPSHOT.20261218100001": 1239065
+      "0.5.1-SNAPSHOT.20261218100001": 1239065,
+      "0.5.1-SNAPSHOT.20261221074930": 1240003,
+      "0.5.1-SNAPSHOT.20261221133612": 1240106
     },
     "stable": {
-      "0.5.0": 1235402
+      "0.5.0": 1235402,
+      "0.5.1": 1240146
     }
   }
 }

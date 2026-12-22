@@ -19,11 +19,30 @@
       "since": "251.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1240283": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37534/1240283/intellij-sb4-loom-guard-2026.1.2-signed.zip?updateId=1240283&pluginId=37534&family=INTELLIJ",
+      "sha256": "VYn0HPuYud8VdR/pmE8EDsUyd8h87DISwZJorRf89do=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.textmate",
+        "com.intellij.modules.java",
+        "com.jetbrains.sh",
+        "Docker"
+      ],
+      "file_name": "intellij-sb4-loom-guard-2026.1.2-signed.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "2026.1.0": 1239558
+      "2026.1.0": 1239558,
+      "2026.1.2": 1240283
     }
   }
 }
