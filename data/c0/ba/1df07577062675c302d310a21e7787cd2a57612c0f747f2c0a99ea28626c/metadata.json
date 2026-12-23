@@ -230,6 +230,27 @@
       "optional_dependencies": [],
       "file_name": "odata-cli-ui.1.3.0-2026.2.zip",
       "since": "262.0",
+      "until": "262.*",
+      "compatibility_overrides": [
+        {
+          "applies_since": "262.0",
+          "applies_until": "999.99999",
+          "compatible_since": "262.0",
+          "compatible_until": "262.*"
+        }
+      ]
+    },
+    "1240538": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24117/1240538/odata-cli-ui.1.3.0-2026.3.zip?updateId=1240538&pluginId=24117&family=INTELLIJ",
+      "sha256": "0zHuf0s1sx29bxF98gWRJ62bzCZ0jNlM8pByW7HBIjs=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.rider",
+        "org.jetbrains.plugins.terminal"
+      ],
+      "optional_dependencies": [],
+      "file_name": "odata-cli-ui.1.3.0-2026.3.zip",
+      "since": "263.0",
       "until": null,
       "compatibility_overrides": []
     }
@@ -249,7 +270,8 @@
       "1.2.1-2025.2": 837834,
       "1.2.1-2025.3": 893961,
       "1.3.0-2026.1": 1005342,
-      "1.3.0-2026.2": 1114771
+      "1.3.0-2026.2": 1114771,
+      "1.3.0-2026.3": 1240538
     }
   }
 }

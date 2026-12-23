@@ -243,12 +243,36 @@
       "since": "271.5831",
       "until": "271.5831",
       "compatibility_overrides": []
+    },
+    "1240479": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35419/1240479/chromeConnect-271.5947.0.zip?updateId=1240479&pluginId=35419&family=INTELLIJ",
+      "sha256": "aZp66Q6SCcQcKOsZ+U0oQSxweeuTMvcNuBgROLASyO8=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.backend",
+        "intellij.libraries.kotlinx.serialization.core",
+        "com.intellij.mcpServer",
+        "com.intellij.modules.jetbrains",
+        "intellij.libraries.kotlinx.coroutines.core",
+        "intellij.platform.ide.core",
+        "intellij.mcpserver",
+        "intellij.libraries.kotlinx.serialization.json",
+        "intellij.mcpserver.toolsets",
+        "intellij.platform.core",
+        "intellij.platform.projectModel"
+      ],
+      "optional_dependencies": [],
+      "file_name": "chromeConnect-271.5947.0.zip",
+      "since": "271.5947",
+      "until": "271.5947",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "nightly": {
       "271.5809.0": 1239683,
-      "271.5831.0": 1239881
+      "271.5831.0": 1239881,
+      "271.5947.0": 1240479
     },
     "stable": {
       "263.7307.113": 1206958,

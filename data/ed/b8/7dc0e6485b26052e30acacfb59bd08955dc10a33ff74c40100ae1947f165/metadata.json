@@ -316,9 +316,27 @@
       "since": "261.26222",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1240590": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35273/1240590/gmm-haproxy-jetbrains-0.10.8-eap.1-signed.zip?updateId=1240590&pluginId=35273&family=INTELLIJ",
+      "sha256": "AWXIOQxbBBZtG6yzeff5IRE/rOFoDbwRe/2u7l2vsRw=",
+      "channel": "eap",
+      "dependencies": [
+        "org.jetbrains.plugins.textmate",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "gmm-haproxy-jetbrains-0.10.8-eap.1-signed.zip",
+      "since": "261.26222",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
+    "eap": {
+      "0.10.8-eap.1": 1240590
+    },
     "stable": {
       "0.1.0": 1197842,
       "0.1.1": 1203338,

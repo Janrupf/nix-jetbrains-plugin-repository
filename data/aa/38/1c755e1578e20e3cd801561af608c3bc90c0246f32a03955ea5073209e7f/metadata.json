@@ -503,9 +503,29 @@
       "since": "261.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1240594": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30727/1240594/certificate-intellij-1.9.10-eap.1-signed.zip?updateId=1240594&pluginId=30727&family=INTELLIJ",
+      "sha256": "2fXKKtmcW6xx8g6TaR75CM2w5ynTxonPR+KvsaAB8wg=",
+      "channel": "eap",
+      "dependencies": [
+        "com.intellij.modules.json",
+        "org.jetbrains.plugins.yaml",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.terminal"
+      ],
+      "file_name": "certificate-intellij-1.9.10-eap.1-signed.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
+    "eap": {
+      "1.9.10-eap.1": 1240594
+    },
     "stable": {
       "1.0-SNAPSHOT": 987850,
       "1.0.12": 1096097,

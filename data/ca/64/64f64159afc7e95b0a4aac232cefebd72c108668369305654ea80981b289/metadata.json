@@ -107,12 +107,66 @@
       "since": "271.5831",
       "until": "271.5831",
       "compatibility_overrides": []
+    },
+    "1240457": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37540/1240457/platform-bookmarks-271.5947.0.zip?updateId=1240457&pluginId=37540&family=INTELLIJ",
+      "sha256": "Y5Eqtd8hvAbHXMwdRryWzlHemLW0HIQogZRZ6P4udfU=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.projectModel",
+        "intellij.platform.ide.concurrency",
+        "intellij.platform.util.ui",
+        "intellij.platform.core.impl",
+        "intellij.platform.execution",
+        "intellij.platform.util.coroutines",
+        "intellij.platform.lang",
+        "intellij.platform.core.ui",
+        "intellij.platform.analysis",
+        "intellij.platform.editor.ui",
+        "intellij.libraries.jetbrains.annotations",
+        "intellij.libraries.kotlinx.serialization.core",
+        "intellij.platform.rpc",
+        "intellij.platform.concurrency",
+        "intellij.libraries.kotlinx.serialization.json",
+        "intellij.platform.ide.impl",
+        "intellij.platform.project",
+        "intellij.platform.ide.core",
+        "intellij.platform.core",
+        "intellij.platform.util.diff",
+        "intellij.platform.editor.ex",
+        "intellij.platform.lang.impl",
+        "intellij.platform.ide.favoritesTreeView",
+        "intellij.platform.lang.core"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.bookmarks",
+        "intellij.platform.debugger.impl.ui",
+        "intellij.platform.debugger.impl.shared",
+        "intellij.platform.backend",
+        "intellij.platform.frontend",
+        "intellij.platform.debugger",
+        "intellij.platform.ide.core.impl",
+        "intellij.platform.vcs.impl.shared",
+        "intellij.platform.rpc.backend",
+        "intellij.platform.vcs.log.impl",
+        "intellij.libraries.kotlinx.coroutines.core",
+        "intellij.platform.vcs.impl",
+        "intellij.platform.vcs.shared",
+        "intellij.platform.vcs.log.impl.shared",
+        "fleet.rpc",
+        "intellij.platform.vcs.log"
+      ],
+      "file_name": "platform-bookmarks-271.5947.0.zip",
+      "since": "271.5947",
+      "until": "271.5947",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "nightly": {
       "271.5809.0": 1239652,
-      "271.5831.0": 1239921
+      "271.5831.0": 1239921,
+      "271.5947.0": 1240457
     }
   }
 }

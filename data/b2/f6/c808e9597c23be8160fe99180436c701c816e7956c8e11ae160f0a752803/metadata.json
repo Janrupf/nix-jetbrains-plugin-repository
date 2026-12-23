@@ -1,0 +1,48 @@
+{
+  "xml_id": "dev.daholli.nixenv",
+  "numeric_id": 37610,
+  "updates": {
+    "1240523": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37610/1240523/jetbrains-nix-env.jar?updateId=1240523&pluginId=37610&family=INTELLIJ",
+      "sha256": "Zb/96LTPY2GvOGymxQgj5R/VApn1W5s1pUDdr8kcMt0=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.rustrover"
+      ],
+      "optional_dependencies": [
+        "com.jetbrains.rust",
+        "com.intellij.java",
+        "com.intellij.modules.rider",
+        "org.jetbrains.plugins.terminal"
+      ],
+      "file_name": "jetbrains-nix-env.jar",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1240533": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37610/1240533/jetbrains-nix-env.jar?updateId=1240533&pluginId=37610&family=INTELLIJ",
+      "sha256": "vGOBmhfU+SUIzHIr/VyiMgfZmtwRTApSQ1Id6AeyEmg=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.rustrover",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.terminal",
+        "com.jetbrains.rust"
+      ],
+      "file_name": "jetbrains-nix-env.jar",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    }
+  },
+  "channels": {
+    "stable": {
+      "0.1.0": 1240523,
+      "0.1.1": 1240533
+    }
+  }
+}

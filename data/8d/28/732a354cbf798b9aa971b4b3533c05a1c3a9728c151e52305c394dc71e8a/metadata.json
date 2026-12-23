@@ -77,12 +77,51 @@
       "since": "271.5831",
       "until": "271.5831",
       "compatibility_overrides": []
+    },
+    "1240438": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37542/1240438/debuggerMcp-271.5947.0.zip?updateId=1240438&pluginId=37542&family=INTELLIJ",
+      "sha256": "+hq6mPq2IJ4NNspfCRxYEFBBxCfo+x2Phr68q9jKOtI=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.platform.debugger.impl.rpc",
+        "intellij.libraries.kotlinx.serialization.core",
+        "intellij.platform.debugger.impl",
+        "intellij.platform.analysis",
+        "intellij.mcpserver",
+        "intellij.libraries.kotlinx.coroutines.core",
+        "intellij.platform.util.ui",
+        "intellij.platform.core.ui",
+        "intellij.platform.ide",
+        "intellij.libraries.kotlinx.serialization.json",
+        "intellij.platform.execution.impl",
+        "intellij.platform.consoleView",
+        "intellij.platform.concurrency",
+        "intellij.platform.debugger.impl.ui",
+        "intellij.platform.editor.ui",
+        "intellij.platform.ide.core",
+        "intellij.mcpserver.toolsets",
+        "intellij.platform.core",
+        "intellij.platform.debugger",
+        "intellij.platform.execution",
+        "intellij.platform.projectModel",
+        "intellij.platform.debugger.impl.shared"
+      ],
+      "optional_dependencies": [
+        "intellij.mcpserver.skills",
+        "intellij.debuggerMcp",
+        "intellij.rustrover.core"
+      ],
+      "file_name": "debuggerMcp-271.5947.0.zip",
+      "since": "271.5947",
+      "until": "271.5947",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "nightly": {
       "271.5809.0": 1239698,
-      "271.5831.0": 1239877
+      "271.5831.0": 1239877,
+      "271.5947.0": 1240438
     }
   }
 }

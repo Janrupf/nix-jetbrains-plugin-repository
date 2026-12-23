@@ -55,13 +55,32 @@
       "since": "233.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1240598": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37571/1240598/opencode-tab-jetbrains-2.3.0.zip?updateId=1240598&pluginId=37571&family=INTELLIJ",
+      "sha256": "NOw8b+mPx3GimdH1evjHG/NJjh/FCnWro8ZlXLybqG4=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.terminal",
+        "com.intellij.java",
+        "com.intellij.modules.python",
+        "com.intellij.modules.jcef"
+      ],
+      "file_name": "opencode-tab-jetbrains-2.3.0.zip",
+      "since": "233.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "2.2.7": 1240012,
       "2.2.7.1": 1240060,
-      "2.2.7.2": 1240063
+      "2.2.7.2": 1240063,
+      "2.3.0": 1240598
     }
   }
 }
