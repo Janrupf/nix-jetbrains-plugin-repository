@@ -2,9 +2,69 @@
   "xml_id": "com.doguyilmaz.gitective",
   "numeric_id": 37501,
   "updates": {
-    "1239228": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/37501/1239228/gitective-jetbrains-1.1.0-darwin-arm64.zip?updateId=1239228&pluginId=37501&family=INTELLIJ",
-      "sha256": "vuIrVRDxN/FbHxCx4cH8vkSrNcxOE0uufgeTLyIKel8=",
+    "1241254": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37501/1241254/1-gitective-1.1.1-mac-x86_64.zip?updateId=1241254&pluginId=37501&family=INTELLIJ",
+      "sha256": "pwvjCh7Jarid0GUPM3Cd+D/STzJcjshZUAVIYcuBX3s=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.os.mac",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "1-gitective-1.1.1-mac-x86_64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241255": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37501/1241255/2-gitective-1.1.1-windows-x86_64.zip?updateId=1241255&pluginId=37501&family=INTELLIJ",
+      "sha256": "gwvhg+QAD5LHiaRvOAXvZWbYYuAveDusnBSc+5HXfPA=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.os.windows"
+      ],
+      "optional_dependencies": [],
+      "file_name": "2-gitective-1.1.1-windows-x86_64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241256": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37501/1241256/3-gitective-1.1.1-linux-x86_64.zip?updateId=1241256&pluginId=37501&family=INTELLIJ",
+      "sha256": "K+bUo0DHoZzUHRTNHKMd24NjvzSzlxQwaFr22WcKexs=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.os.linux"
+      ],
+      "optional_dependencies": [],
+      "file_name": "3-gitective-1.1.1-linux-x86_64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241257": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37501/1241257/4-gitective-1.1.1-linux-arm64.zip?updateId=1241257&pluginId=37501&family=INTELLIJ",
+      "sha256": "ysiYRHZQxc2qbEby5LqHwzgeag0ooqZAle7K31vM4C0=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.os.linux"
+      ],
+      "optional_dependencies": [],
+      "file_name": "4-gitective-1.1.1-linux-arm64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241258": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37501/1241258/0-gitective-1.1.1-mac-arm64.zip?updateId=1241258&pluginId=37501&family=INTELLIJ",
+      "sha256": "n9HBAX8Dz3tSNNjIYCQ8q00nhWxFEMEjEwuhjW0bLs0=",
       "channel": "stable",
       "dependencies": [
         "com.intellij.modules.platform",
@@ -12,7 +72,22 @@
         "com.intellij.modules.os.mac"
       ],
       "optional_dependencies": [],
-      "file_name": "gitective-jetbrains-1.1.0-darwin-arm64.zip",
+      "file_name": "0-gitective-1.1.1-mac-arm64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241316": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37501/1241316/gitective-jetbrains-1.1.2-darwin-arm64.zip?updateId=1241316&pluginId=37501&family=INTELLIJ",
+      "sha256": "l3A39ujIQKoGKXV65UR/lSPJATTZ016opNcLTSkYm8E=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.os.mac",
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "gitective-jetbrains-1.1.2-darwin-arm64.zip",
       "since": "261.0",
       "until": null,
       "compatibility_overrides": []
@@ -20,7 +95,12 @@
   },
   "channels": {
     "stable": {
-      "1.1.0": 1239228
+      "1.1.1-linux-arm64": 1241257,
+      "1.1.1-linux-x86_64": 1241256,
+      "1.1.1-mac-arm64": 1241258,
+      "1.1.1-mac-x86_64": 1241254,
+      "1.1.1-windows-x86_64": 1241255,
+      "1.1.2-mac-arm64": 1241316
     }
   }
 }

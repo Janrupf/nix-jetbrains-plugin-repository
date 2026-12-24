@@ -27,12 +27,29 @@
       "since": "242.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1240410": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36651/1240410/gitlab-mr-counter-intellij-2.0.0.zip?updateId=1240410&pluginId=36651&family=INTELLIJ",
+      "sha256": "xa5Zi5rzFaNBr3LCYs8hwqiTFjgVBPqIR/2T2SV512U=",
+      "channel": "stable",
+      "dependencies": [],
+      "optional_dependencies": [
+        "intellij.platform.backend",
+        "intellij.platform.frontend",
+        "gitlab-mr-counter-intellij.shared",
+        "intellij.platform.kernel.backend"
+      ],
+      "file_name": "gitlab-mr-counter-intellij-2.0.0.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.3.0": 1231192,
-      "1.4.0": 1234771
+      "1.4.0": 1234771,
+      "2.0.0": 1240410
     }
   }
 }

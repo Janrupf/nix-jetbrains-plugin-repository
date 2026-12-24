@@ -186,6 +186,39 @@
       "since": "233.0",
       "until": "243.*",
       "compatibility_overrides": []
+    },
+    "1241235": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34429/1241235/flexible-sim-2026.1.8.zip?updateId=1241235&pluginId=34429&family=INTELLIJ",
+      "sha256": "xXrONH6X14s4rGlgMa9/aYP6MYxtZE6W/1IK7Um85/M=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.marketplace"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef",
+        "com.flexible.julia"
+      ],
+      "file_name": "flexible-sim-2026.1.8.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241236": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34429/1241236/flexible-sim-2026.1.8-243.zip?updateId=1241236&pluginId=34429&family=INTELLIJ",
+      "sha256": "Twp7HyliBfXezYcMXQHhFifAinMwbMcRYH0/eyoew1Y=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef",
+        "com.flexible.julia"
+      ],
+      "file_name": "flexible-sim-2026.1.8-243.zip",
+      "since": "233.0",
+      "until": "243.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -201,7 +234,9 @@
       "2026.1.6": 1215173,
       "2026.1.6-243": 1215174,
       "2026.1.7": 1219074,
-      "2026.1.7-243": 1219075
+      "2026.1.7-243": 1219075,
+      "2026.1.8": 1241235,
+      "2026.1.8-243": 1241236
     }
   }
 }

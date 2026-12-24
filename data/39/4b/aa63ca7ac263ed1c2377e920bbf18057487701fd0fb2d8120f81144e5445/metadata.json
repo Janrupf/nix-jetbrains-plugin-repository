@@ -41,12 +41,32 @@
       "since": "253.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1240938": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37586/1240938/Acadus-3.2.0.zip?updateId=1240938&pluginId=37586&family=INTELLIJ",
+      "sha256": "DBQQ0BPfiSSDf3yg4Ew+L/rlvSdxCUaXQpt+rXkFCEM=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "Git4Idea",
+        "com.intellij.modules.json"
+      ],
+      "optional_dependencies": [
+        "com.intellij.mcpServer",
+        "com.intellij.modules.python",
+        "nl.rubensten.texifyidea"
+      ],
+      "file_name": "Acadus-3.2.0.zip",
+      "since": "253.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "3.0.0": 1240169,
-      "3.1.0": 1240628
+      "3.1.0": 1240628,
+      "3.2.0": 1240938
     }
   }
 }

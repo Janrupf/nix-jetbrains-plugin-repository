@@ -199,12 +199,47 @@
       "since": "233.0",
       "until": "243.*",
       "compatibility_overrides": []
+    },
+    "1241247": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34182/1241247/flexible-schematics-2026.1.10.zip?updateId=1241247&pluginId=34182&family=INTELLIJ",
+      "sha256": "7tJ4Xm30TtbZ5a++tnTclnJAO/wXwE6xdhMN9ENNSRE=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.marketplace",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.xml",
+        "com.intellij.modules.vcs"
+      ],
+      "file_name": "flexible-schematics-2026.1.10.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241248": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34182/1241248/flexible-schematics-2026.1.10-243.zip?updateId=1241248&pluginId=34182&family=INTELLIJ",
+      "sha256": "Cj1K5ctkBLXdQ1osPbgi1ba2yqbd5GBU5Ya8/NtQB20=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.vcs",
+        "com.intellij.modules.xml"
+      ],
+      "file_name": "flexible-schematics-2026.1.10-243.zip",
+      "since": "233.0",
+      "until": "243.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "2026.1.0": 1165651,
       "2026.1.1": 1165654,
+      "2026.1.10": 1241247,
+      "2026.1.10-243": 1241248,
       "2026.1.2": 1165655,
       "2026.1.3": 1168302,
       "2026.1.4": 1171453,

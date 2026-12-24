@@ -1601,6 +1601,38 @@
       "since": "271.5947",
       "until": "271.5947",
       "compatibility_overrides": []
+    },
+    "1240982": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/22044/1240982/jsonpath-271.6047.0.zip?updateId=1240982&pluginId=22044&family=INTELLIJ",
+      "sha256": "cbZgNbSV17Vgo6uzWoXbCg8ohvCSgv+7YoaMf99lU1E=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.libraries.kotlinx.collections.immutable",
+        "intellij.platform.editor.ui",
+        "intellij.platform.ide.core",
+        "intellij.libraries.jsonpath",
+        "intellij.platform.ide.impl",
+        "intellij.platform.core",
+        "intellij.libraries.fastutil",
+        "intellij.spellchecker",
+        "intellij.platform.analysis",
+        "intellij.json.backend",
+        "intellij.platform.util.ui",
+        "intellij.platform.lang",
+        "intellij.platform.core.ui",
+        "intellij.platform.ide",
+        "intellij.platform.lang.impl",
+        "intellij.libraries.guava",
+        "intellij.platform.core.impl"
+      ],
+      "optional_dependencies": [
+        "intellij.platform.scratch",
+        "com.intellij.jsonpath"
+      ],
+      "file_name": "jsonpath-271.6047.0.zip",
+      "since": "271.6047",
+      "until": "271.6047",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -1612,7 +1644,8 @@
       "243.16718.22": 608090,
       "271.5809.0": 1239693,
       "271.5831.0": 1239938,
-      "271.5947.0": 1240505
+      "271.5947.0": 1240505,
+      "271.6047.0": 1240982
     },
     "stable": {
       "232.7754": 346915,
