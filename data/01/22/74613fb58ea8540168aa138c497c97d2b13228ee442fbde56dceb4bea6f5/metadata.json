@@ -415,9 +415,32 @@
       "since": "261.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1241399": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/34587/1241399/streamlord-intellij-0.20.0-signed.zip?updateId=1241399&pluginId=34587&family=INTELLIJ",
+      "sha256": "QYEsCHB43P8KR1SwbE+ZspLxXgNz+lAy6cGOh4ZJZJ4=",
+      "channel": "eap",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.java",
+        "com.intellij.modules.lang",
+        "com.intellij.modules.xml",
+        "org.jetbrains.kotlin"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json",
+        "com.intellij.modules.spellchecker"
+      ],
+      "file_name": "streamlord-intellij-0.20.0-signed.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
+    "eap": {
+      "0.20.0": 1241399
+    },
     "stable": {
       "0.1.0": 1181349,
       "0.1.1": 1182280,

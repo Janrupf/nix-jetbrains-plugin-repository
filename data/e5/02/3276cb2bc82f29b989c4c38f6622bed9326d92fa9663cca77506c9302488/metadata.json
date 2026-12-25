@@ -17,11 +17,30 @@
       "since": "243.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1241886": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37661/1241886/cordonkey-ide-1.0.1.zip?updateId=1241886&pluginId=37661&family=INTELLIJ",
+      "sha256": "LGfAuXuVxA9//oz7ws+VGxB1Xr6u2eTAnc68u8gCO/0=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.textmate",
+        "com.intellij.properties",
+        "ru.adelf.idea.dotenv",
+        "com.jetbrains.sh"
+      ],
+      "file_name": "cordonkey-ide-1.0.1.zip",
+      "since": "243.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.0": 1240941
+      "1.0.0": 1240941,
+      "1.0.1": 1241886
     }
   }
 }

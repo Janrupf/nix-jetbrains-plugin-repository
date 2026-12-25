@@ -18,11 +18,49 @@
       "since": "233.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1241376": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30471/1241376/flexible-gutenberg-2026.1.2.zip?updateId=1241376&pluginId=30471&family=INTELLIJ",
+      "sha256": "MVplqNfafzMGY40KhD2tf9ONtz6xtknFQc75Z9gXBCs=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json",
+        "com.jetbrains.php",
+        "com.intellij.css",
+        "JavaScript"
+      ],
+      "file_name": "flexible-gutenberg-2026.1.2.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241377": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30471/1241377/flexible-gutenberg-2026.1.2-243.zip?updateId=1241377&pluginId=30471&family=INTELLIJ",
+      "sha256": "ft4I8AF8zcPxq1XLkQatNISg/1NHwReL6Gg6q4ya5DU=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json",
+        "com.jetbrains.php",
+        "com.intellij.css",
+        "JavaScript"
+      ],
+      "file_name": "flexible-gutenberg-2026.1.2-243.zip",
+      "since": "233.0",
+      "until": "243.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "2026.1.1": 974513
+      "2026.1.1": 974513,
+      "2026.1.2": 1241376,
+      "2026.1.2-243": 1241377
     }
   }
 }

@@ -76,6 +76,34 @@
       "since": "252.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1241422": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37201/1241422/bb-review-2026.1.5.zip?updateId=1241422&pluginId=37201&family=INTELLIJ",
+      "sha256": "Lfy1IiLnZo7rV1vLiXzV1LW/aRy3PzqI0iP5Z5IecjM=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "bb-review-2026.1.5.zip",
+      "since": "241.0",
+      "until": "251.*",
+      "compatibility_overrides": []
+    },
+    "1241423": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37201/1241423/bb-review-2026.1.6.zip?updateId=1241423&pluginId=37201&family=INTELLIJ",
+      "sha256": "KnpFZxiGV8ETpPVbnVpcUNXjcKFwNxbCZ6Uy361oVIs=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.mcpServer"
+      ],
+      "file_name": "bb-review-2026.1.6.zip",
+      "since": "252.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -84,7 +112,9 @@
       "2026.1.1": 1234996,
       "2026.1.2": 1235792,
       "2026.1.3": 1235824,
-      "2026.1.4": 1237396
+      "2026.1.4": 1237396,
+      "2026.1.5": 1241422,
+      "2026.1.6": 1241423
     }
   }
 }

@@ -153,6 +153,82 @@
       "since": "271.6047",
       "until": "271.6047",
       "compatibility_overrides": []
+    },
+    "1241478": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37542/1241478/debuggerMcp-271.6124.0.zip?updateId=1241478&pluginId=37542&family=INTELLIJ",
+      "sha256": "7lT/FvqKstmEsm3A5C8HUkc+Y1Atr2kBCi9HjhFgUuk=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.libraries.kotlinx.coroutines.core",
+        "intellij.platform.debugger",
+        "intellij.libraries.kotlinx.serialization.json",
+        "intellij.platform.ide",
+        "intellij.platform.concurrency",
+        "intellij.platform.core",
+        "intellij.platform.debugger.impl",
+        "intellij.mcpserver",
+        "intellij.platform.execution",
+        "intellij.platform.util.ui",
+        "intellij.platform.core.ui",
+        "intellij.platform.projectModel",
+        "intellij.platform.execution.impl",
+        "intellij.platform.consoleView",
+        "intellij.platform.debugger.impl.ui",
+        "intellij.platform.debugger.impl.shared",
+        "intellij.platform.editor.ui",
+        "intellij.platform.debugger.impl.rpc",
+        "intellij.platform.ide.core",
+        "intellij.mcpserver.toolsets",
+        "intellij.libraries.kotlinx.serialization.core",
+        "intellij.platform.analysis"
+      ],
+      "optional_dependencies": [
+        "intellij.mcpserver.skills",
+        "intellij.rustrover.core",
+        "intellij.debuggerMcp"
+      ],
+      "file_name": "debuggerMcp-271.6124.0.zip",
+      "since": "271.6124",
+      "until": "271.6124",
+      "compatibility_overrides": []
+    },
+    "1241651": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37542/1241651/debuggerMcp-271.6142.0.zip?updateId=1241651&pluginId=37542&family=INTELLIJ",
+      "sha256": "OYo4O9zXvjC335CPStnyb2Ez70mWBrZxIhg8RahxKTw=",
+      "channel": "nightly",
+      "dependencies": [
+        "intellij.mcpserver.toolsets",
+        "intellij.platform.editor.ui",
+        "intellij.platform.ide.core",
+        "intellij.platform.debugger",
+        "intellij.platform.core",
+        "intellij.platform.debugger.impl.shared",
+        "intellij.platform.debugger.impl.rpc",
+        "intellij.platform.analysis",
+        "intellij.platform.projectModel",
+        "intellij.platform.debugger.impl",
+        "intellij.mcpserver",
+        "intellij.libraries.kotlinx.serialization.core",
+        "intellij.platform.execution",
+        "intellij.libraries.kotlinx.serialization.json",
+        "intellij.libraries.kotlinx.coroutines.core",
+        "intellij.platform.execution.impl",
+        "intellij.platform.ide",
+        "intellij.platform.core.ui",
+        "intellij.platform.debugger.impl.ui",
+        "intellij.platform.concurrency",
+        "intellij.platform.consoleView",
+        "intellij.platform.util.ui"
+      ],
+      "optional_dependencies": [
+        "intellij.debuggerMcp",
+        "intellij.rustrover.core",
+        "intellij.mcpserver.skills"
+      ],
+      "file_name": "debuggerMcp-271.6142.0.zip",
+      "since": "271.6142",
+      "until": "271.6142",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -160,7 +236,9 @@
       "271.5809.0": 1239698,
       "271.5831.0": 1239877,
       "271.5947.0": 1240438,
-      "271.6047.0": 1241045
+      "271.6047.0": 1241045,
+      "271.6124.0": 1241478,
+      "271.6142.0": 1241651
     }
   }
 }
