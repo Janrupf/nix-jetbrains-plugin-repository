@@ -20,11 +20,31 @@
       "since": "262.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1242094": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36670/1242094/git-master-1.1.0-signed.zip?updateId=1242094&pluginId=36670&family=INTELLIJ",
+      "sha256": "3ZWRKei7zQbaI5wrwvA8BuuA2gsIO3pDdVmF8CKyLdA=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.vcs",
+        "Git4Idea",
+        "intellij.platform.vcs.dvcs.impl",
+        "intellij.platform.compose",
+        "intellij.platform.frontend",
+        "com.intellij.modules.platform",
+        "intellij.platform.vcs.dvcs"
+      ],
+      "optional_dependencies": [],
+      "file_name": "git-master-1.1.0-signed.zip",
+      "since": "262.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.0": 1231153
+      "1.0.0": 1231153,
+      "1.1.0": 1242094
     }
   }
 }

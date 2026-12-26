@@ -37,12 +37,50 @@
       "since": "233.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1242007": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37571/1242007/opencode-tab-jetbrains-2.5.0.zip?updateId=1242007&pluginId=37571&family=INTELLIJ",
+      "sha256": "yKj1HGasyGywtMAOzz6vQwa/P8kSM92jWDm+qe0mDNs=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef",
+        "com.intellij.java",
+        "com.intellij.modules.python",
+        "org.jetbrains.plugins.terminal"
+      ],
+      "file_name": "opencode-tab-jetbrains-2.5.0.zip",
+      "since": "233.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1242185": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37571/1242185/opencode-tab-jetbrains-2.5.1.zip?updateId=1242185&pluginId=37571&family=INTELLIJ",
+      "sha256": "X9pf6PL7p/9e/4LvuDKHfVjPO6oy0MVS4wU5QnQ9jDA=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.python",
+        "org.jetbrains.plugins.terminal",
+        "com.intellij.modules.jcef",
+        "com.intellij.java"
+      ],
+      "file_name": "opencode-tab-jetbrains-2.5.1.zip",
+      "since": "233.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "2.3.2": 1241079,
-      "2.4.0": 1241608
+      "2.4.0": 1241608,
+      "2.5.0": 1242007,
+      "2.5.1": 1242185
     }
   }
 }

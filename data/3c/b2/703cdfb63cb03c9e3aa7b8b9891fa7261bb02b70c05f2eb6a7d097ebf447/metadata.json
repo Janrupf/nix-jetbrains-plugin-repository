@@ -14,10 +14,78 @@
       "since": "261.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1241984": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36297/1241984/wingtrill-intellij-0.1.13-linux-x86_64.zip?updateId=1241984&pluginId=36297&family=INTELLIJ",
+      "sha256": "W5YHhEr/TiTOVd/0PEgbbeuJyeFdyAobk/7RLyj/i7U=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.os.linux",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "wingtrill-intellij-0.1.13-linux-x86_64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241985": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36297/1241985/wingtrill-intellij-0.1.13-linux-arm64.zip?updateId=1241985&pluginId=36297&family=INTELLIJ",
+      "sha256": "aUnzLUeAMuMw/lKXcAqDLaquPOVUwOQAX2v7z15OSew=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.os.linux",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef"
+      ],
+      "optional_dependencies": [],
+      "file_name": "wingtrill-intellij-0.1.13-linux-arm64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241986": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36297/1241986/wingtrill-intellij-0.1.13-mac-x86_64.zip?updateId=1241986&pluginId=36297&family=INTELLIJ",
+      "sha256": "/uOU+XRYZjKPEcKE120J584sFp3Ze6umC+3uuU8fGC0=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.os.mac",
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "wingtrill-intellij-0.1.13-mac-x86_64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1241987": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36297/1241987/wingtrill-intellij-0.1.13-mac-arm64.zip?updateId=1241987&pluginId=36297&family=INTELLIJ",
+      "sha256": "pGe4nusjnSZHMfdUhvossuFeE5o50iDa8v8O3sJWsLo=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.os.mac",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef"
+      ],
+      "optional_dependencies": [],
+      "file_name": "wingtrill-intellij-0.1.13-mac-arm64.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
+      "0.1.13-linux-arm64": 1241985,
+      "0.1.13-linux-x86_64": 1241984,
+      "0.1.13-mac-arm64": 1241987,
+      "0.1.13-mac-x86_64": 1241986,
       "0.1.6": 1224277
     }
   }

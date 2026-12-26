@@ -145,6 +145,38 @@
       "since": "263.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1242025": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35345/1242025/local-s3-jb-plugin-0.1.5-263.zip?updateId=1242025&pluginId=35345&family=INTELLIJ",
+      "sha256": "xfCIiMzdi5qdOComY7u24HxwR6vZOFGdJ34AwaMfzDA=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.json",
+        "com.intellij.bigdatatools.rfs"
+      ],
+      "file_name": "local-s3-jb-plugin-0.1.5-263.zip",
+      "since": "263.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1242027": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35345/1242027/local-s3-jb-plugin-0.1.5.zip?updateId=1242027&pluginId=35345&family=INTELLIJ",
+      "sha256": "pL6QhGw/ZfmpBlHzN10ro50LtALIC+l5+zq8UX+qNyU=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "com.intellij.bigdatatools.rfs",
+        "com.intellij.modules.json"
+      ],
+      "file_name": "local-s3-jb-plugin-0.1.5.zip",
+      "since": "261.0",
+      "until": "262.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -157,7 +189,9 @@
       "0.1.3": 1234770,
       "0.1.3-263": 1234768,
       "0.1.4": 1239042,
-      "0.1.4-263": 1239044
+      "0.1.4-263": 1239044,
+      "0.1.5": 1242027,
+      "0.1.5-263": 1242025
     }
   }
 }
