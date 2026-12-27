@@ -100,13 +100,47 @@
       "since": "262.10968",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1242404": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/35639/1242404/revue-2.0.0.zip?updateId=1242404&pluginId=35639&family=INTELLIJ",
+      "sha256": "wmNETIqRBx94WpjDqiw1IqepZbGzPPkPOFHOth1YRVo=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.libraries.skiko",
+        "intellij.platform.jewel.ui",
+        "intellij.libraries.coil",
+        "intellij.platform.jewel.foundation",
+        "intellij.libraries.ktor.client.cio",
+        "intellij.platform.vcs.dvcs",
+        "intellij.platform.vcs.log.impl",
+        "intellij.platform.jewel.markdown.extensions.gfmTables",
+        "intellij.platform.jewel.markdown.extensions.images",
+        "intellij.libraries.compose.foundation.desktop",
+        "intellij.platform.jewel.markdown.core",
+        "intellij.platform.jewel.markdown.extensions.autolink",
+        "intellij.platform.vcs.dvcs.impl",
+        "intellij.platform.collaborationTools",
+        "intellij.platform.jewel.markdown.ideLafBridgeStyling",
+        "com.intellij.modules.platform",
+        "intellij.platform.jewel.ideLafBridge",
+        "intellij.platform.vcs.log",
+        "intellij.libraries.ktor.client",
+        "Git4Idea",
+        "intellij.platform.vcs.log.graph"
+      ],
+      "optional_dependencies": [],
+      "file_name": "revue-2.0.0.zip",
+      "since": "262.10968",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.0": 1206265,
       "1.1": 1214180,
-      "1.2.0": 1221501
+      "1.2.0": 1221501,
+      "2.0.0": 1242404
     }
   }
 }
