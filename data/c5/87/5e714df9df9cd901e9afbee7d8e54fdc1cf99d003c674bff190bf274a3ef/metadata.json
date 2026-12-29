@@ -33,12 +33,31 @@
       "since": "261.23567",
       "until": "262.*",
       "compatibility_overrides": []
+    },
+    "1243059": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37705/1243059/changelist-behavior-0.1.1.zip?updateId=1243059&pluginId=37705&family=INTELLIJ",
+      "sha256": "EQow3wD5IT+nH36CFcXarjtn8pBRWv7q7ls0SQXc8xU=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.vcs",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lang"
+      ],
+      "optional_dependencies": [
+        "Git4Idea",
+        "com.intellij.platform.vcs"
+      ],
+      "file_name": "changelist-behavior-0.1.1.zip",
+      "since": "261.22158",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "0.0.1": 1241559,
-      "0.1.0": 1241570
+      "0.1.0": 1241570,
+      "0.1.1": 1243059
     }
   }
 }

@@ -55,13 +55,32 @@
       "since": "261.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1243458": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36103/1243458/comment-checker-jetbrains-1.0.3.zip?updateId=1243458&pluginId=36103&family=INTELLIJ",
+      "sha256": "NJvzCc7im/Kpv6tYJ8Ocq6nzMljSEWOevabIcOpo3W8=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.vcs",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "PythonCore",
+        "org.jetbrains.kotlin",
+        "com.intellij.java"
+      ],
+      "file_name": "comment-checker-jetbrains-1.0.3.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.0.0": 1219592,
       "1.0.1": 1222687,
-      "1.0.2": 1224818
+      "1.0.2": 1224818,
+      "1.0.3": 1243458
     }
   }
 }

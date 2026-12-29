@@ -17,11 +17,47 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1243081": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36014/1243081/gdtoolkit-1.1.0.zip?updateId=1243081&pluginId=36014&family=INTELLIJ",
+      "sha256": "w6T7pkwU7G51ZemTflyxz4aMmvbGQR0xgIDR6f1aBzg=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lang",
+        "intellij.platform.compose"
+      ],
+      "optional_dependencies": [
+        "com.intellij.rider.godot.gdscript"
+      ],
+      "file_name": "gdtoolkit-1.1.0.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1243095": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36014/1243095/gdtoolkit-1.1.1.zip?updateId=1243095&pluginId=36014&family=INTELLIJ",
+      "sha256": "+7igKGHENeC+3LxieWVFVdpP5EqF984YCkJgvhRGlUw=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lang",
+        "intellij.platform.compose"
+      ],
+      "optional_dependencies": [
+        "com.intellij.rider.godot.gdscript"
+      ],
+      "file_name": "gdtoolkit-1.1.1.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.0": 1218121
+      "1.0.0": 1218121,
+      "1.1.0": 1243081,
+      "1.1.1": 1243095
     }
   }
 }

@@ -17,11 +17,27 @@
       "since": "242.0",
       "until": "242.*",
       "compatibility_overrides": []
+    },
+    "1243459": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37841/1243459/SequenceDiagram-Legacy-1.5.6.4-Java.zip?updateId=1243459&pluginId=37841&family=INTELLIJ",
+      "sha256": "7XbuCmaNztlcfM8ff0DvWMC7VetgFyZRHuCh6Repk8w=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.java",
+        "com.intellij.java",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "SequenceDiagram-Legacy-1.5.6.4-Java.zip",
+      "since": "243.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.5.6.3": 1242544
+      "1.5.6.3": 1242544,
+      "1.5.6.4": 1243459
     }
   }
 }

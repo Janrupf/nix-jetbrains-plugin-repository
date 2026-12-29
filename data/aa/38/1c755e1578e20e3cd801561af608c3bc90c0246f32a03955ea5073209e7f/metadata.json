@@ -537,12 +537,48 @@
       "since": "261.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1243134": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30727/1243134/certificate-intellij-1.9.10-eap.3-signed.zip?updateId=1243134&pluginId=30727&family=INTELLIJ",
+      "sha256": "zOzC7B8hfuvR7qrxXNe4UXnlbPFSr/DVjynTzrZZzAA=",
+      "channel": "eap",
+      "dependencies": [
+        "com.intellij.modules.json",
+        "org.jetbrains.plugins.yaml",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.terminal"
+      ],
+      "file_name": "certificate-intellij-1.9.10-eap.3-signed.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1243146": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/30727/1243146/certificate-intellij-1.9.10-eap.4-signed.zip?updateId=1243146&pluginId=30727&family=INTELLIJ",
+      "sha256": "yzZdlQrcWWSGnKmg2n1oz2sNVwpmZ/YQsxm9mLlZvgc=",
+      "channel": "eap",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "org.jetbrains.plugins.yaml",
+        "com.intellij.modules.json"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.plugins.terminal"
+      ],
+      "file_name": "certificate-intellij-1.9.10-eap.4-signed.zip",
+      "since": "261.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "eap": {
       "1.9.10-eap.1": 1240594,
-      "1.9.10-eap.2": 1242351
+      "1.9.10-eap.2": 1242351,
+      "1.9.10-eap.3": 1243134,
+      "1.9.10-eap.4": 1243146
     },
     "stable": {
       "1.0-SNAPSHOT": 987850,

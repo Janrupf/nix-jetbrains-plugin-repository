@@ -1327,6 +1327,111 @@
       "since": "262.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1243060": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/17632/1243060/shopware6-phpstorm-plugin-0.4.1-eap-linux-x86_64-signed.zip?updateId=1243060&pluginId=17632&family=INTELLIJ",
+      "sha256": "KKUNgy+wH4d+nF7s8j2jkGEweNnqV81A27JrsHrZ8dg=",
+      "channel": "eap",
+      "dependencies": [
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.lsp",
+        "com.jetbrains.php",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform",
+        "JavaScript",
+        "com.intellij.modules.os.linux",
+        "com.jetbrains.twig",
+        "com.intellij.modules.ultimate"
+      ],
+      "optional_dependencies": [],
+      "file_name": "shopware6-phpstorm-plugin-0.4.1-eap-linux-x86_64-signed.zip",
+      "since": "262.0",
+      "until": "262.*",
+      "compatibility_overrides": []
+    },
+    "1243061": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/17632/1243061/shopware6-phpstorm-plugin-0.4.1-eap-windows-x86_64-signed.zip?updateId=1243061&pluginId=17632&family=INTELLIJ",
+      "sha256": "Xbj/WVa0w/vfki6F9IAPPMeKsTkLOg/p4Y9lbbbrpxo=",
+      "channel": "eap",
+      "dependencies": [
+        "com.intellij.modules.arch.x86_64",
+        "com.jetbrains.php",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef",
+        "com.jetbrains.twig",
+        "JavaScript",
+        "com.intellij.modules.os.windows",
+        "com.intellij.modules.ultimate"
+      ],
+      "optional_dependencies": [],
+      "file_name": "shopware6-phpstorm-plugin-0.4.1-eap-windows-x86_64-signed.zip",
+      "since": "262.0",
+      "until": "262.*",
+      "compatibility_overrides": []
+    },
+    "1243062": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/17632/1243062/shopware6-phpstorm-plugin-0.4.1-eap-mac-x86_64-signed.zip?updateId=1243062&pluginId=17632&family=INTELLIJ",
+      "sha256": "IYK143mXCEzgbQxzS9ZtYsvrvZYAcQm1OHnvR9xjGWA=",
+      "channel": "eap",
+      "dependencies": [
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.os.mac",
+        "com.jetbrains.php",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.platform",
+        "JavaScript",
+        "com.jetbrains.twig",
+        "com.intellij.modules.ultimate"
+      ],
+      "optional_dependencies": [],
+      "file_name": "shopware6-phpstorm-plugin-0.4.1-eap-mac-x86_64-signed.zip",
+      "since": "262.0",
+      "until": "262.*",
+      "compatibility_overrides": []
+    },
+    "1243063": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/17632/1243063/shopware6-phpstorm-plugin-0.4.1-eap-mac-arm64-signed.zip?updateId=1243063&pluginId=17632&family=INTELLIJ",
+      "sha256": "58XfNsCVdk7NaUMES56kqyVdYnmGrn+PvlkO+Mpn1Zk=",
+      "channel": "eap",
+      "dependencies": [
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef",
+        "com.jetbrains.twig",
+        "JavaScript",
+        "com.jetbrains.php",
+        "com.intellij.modules.ultimate",
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.os.mac"
+      ],
+      "optional_dependencies": [],
+      "file_name": "shopware6-phpstorm-plugin-0.4.1-eap-mac-arm64-signed.zip",
+      "since": "262.0",
+      "until": "262.*",
+      "compatibility_overrides": []
+    },
+    "1243064": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/17632/1243064/shopware6-phpstorm-plugin-0.4.1-eap-linux-arm64-signed.zip?updateId=1243064&pluginId=17632&family=INTELLIJ",
+      "sha256": "Yvh9X077bsoT07fLiA1Op59Uz+giyOt1Qs4gNIS/HRw=",
+      "channel": "eap",
+      "dependencies": [
+        "com.jetbrains.php",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.platform",
+        "JavaScript",
+        "com.jetbrains.twig",
+        "com.intellij.modules.ultimate",
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.os.linux"
+      ],
+      "optional_dependencies": [],
+      "file_name": "shopware6-phpstorm-plugin-0.4.1-eap-linux-arm64-signed.zip",
+      "since": "262.0",
+      "until": "262.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -1340,7 +1445,12 @@
       "0.2.1-eap.1-linux-x86_64": 1184686,
       "0.2.1-eap.1-mac-arm64": 1184683,
       "0.2.1-eap.1-mac-x86_64": 1184684,
-      "0.2.1-eap.1-windows-x86_64": 1184687
+      "0.2.1-eap.1-windows-x86_64": 1184687,
+      "0.4.1-eap-linux-arm64": 1243064,
+      "0.4.1-eap-linux-x86_64": 1243060,
+      "0.4.1-eap-mac-arm64": 1243063,
+      "0.4.1-eap-mac-x86_64": 1243062,
+      "0.4.1-eap-windows-x86_64": 1243061
     },
     "stable": {
       "0.0.10": 138789,
