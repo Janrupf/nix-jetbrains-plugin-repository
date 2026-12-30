@@ -37,12 +37,31 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1243569": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37927/1243569/claude-agent-panel-1.2.2.zip?updateId=1243569&pluginId=37927&family=INTELLIJ",
+      "sha256": "dO0JAzxCE2JcCLXLAbmHBMPyVZ6XoKthJDtDtEmjmfQ=",
+      "channel": "stable",
+      "dependencies": [
+        "intellij.libraries.jcef",
+        "intellij.terminal.frontend",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef",
+        "org.jetbrains.plugins.terminal",
+        "intellij.platform.ui.jcef"
+      ],
+      "optional_dependencies": [],
+      "file_name": "claude-agent-panel-1.2.2.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.0.0": 1243450,
-      "1.0.1": 1243463
+      "1.0.1": 1243463,
+      "1.2.2": 1243569
     }
   }
 }

@@ -29,12 +29,42 @@
       "since": "263.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1243733": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37885/1243733/jenkins-ci.zip?updateId=1243733&pluginId=37885&family=INTELLIJ",
+      "sha256": "nZ/ppTK+V/sNENdQw64gaTC+2dZ/MxusVTbiWna36RQ=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef"
+      ],
+      "optional_dependencies": [],
+      "file_name": "jenkins-ci.zip",
+      "since": "263.0",
+      "until": "263.*",
+      "compatibility_overrides": []
+    },
+    "1243750": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37885/1243750/jenkins-ci.zip?updateId=1243750&pluginId=37885&family=INTELLIJ",
+      "sha256": "LwToz2zv4IErZtbq7rbjVDytEuM5TfsyK8KEM62KXzQ=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "jenkins-ci.zip",
+      "since": "263.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
       "1.0.0": 1243116,
-      "1.0.1": 1243126
+      "1.0.1": 1243126,
+      "1.1.0": 1243733,
+      "1.2.0": 1243750
     }
   }
 }

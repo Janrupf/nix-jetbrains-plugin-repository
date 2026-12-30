@@ -687,6 +687,27 @@
       "since": "252.0",
       "until": "273.*",
       "compatibility_overrides": []
+    },
+    "1243779": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/10650/1243779/Json_Parser-2027.1.0.zip?updateId=1243779&pluginId=10650&family=INTELLIJ",
+      "sha256": "x9fHNnyDZb8r2qpNpq0TRIbo/izIcz591uj0pRxEewc=",
+      "channel": "stable",
+      "dependencies": [
+        "org.jetbrains.plugins.yaml",
+        "com.intellij.modules.json",
+        "com.intellij.modules.xml",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lang",
+        "org.intellij.plugins.markdown"
+      ],
+      "optional_dependencies": [
+        "com.intellij.mcpServer",
+        "com.intellij.lang.jsgraphql"
+      ],
+      "file_name": "Json_Parser-2027.1.0.zip",
+      "since": "252.0",
+      "until": "273.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -728,7 +749,8 @@
       "2026.1.8": 1053007,
       "2026.1.9": 1071821,
       "2027.0.1": 1240691,
-      "2027.0.2": 1242663
+      "2027.0.2": 1242663,
+      "2027.1.0": 1243779
     }
   }
 }

@@ -19,11 +19,30 @@
       "since": "262.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1244027": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37870/1244027/kift-1.0.1.zip?updateId=1244027&pluginId=37870&family=INTELLIJ",
+      "sha256": "topL3hm+zh2hbFUoQfUGE3s+JY9deuAkJWw7cR3//Sw=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.lsp",
+        "intellij.platform.testRunner",
+        "intellij.testRunner.plugin",
+        "org.jetbrains.kotlin",
+        "intellij.platform.smRunner"
+      ],
+      "optional_dependencies": [],
+      "file_name": "kift-1.0.1.zip",
+      "since": "262.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.0": 1242942
+      "1.0.0": 1242942,
+      "1.0.1": 1244027
     }
   }
 }
