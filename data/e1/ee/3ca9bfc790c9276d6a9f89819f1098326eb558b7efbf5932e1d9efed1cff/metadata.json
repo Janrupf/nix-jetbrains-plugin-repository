@@ -18,11 +18,29 @@
       "since": "241.0",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1244216": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37634/1244216/gbl-goland-0.1.2.zip?updateId=1244216&pluginId=37634&family=INTELLIJ",
+      "sha256": "+9yoQ23PhuCBiqirChiNQWzh3AQtRbg+1hoxR+KDVPQ=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.goland",
+        "org.jetbrains.plugins.go"
+      ],
+      "optional_dependencies": [
+        "intellij.testRunner.plugin"
+      ],
+      "file_name": "gbl-goland-0.1.2.zip",
+      "since": "241.0",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "0.1.1": 1240750
+      "0.1.1": 1240750,
+      "0.1.2": 1244216
     }
   }
 }

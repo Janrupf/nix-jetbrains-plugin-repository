@@ -77,9 +77,72 @@
       "since": "263.9005.84",
       "until": "263.*",
       "compatibility_overrides": []
+    },
+    "1244208": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37608/1244208/intellij-cangjie-2.2.0-20261230-073644-ij261.zip?updateId=1244208&pluginId=37608&family=INTELLIJ",
+      "sha256": "sHCfY5YSVSPNuKJT0JND3TiYrZ2jyK/ugwM5C6nV+8k=",
+      "channel": "nightly",
+      "dependencies": [
+        "org.toml.lang",
+        "com.intellij.modules.xdebugger",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.json",
+        "com.intellij.copyright",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "intellij-cangjie-2.2.0-20261230-073644-ij261.zip",
+      "since": "261.27258.48",
+      "until": "261.*",
+      "compatibility_overrides": []
+    },
+    "1244209": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37608/1244209/intellij-cangjie-2.2.0-20261230-073628-ij262.zip?updateId=1244209&pluginId=37608&family=INTELLIJ",
+      "sha256": "Bamb6aic5eUhdo2Dr7xLgIokoFCse+TwTte2uLXkdWc=",
+      "channel": "nightly",
+      "dependencies": [
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.xdebugger",
+        "com.intellij.modules.json",
+        "com.intellij.copyright",
+        "org.toml.lang"
+      ],
+      "optional_dependencies": [],
+      "file_name": "intellij-cangjie-2.2.0-20261230-073628-ij262.zip",
+      "since": "262.13339.17",
+      "until": "262.*",
+      "compatibility_overrides": []
+    },
+    "1244210": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37608/1244210/intellij-cangjie-2.2.0-20261230-073646-ij263.zip?updateId=1244210&pluginId=37608&family=INTELLIJ",
+      "sha256": "JpvITtMX+8uMYNuOJrbuhbS09T4lcmmx2BHruyEavIY=",
+      "channel": "nightly",
+      "dependencies": [
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.json",
+        "com.intellij.modules.pty4j",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.xdebugger",
+        "com.intellij.copyright",
+        "com.intellij.modules.jcef",
+        "org.toml.lang"
+      ],
+      "optional_dependencies": [],
+      "file_name": "intellij-cangjie-2.2.0-20261230-073646-ij263.zip",
+      "since": "263.9005.84",
+      "until": "263.*",
+      "compatibility_overrides": []
     }
   },
   "channels": {
+    "nightly": {
+      "2.2.0-20261230-073628-ij262": 1244209,
+      "2.2.0-20261230-073644-ij261": 1244208,
+      "2.2.0-20261230-073646-ij263": 1244210
+    },
     "stable": {
       "2.1.4": 1240606,
       "2.2.0-ij261": 1243995,

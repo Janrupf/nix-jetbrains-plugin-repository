@@ -2,21 +2,6 @@
   "xml_id": "dev.ketacs",
   "numeric_id": 37708,
   "updates": {
-    "1241606": {
-      "download_url": "https://downloads.marketplace.jetbrains.com/files/37708/1241606/Ketacs-signed.zip?updateId=1241606&pluginId=37708&family=INTELLIJ",
-      "sha256": "i8IiNmbX3zKDf7A/1NePywnLJDPK5SPHy1Rn3mZXlUg=",
-      "channel": "stable",
-      "dependencies": [
-        "com.intellij.modules.platform"
-      ],
-      "optional_dependencies": [
-        "org.jetbrains.kotlin"
-      ],
-      "file_name": "Ketacs-signed.zip",
-      "since": "262.0",
-      "until": null,
-      "compatibility_overrides": []
-    },
     "1242675": {
       "download_url": "https://downloads.marketplace.jetbrains.com/files/37708/1242675/Ketacs-signed.zip?updateId=1242675&pluginId=37708&family=INTELLIJ",
       "sha256": "a3HlxZOEN9or44YS/h7t52djyWBy5Nxqg/+8PfQIIZo=",
@@ -31,12 +16,28 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1244227": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37708/1244227/Ketacs-signed.zip?updateId=1244227&pluginId=37708&family=INTELLIJ",
+      "sha256": "5u2Zpq5egx5UEBYZMOWIRFqzZQP5T/psh9KJ3CyXh/s=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [
+        "kotlin.scripting",
+        "org.jetbrains.kotlin"
+      ],
+      "file_name": "Ketacs-signed.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "0.4.1": 1241606,
-      "0.5.0": 1242675
+      "0.5.0": 1242675,
+      "0.6.0": 1244227
     }
   }
 }

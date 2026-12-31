@@ -230,6 +230,35 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1244295": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/33362/1244295/modux-intellij-plugin-0.8.8.zip?updateId=1244295&pluginId=33362&family=INTELLIJ",
+      "sha256": "14q5K/4oVcHJHGZl8QlW0WDrbixMJ1+8WHO1e6OdZQg=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform"
+      ],
+      "optional_dependencies": [],
+      "file_name": "modux-intellij-plugin-0.8.8.zip",
+      "since": "251.0",
+      "until": "261.*",
+      "compatibility_overrides": []
+    },
+    "1244296": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/33362/1244296/modux-intellij-plugin-0.8.8.1.zip?updateId=1244296&pluginId=33362&family=INTELLIJ",
+      "sha256": "NB49tm0+/NFUvv7hECiIitbzlqxn+J2em1wyBH/1EoQ=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform",
+        "intellij.libraries.jcef",
+        "intellij.platform.ui.jcef"
+      ],
+      "optional_dependencies": [],
+      "file_name": "modux-intellij-plugin-0.8.8.1.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -249,7 +278,9 @@
       "0.8.6": 1243152,
       "0.8.6.1": 1243153,
       "0.8.7": 1243942,
-      "0.8.7.1": 1243943
+      "0.8.7.1": 1243943,
+      "0.8.8": 1244295,
+      "0.8.8.1": 1244296
     }
   }
 }
