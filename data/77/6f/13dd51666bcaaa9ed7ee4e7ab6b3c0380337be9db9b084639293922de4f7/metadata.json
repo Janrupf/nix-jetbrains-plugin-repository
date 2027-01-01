@@ -24,11 +24,37 @@
       "since": "253.29346",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1244854": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37860/1244854/diffmap-1.2.0.zip?updateId=1244854&pluginId=37860&family=INTELLIJ",
+      "sha256": "KRGKlqzWzWu2C3iqsLuBVcVzkQWSqhT6R0gRiuVQGro=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.vcs",
+        "Git4Idea",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef"
+      ],
+      "optional_dependencies": [
+        "com.intellij.java",
+        "PythonCore",
+        "com.intellij.modules.rider",
+        "org.intellij.groovy",
+        "JavaScript",
+        "com.intellij.gradle",
+        "org.jetbrains.idea.maven",
+        "org.jetbrains.kotlin"
+      ],
+      "file_name": "diffmap-1.2.0.zip",
+      "since": "253.29346",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.0": 1242738
+      "1.0.0": 1242738,
+      "1.2.0": 1244854
     }
   }
 }

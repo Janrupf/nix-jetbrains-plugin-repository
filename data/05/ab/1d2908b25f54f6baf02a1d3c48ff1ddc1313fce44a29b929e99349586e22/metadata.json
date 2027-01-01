@@ -18,11 +18,29 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1245141": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/36669/1245141/lithe-intellij-0.1.2.zip?updateId=1245141&pluginId=36669&family=INTELLIJ",
+      "sha256": "4nVVqsWTXipUxwxwuiPPu6sIfFILnNSgp6JmbzzQ/CY=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.platform",
+        "org.jetbrains.plugins.textmate"
+      ],
+      "optional_dependencies": [
+        "org.jetbrains.kotlin"
+      ],
+      "file_name": "lithe-intellij-0.1.2.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "0.1.0": 1231141
+      "0.1.0": 1231141,
+      "0.1.2": 1245141
     }
   }
 }

@@ -1379,6 +1379,108 @@
       "since": "262.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1245014": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24358/1245014/intellij-inga-0.18.0-linux-x86_64.zip?updateId=1245014&pluginId=24358&family=INTELLIJ",
+      "sha256": "NYI9HjWnxhcz70++43Z9VIoz7Uz8j7cYyxmahtPjEfM=",
+      "channel": "stable",
+      "dependencies": [
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.arch.x86_64",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.os.linux"
+      ],
+      "optional_dependencies": [],
+      "file_name": "intellij-inga-0.18.0-linux-x86_64.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1245015": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24358/1245015/intellij-inga-0.18.0-linux-arm64.zip?updateId=1245015&pluginId=24358&family=INTELLIJ",
+      "sha256": "pzlZggkeDYbiwltKCZNA5HcDqSNwgUuzMQuSrUo/Y4g=",
+      "channel": "stable",
+      "dependencies": [
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.os.linux"
+      ],
+      "optional_dependencies": [],
+      "file_name": "intellij-inga-0.18.0-linux-arm64.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1245016": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24358/1245016/intellij-inga-0.18.0-mac-x86_64.zip?updateId=1245016&pluginId=24358&family=INTELLIJ",
+      "sha256": "ZAKcCE/P0UHDQi/54xMIcqIOfLsxYX3v7nhRp7cwgyM=",
+      "channel": "stable",
+      "dependencies": [
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform",
+        "com.intellij.modules.os.mac",
+        "com.intellij.modules.arch.x86_64"
+      ],
+      "optional_dependencies": [],
+      "file_name": "intellij-inga-0.18.0-mac-x86_64.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1245017": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24358/1245017/intellij-inga-0.18.0-mac-arm64.zip?updateId=1245017&pluginId=24358&family=INTELLIJ",
+      "sha256": "skl5GskO6VMI5kyuZp+n17J76H3R6Opoh1YsZB3ANIE=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform",
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.os.mac"
+      ],
+      "optional_dependencies": [],
+      "file_name": "intellij-inga-0.18.0-mac-arm64.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1245018": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24358/1245018/intellij-inga-0.18.0-windows-x86_64.zip?updateId=1245018&pluginId=24358&family=INTELLIJ",
+      "sha256": "iVLF8617grbzMhdU1kEMYrTr+krG24SubFz1kTFLBIg=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.platform",
+        "com.intellij.modules.jcef",
+        "com.redhat.devtools.lsp4ij",
+        "com.intellij.modules.os.windows",
+        "com.intellij.modules.arch.x86_64"
+      ],
+      "optional_dependencies": [],
+      "file_name": "intellij-inga-0.18.0-windows-x86_64.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1245019": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/24358/1245019/intellij-inga-0.18.0-windows-arm64.zip?updateId=1245019&pluginId=24358&family=INTELLIJ",
+      "sha256": "fMTHO5Yn6FX39WehwBct6Kh5TjjFe+ZsOq450RYc9Ww=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.modules.arch.arm64",
+        "com.intellij.modules.os.windows",
+        "com.intellij.modules.jcef",
+        "com.intellij.modules.platform",
+        "com.redhat.devtools.lsp4ij"
+      ],
+      "optional_dependencies": [],
+      "file_name": "intellij-inga-0.18.0-windows-arm64.zip",
+      "since": "262.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
@@ -1442,6 +1544,12 @@
       "0.16.0-mac-x86_64": 1243453,
       "0.16.0-windows-arm64": 1243456,
       "0.16.0-windows-x86_64": 1243455,
+      "0.18.0-linux-arm64": 1245015,
+      "0.18.0-linux-x86_64": 1245014,
+      "0.18.0-mac-arm64": 1245017,
+      "0.18.0-mac-x86_64": 1245016,
+      "0.18.0-windows-arm64": 1245019,
+      "0.18.0-windows-x86_64": 1245018,
       "0.2.0": 555109,
       "0.2.1": 556423,
       "0.3.0": 560861,

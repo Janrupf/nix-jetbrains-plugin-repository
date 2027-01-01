@@ -16,11 +16,32 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1244917": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37977/1244917/jb-blood-0.8.0.zip?updateId=1244917&pluginId=37977&family=INTELLIJ",
+      "sha256": "eqTXRVXM+Fi88KMSIAOKS7jKD0mJ4WUTtu8ixnR0YWU=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.platform.testRunner",
+        "com.intellij.modules.lsp",
+        "com.intellij.modules.lang",
+        "intellij.platform.dap",
+        "com.intellij.modules.execution"
+      ],
+      "optional_dependencies": [
+        "com.intellij.modules.jcef",
+        "com.intellij.mcpServer"
+      ],
+      "file_name": "jb-blood-0.8.0.zip",
+      "since": "263.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "0.4.1": 1244013
+      "0.4.1": 1244013,
+      "0.8.0": 1244917
     }
   }
 }
