@@ -18,11 +18,47 @@
       "since": "263.0",
       "until": null,
       "compatibility_overrides": []
+    },
+    "1245163": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37965/1245163/kiwi-intellij-1.1.0.zip?updateId=1245163&pluginId=37965&family=INTELLIJ",
+      "sha256": "lRA/kJZkSgXoDD5Ryz5hvArajZvh4ObIs5EHwA2/q2I=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.properties",
+        "com.intellij.java",
+        "com.intellij.modules.platform",
+        "com.intellij.gradle",
+        "org.jetbrains.kotlin"
+      ],
+      "optional_dependencies": [],
+      "file_name": "kiwi-intellij-1.1.0.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
+    },
+    "1245254": {
+      "download_url": "https://downloads.marketplace.jetbrains.com/files/37965/1245254/kiwi-intellij-1.2.0.zip?updateId=1245254&pluginId=37965&family=INTELLIJ",
+      "sha256": "lbdtdpC6x1G6VJO4cN150P3vHqnEWMN32xwVmADnD90=",
+      "channel": "stable",
+      "dependencies": [
+        "com.intellij.java",
+        "com.intellij.modules.platform",
+        "com.intellij.properties",
+        "com.intellij.gradle",
+        "org.jetbrains.kotlin"
+      ],
+      "optional_dependencies": [],
+      "file_name": "kiwi-intellij-1.2.0.zip",
+      "since": "251.0",
+      "until": null,
+      "compatibility_overrides": []
     }
   },
   "channels": {
     "stable": {
-      "1.0.0": 1243797
+      "1.0.0": 1243797,
+      "1.1.0": 1245163,
+      "1.2.0": 1245254
     }
   }
 }
